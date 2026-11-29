@@ -159,7 +159,7 @@ def main():
     model = build_model(len(classes), pretrained=False)
     model.load_state_dict(torch.load(run / "best.pt", map_location=device))
     model.to(device)
-    _, tf_test = make_transforms(argparse.Namespace(grayscale_aug=0.0))
+    _, tf_test = make_transforms(argparse.Namespace(grayscale_aug=0.0, color_jitter=False))
 
     split = pd.read_csv(SPLIT)
     split = split[split["style"].isin(classes)].copy()

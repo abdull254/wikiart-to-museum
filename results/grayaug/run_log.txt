@@ -1,0 +1,332 @@
+/content
+
+===== seed 1: training with grayscale augmentation (p = 0.2) =====
+Device: cuda   classes: 6   train 18501  val 3786  test 3857
+  Baroque                          3003 train images
+  Mannerism (Late Renaissance)      920 train images
+  Northern Renaissance             1252 train images
+  Realism                          6055 train images
+  Rococo                           1759 train images
+  Romanticism                      5512 train images
+Downloading: "https://download.pytorch.org/models/resnet50-11ad3fa6.pth" to /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth
+100% 97.8M/97.8M [00:00<00:00, 127MB/s]
+  loading the first batch of images...
+  batch 1 loaded after 0.6 s, training on it...
+  batch 1 done after 3.3 s (loss 1.947)
+  batch 2 loaded after 3.3 s, training on it...
+  batch 2 done after 3.5 s (loss 1.925)
+  batch 3 loaded after 3.5 s, training on it...
+  batch 3 done after 3.7 s (loss 1.877)
+  speed: 0.54 s per batch -> about 3 min per full epoch, 0.5 h for a 12-epoch run
+  epoch 1 batch 50/290  loss 1.901
+  epoch 1 batch 100/290  loss 1.887
+  epoch 1 batch 150/290  loss 1.858
+  epoch 1 batch 200/290  loss 1.811
+  epoch 1 batch 250/290  loss 1.745
+epoch 1: train loss 1.698 | val acc 0.443 bal acc 0.449 macro-F1 0.400 (1.6 min)
+  epoch 2 batch 50/290  loss 1.321
+  epoch 2 batch 100/290  loss 1.276
+  epoch 2 batch 150/290  loss 1.258
+  epoch 2 batch 200/290  loss 1.239
+  epoch 2 batch 250/290  loss 1.226
+epoch 2: train loss 1.220 | val acc 0.510 bal acc 0.519 macro-F1 0.456 (1.6 min)
+  epoch 3 batch 50/290  loss 1.047
+  epoch 3 batch 100/290  loss 1.037
+  epoch 3 batch 150/290  loss 1.039
+  epoch 3 batch 200/290  loss 1.044
+  epoch 3 batch 250/290  loss 1.038
+epoch 3: train loss 1.038 | val acc 0.578 bal acc 0.544 macro-F1 0.517 (1.7 min)
+  epoch 4 batch 50/290  loss 0.939
+  epoch 4 batch 100/290  loss 0.930
+  epoch 4 batch 150/290  loss 0.935
+  epoch 4 batch 200/290  loss 0.930
+  epoch 4 batch 250/290  loss 0.929
+epoch 4: train loss 0.931 | val acc 0.562 bal acc 0.528 macro-F1 0.508 (1.7 min)
+  epoch 5 batch 50/290  loss 0.875
+  epoch 5 batch 100/290  loss 0.862
+  epoch 5 batch 150/290  loss 0.855
+  epoch 5 batch 200/290  loss 0.858
+  epoch 5 batch 250/290  loss 0.861
+epoch 5: train loss 0.860 | val acc 0.580 bal acc 0.573 macro-F1 0.542 (1.7 min)
+  epoch 6 batch 50/290  loss 0.806
+  epoch 6 batch 100/290  loss 0.805
+  epoch 6 batch 150/290  loss 0.802
+  epoch 6 batch 200/290  loss 0.801
+  epoch 6 batch 250/290  loss 0.798
+epoch 6: train loss 0.800 | val acc 0.603 bal acc 0.573 macro-F1 0.555 (1.7 min)
+  epoch 7 batch 50/290  loss 0.766
+  epoch 7 batch 100/290  loss 0.757
+  epoch 7 batch 150/290  loss 0.756
+  epoch 7 batch 200/290  loss 0.758
+  epoch 7 batch 250/290  loss 0.758
+epoch 7: train loss 0.759 | val acc 0.585 bal acc 0.553 macro-F1 0.535 (1.7 min)
+  epoch 8 batch 50/290  loss 0.733
+  epoch 8 batch 100/290  loss 0.729
+  epoch 8 batch 150/290  loss 0.729
+  epoch 8 batch 200/290  loss 0.729
+  epoch 8 batch 250/290  loss 0.735
+epoch 8: train loss 0.732 | val acc 0.596 bal acc 0.566 macro-F1 0.545 (1.7 min)
+  epoch 9 batch 50/290  loss 0.716
+  epoch 9 batch 100/290  loss 0.712
+  epoch 9 batch 150/290  loss 0.709
+  epoch 9 batch 200/290  loss 0.708
+  epoch 9 batch 250/290  loss 0.709
+epoch 9: train loss 0.709 | val acc 0.593 bal acc 0.561 macro-F1 0.544 (1.7 min)
+  epoch 10 batch 50/290  loss 0.685
+  epoch 10 batch 100/290  loss 0.686
+  epoch 10 batch 150/290  loss 0.689
+  epoch 10 batch 200/290  loss 0.693
+  epoch 10 batch 250/290  loss 0.696
+epoch 10: train loss 0.695 | val acc 0.581 bal acc 0.555 macro-F1 0.529 (1.7 min)
+  epoch 11 batch 50/290  loss 0.682
+  epoch 11 batch 100/290  loss 0.688
+  epoch 11 batch 150/290  loss 0.686
+  epoch 11 batch 200/290  loss 0.685
+  epoch 11 batch 250/290  loss 0.685
+epoch 11: train loss 0.685 | val acc 0.578 bal acc 0.554 macro-F1 0.533 (1.7 min)
+  epoch 12 batch 50/290  loss 0.688
+  epoch 12 batch 100/290  loss 0.682
+  epoch 12 batch 150/290  loss 0.686
+  epoch 12 batch 200/290  loss 0.684
+  epoch 12 batch 250/290  loss 0.682
+epoch 12: train loss 0.682 | val acc 0.591 bal acc 0.561 macro-F1 0.539 (1.7 min)
+
+Done in 20.7 min. Results in /content/runs/resnet50_gray0.2_seed1
+  set                n     acc  bal acc  macro-F1    ECE
+  wikiart_val     3786   0.603    0.573     0.555  0.036
+  wikiart_test    3857   0.619    0.620     0.609  0.042
+  met              937   0.655    0.622     0.592  0.049
+  rijks           3092   0.616    0.597     0.463  0.036
+--- seed 1: scoring normal and grayscale test images ---
+Model: resnet50_gray0.2_seed1   device: cuda
+
+  variant     set                n  bal acc  macro-F1    ECE   seen / unseen
+  base        wikiart_test    3857    0.620     0.609  0.042   
+  base        met              937    0.622     0.592  0.049   0.689 / 0.600
+  base        rijks           3092    0.597     0.463  0.036   0.644 / 0.601
+  gray        wikiart_test    3857    0.600     0.592  0.033   
+  gray        met              937    0.605     0.564  0.064   0.679 / 0.577
+  gray        rijks           3092    0.557     0.415  0.074   0.644 / 0.559
+
+Saved /content/runs/resnet50_gray0.2_seed1/ablations.csv
+seed 1: saved to Drive in 22 min
+
+===== seed 2: training with grayscale augmentation (p = 0.2) =====
+Device: cuda   classes: 6   train 18501  val 3786  test 3857
+  Baroque                          3003 train images
+  Mannerism (Late Renaissance)      920 train images
+  Northern Renaissance             1252 train images
+  Realism                          6055 train images
+  Rococo                           1759 train images
+  Romanticism                      5512 train images
+  loading the first batch of images...
+  batch 1 loaded after 0.5 s, training on it...
+  batch 1 done after 2.5 s (loss 1.915)
+  batch 2 loaded after 2.5 s, training on it...
+  batch 2 done after 2.7 s (loss 1.885)
+  batch 3 loaded after 2.7 s, training on it...
+  batch 3 done after 3.0 s (loss 1.978)
+  speed: 0.49 s per batch -> about 2 min per full epoch, 0.5 h for a 12-epoch run
+  epoch 1 batch 50/290  loss 1.901
+  epoch 1 batch 100/290  loss 1.886
+  epoch 1 batch 150/290  loss 1.859
+  epoch 1 batch 200/290  loss 1.801
+  epoch 1 batch 250/290  loss 1.732
+epoch 1: train loss 1.684 | val acc 0.434 bal acc 0.459 macro-F1 0.413 (1.7 min)
+  epoch 2 batch 50/290  loss 1.282
+  epoch 2 batch 100/290  loss 1.272
+  epoch 2 batch 150/290  loss 1.253
+  epoch 2 batch 200/290  loss 1.235
+  epoch 2 batch 250/290  loss 1.222
+epoch 2: train loss 1.213 | val acc 0.538 bal acc 0.528 macro-F1 0.490 (1.6 min)
+  epoch 3 batch 50/290  loss 1.048
+  epoch 3 batch 100/290  loss 1.053
+  epoch 3 batch 150/290  loss 1.047
+  epoch 3 batch 200/290  loss 1.037
+  epoch 3 batch 250/290  loss 1.042
+epoch 3: train loss 1.038 | val acc 0.553 bal acc 0.555 macro-F1 0.497 (1.7 min)
+  epoch 4 batch 50/290  loss 0.943
+  epoch 4 batch 100/290  loss 0.924
+  epoch 4 batch 150/290  loss 0.931
+  epoch 4 batch 200/290  loss 0.937
+  epoch 4 batch 250/290  loss 0.932
+epoch 4: train loss 0.927 | val acc 0.550 bal acc 0.564 macro-F1 0.516 (1.7 min)
+  epoch 5 batch 50/290  loss 0.853
+  epoch 5 batch 100/290  loss 0.854
+  epoch 5 batch 150/290  loss 0.859
+  epoch 5 batch 200/290  loss 0.856
+  epoch 5 batch 250/290  loss 0.858
+epoch 5: train loss 0.861 | val acc 0.572 bal acc 0.549 macro-F1 0.517 (1.7 min)
+  epoch 6 batch 50/290  loss 0.833
+  epoch 6 batch 100/290  loss 0.819
+  epoch 6 batch 150/290  loss 0.810
+  epoch 6 batch 200/290  loss 0.809
+  epoch 6 batch 250/290  loss 0.802
+epoch 6: train loss 0.802 | val acc 0.580 bal acc 0.554 macro-F1 0.525 (1.7 min)
+  epoch 7 batch 50/290  loss 0.787
+  epoch 7 batch 100/290  loss 0.770
+  epoch 7 batch 150/290  loss 0.761
+  epoch 7 batch 200/290  loss 0.764
+  epoch 7 batch 250/290  loss 0.761
+epoch 7: train loss 0.760 | val acc 0.585 bal acc 0.557 macro-F1 0.535 (1.7 min)
+  epoch 8 batch 50/290  loss 0.716
+  epoch 8 batch 100/290  loss 0.727
+  epoch 8 batch 150/290  loss 0.728
+  epoch 8 batch 200/290  loss 0.731
+  epoch 8 batch 250/290  loss 0.729
+epoch 8: train loss 0.731 | val acc 0.592 bal acc 0.580 macro-F1 0.546 (1.7 min)
+  epoch 9 batch 50/290  loss 0.711
+  epoch 9 batch 100/290  loss 0.709
+  epoch 9 batch 150/290  loss 0.711
+  epoch 9 batch 200/290  loss 0.710
+  epoch 9 batch 250/290  loss 0.707
+epoch 9: train loss 0.711 | val acc 0.590 bal acc 0.559 macro-F1 0.537 (1.6 min)
+  epoch 10 batch 50/290  loss 0.706
+  epoch 10 batch 100/290  loss 0.697
+  epoch 10 batch 150/290  loss 0.699
+  epoch 10 batch 200/290  loss 0.697
+  epoch 10 batch 250/290  loss 0.695
+epoch 10: train loss 0.698 | val acc 0.592 bal acc 0.571 macro-F1 0.541 (1.7 min)
+  epoch 11 batch 50/290  loss 0.680
+  epoch 11 batch 100/290  loss 0.688
+  epoch 11 batch 150/290  loss 0.685
+  epoch 11 batch 200/290  loss 0.684
+  epoch 11 batch 250/290  loss 0.684
+epoch 11: train loss 0.688 | val acc 0.594 bal acc 0.556 macro-F1 0.537 (1.7 min)
+  epoch 12 batch 50/290  loss 0.684
+  epoch 12 batch 100/290  loss 0.684
+  epoch 12 batch 150/290  loss 0.683
+  epoch 12 batch 200/290  loss 0.690
+  epoch 12 batch 250/290  loss 0.687
+epoch 12: train loss 0.685 | val acc 0.589 bal acc 0.560 macro-F1 0.535 (1.7 min)
+
+Done in 20.8 min. Results in /content/runs/resnet50_gray0.2_seed2
+  set                n     acc  bal acc  macro-F1    ECE
+  wikiart_val     3786   0.592    0.580     0.546  0.051
+  wikiart_test    3857   0.605    0.615     0.593  0.040
+  met              937   0.679    0.629     0.608  0.045
+  rijks           3092   0.652    0.613     0.480  0.035
+--- seed 2: scoring normal and grayscale test images ---
+Model: resnet50_gray0.2_seed2   device: cuda
+
+  variant     set                n  bal acc  macro-F1    ECE   seen / unseen
+  base        wikiart_test    3857    0.615     0.593  0.040   
+  base        met              937    0.629     0.608  0.045   0.717 / 0.599
+  base        rijks           3092    0.613     0.480  0.035   0.581 / 0.617
+  gray        wikiart_test    3857    0.609     0.570  0.058   
+  gray        met              937    0.600     0.576  0.068   0.693 / 0.565
+  gray        rijks           3092    0.549     0.428  0.066   0.529 / 0.551
+
+Saved /content/runs/resnet50_gray0.2_seed2/ablations.csv
+seed 2: saved to Drive in 22 min
+
+===== seed 3: training with grayscale augmentation (p = 0.2) =====
+Device: cuda   classes: 6   train 18501  val 3786  test 3857
+  Baroque                          3003 train images
+  Mannerism (Late Renaissance)      920 train images
+  Northern Renaissance             1252 train images
+  Realism                          6055 train images
+  Rococo                           1759 train images
+  Romanticism                      5512 train images
+  loading the first batch of images...
+  batch 1 loaded after 0.7 s, training on it...
+  batch 1 done after 2.2 s (loss 1.890)
+  batch 2 loaded after 2.2 s, training on it...
+  batch 2 done after 2.5 s (loss 1.948)
+  batch 3 loaded after 2.5 s, training on it...
+  batch 3 done after 2.7 s (loss 1.956)
+  speed: 0.46 s per batch -> about 2 min per full epoch, 0.4 h for a 12-epoch run
+  epoch 1 batch 50/290  loss 1.909
+  epoch 1 batch 100/290  loss 1.898
+  epoch 1 batch 150/290  loss 1.863
+  epoch 1 batch 200/290  loss 1.803
+  epoch 1 batch 250/290  loss 1.741
+epoch 1: train loss 1.695 | val acc 0.419 bal acc 0.442 macro-F1 0.397 (1.7 min)
+  epoch 2 batch 50/290  loss 1.319
+  epoch 2 batch 100/290  loss 1.284
+  epoch 2 batch 150/290  loss 1.270
+  epoch 2 batch 200/290  loss 1.257
+  epoch 2 batch 250/290  loss 1.246
+epoch 2: train loss 1.236 | val acc 0.539 bal acc 0.517 macro-F1 0.470 (1.7 min)
+  epoch 3 batch 50/290  loss 1.073
+  epoch 3 batch 100/290  loss 1.057
+  epoch 3 batch 150/290  loss 1.046
+  epoch 3 batch 200/290  loss 1.047
+  epoch 3 batch 250/290  loss 1.047
+epoch 3: train loss 1.045 | val acc 0.556 bal acc 0.553 macro-F1 0.513 (1.7 min)
+  epoch 4 batch 50/290  loss 0.923
+  epoch 4 batch 100/290  loss 0.928
+  epoch 4 batch 150/290  loss 0.932
+  epoch 4 batch 200/290  loss 0.932
+  epoch 4 batch 250/290  loss 0.930
+epoch 4: train loss 0.933 | val acc 0.540 bal acc 0.558 macro-F1 0.497 (1.7 min)
+  epoch 5 batch 50/290  loss 0.865
+  epoch 5 batch 100/290  loss 0.860
+  epoch 5 batch 150/290  loss 0.861
+  epoch 5 batch 200/290  loss 0.869
+  epoch 5 batch 250/290  loss 0.868
+epoch 5: train loss 0.869 | val acc 0.575 bal acc 0.549 macro-F1 0.519 (1.7 min)
+  epoch 6 batch 50/290  loss 0.813
+  epoch 6 batch 100/290  loss 0.806
+  epoch 6 batch 150/290  loss 0.813
+  epoch 6 batch 200/290  loss 0.814
+  epoch 6 batch 250/290  loss 0.812
+epoch 6: train loss 0.807 | val acc 0.594 bal acc 0.582 macro-F1 0.543 (1.7 min)
+  epoch 7 batch 50/290  loss 0.762
+  epoch 7 batch 100/290  loss 0.770
+  epoch 7 batch 150/290  loss 0.775
+  epoch 7 batch 200/290  loss 0.769
+  epoch 7 batch 250/290  loss 0.766
+epoch 7: train loss 0.765 | val acc 0.587 bal acc 0.566 macro-F1 0.544 (1.7 min)
+  epoch 8 batch 50/290  loss 0.755
+  epoch 8 batch 100/290  loss 0.744
+  epoch 8 batch 150/290  loss 0.740
+  epoch 8 batch 200/290  loss 0.738
+  epoch 8 batch 250/290  loss 0.735
+epoch 8: train loss 0.735 | val acc 0.593 bal acc 0.565 macro-F1 0.545 (1.7 min)
+  epoch 9 batch 50/290  loss 0.730
+  epoch 9 batch 100/290  loss 0.719
+  epoch 9 batch 150/290  loss 0.720
+  epoch 9 batch 200/290  loss 0.719
+  epoch 9 batch 250/290  loss 0.713
+epoch 9: train loss 0.714 | val acc 0.575 bal acc 0.562 macro-F1 0.530 (1.7 min)
+  epoch 10 batch 50/290  loss 0.695
+  epoch 10 batch 100/290  loss 0.700
+  epoch 10 batch 150/290  loss 0.700
+  epoch 10 batch 200/290  loss 0.702
+  epoch 10 batch 250/290  loss 0.701
+epoch 10: train loss 0.701 | val acc 0.586 bal acc 0.574 macro-F1 0.552 (1.7 min)
+  epoch 11 batch 50/290  loss 0.688
+  epoch 11 batch 100/290  loss 0.690
+  epoch 11 batch 150/290  loss 0.696
+  epoch 11 batch 200/290  loss 0.694
+  epoch 11 batch 250/290  loss 0.693
+epoch 11: train loss 0.692 | val acc 0.583 bal acc 0.570 macro-F1 0.541 (1.7 min)
+  epoch 12 batch 50/290  loss 0.687
+  epoch 12 batch 100/290  loss 0.683
+  epoch 12 batch 150/290  loss 0.683
+  epoch 12 batch 200/290  loss 0.689
+  epoch 12 batch 250/290  loss 0.688
+epoch 12: train loss 0.690 | val acc 0.591 bal acc 0.569 macro-F1 0.549 (1.7 min)
+
+Done in 20.9 min. Results in /content/runs/resnet50_gray0.2_seed3
+  set                n     acc  bal acc  macro-F1    ECE
+  wikiart_val     3786   0.594    0.582     0.543  0.050
+  wikiart_test    3857   0.599    0.612     0.580  0.040
+  met              937   0.641    0.609     0.576  0.075
+  rijks           3092   0.625    0.578     0.462  0.056
+--- seed 3: scoring normal and grayscale test images ---
+Model: resnet50_gray0.2_seed3   device: cuda
+
+  variant     set                n  bal acc  macro-F1    ECE   seen / unseen
+  base        wikiart_test    3857    0.612     0.580  0.040   
+  base        met              937    0.609     0.576  0.075   0.714 / 0.568
+  base        rijks           3092    0.578     0.462  0.056   0.528 / 0.585
+  gray        wikiart_test    3857    0.602     0.561  0.045   
+  gray        met              937    0.577     0.543  0.092   0.662 / 0.543
+  gray        rijks           3092    0.553     0.421  0.093   0.557 / 0.553
+
+Saved /content/runs/resnet50_gray0.2_seed3/ablations.csv
+seed 3: saved to Drive in 22 min
+
+All seeds done: ['resnet50_gray0.2_seed1', 'resnet50_gray0.2_seed2', 'resnet50_gray0.2_seed3']

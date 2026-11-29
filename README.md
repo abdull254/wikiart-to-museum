@@ -81,7 +81,8 @@ Unseen artists, top-1 balanced accuracy (%), painter-level 95% CI:
 - **Merged styles** (post hoc, next to the six-style results): [merged_styles.csv](results/final/merged_styles.csv); final ensemble 3 eras 92.1 / 87.0 / 90.9.
 - **Ensembles from saved predictions** (equal weights, nothing tuned; `python src/ensembles.py`, [results/ensembles/](results/ensembles/)): averaging the 3 ResNet-50 seeds gives 63.5 / 59.8 / 59.9 (WikiArt / Met / Rijks unseen; single seeds 61.1 / 57.5 / 58.2). ResNet-50 + CLIP + DINOv2 gives 71.6 / 69.2 / 68.5, i.e. +0.7 / +1.0 / +2.1 over the CLIP probe alone, none significant (painter-level paired bootstrap).
 - **Wikidata-only labels:** only 52 unseen-painter Met paintings (23 painters, 5 styles) and no Rijksmuseum paintings have a style taken directly from Wikidata, so this subset gives very wide intervals (CLIP probe 67.3 [44.5, 84.7]); see `results/ensembles/ensembles.csv`.
-- **CORAL and grayscale-augmentation training:** [notebooks/final_extras.ipynb](notebooks/final_extras.ipynb); results go to `results/final_extras/`.
+- **CORAL:** [notebooks/final_extras.ipynb](notebooks/final_extras.ipynb); results go to `results/final_extras/`.
+- **Grayscale-augmentation training:** [notebooks/grayaug.ipynb](notebooks/grayaug.ipynb) (with outputs); report in `results/grayaug/`.
 
 ### Stronger models (one run, Nov 18)
 
@@ -125,6 +126,19 @@ ResNet-50 retrained with `ColorJitter(brightness=0.2, saturation=0.2)` on WikiAr
 
 - A small, borderline balanced-accuracy gain at the Met only; none of the paired t-tests over seeds is significant (p >= 0.15), and top-1 accuracy and Rijks macro-F1 (-1.3) go down.
 - The gain is a trade between styles, not better recognition overall: Mannerism recall rises by 14 to 18 points while Baroque (-5 to -10) and Northern Renaissance (-6 to -9) fall. Full report: [results/colorjitter/colorjitter_report.txt](results/colorjitter/colorjitter_report.txt).
+
+### Grayscale-augmentation training (3 seeds, Nov 29)
+
+ResNet-50 retrained with `RandomGrayscale(p=0.2)` on WikiArt training images only (`src/train.py --grayscale-aug 0.2`); everything else as the baseline. Mean of 3 seeds, difference vs baseline with a painter-level paired bootstrap 95% CI. Colour reliance = balanced accuracy on normal minus grayscale test images.
+
+| Test set | Baseline | Grayscale aug | Diff [95% CI] | Top-1 diff | Colour reliance, baseline -> grayscale aug |
+|---|---:|---:|---:|---:|---:|
+| WikiArt test | 61.1 | 61.6 | +0.5 [-1.5, 2.1] | -0.4 | 8.9 -> 1.2 (p = 0.03) |
+| Met, unseen artists | 57.5 | 58.9 | +1.4 [-1.3, 3.2] | 0.0 | 6.2 -> 2.7 (p = 0.26) |
+| Rijksmuseum, unseen artists | 58.2 | 60.1 | +1.9 [-0.1, 4.6], p = 0.06 | +1.3 | 3.9 -> 4.7 (p = 0.44) |
+
+- The model learns to work without colour (on WikiArt grayscale images now cost 1.2 points instead of 8.9) at no cost in accuracy, but museum accuracy moves by only 1 to 2 points and no test is significant (seed-level t-tests p >= 0.23). Colour is not what separates museum scans from WikiArt.
+- Full report: [results/grayaug/grayaug_report.txt](results/grayaug/grayaug_report.txt); notebook with outputs: [notebooks/grayaug.ipynb](notebooks/grayaug.ipynb).
 
 ### Foundation models (frozen features + linear probe, Oct 28)
 
@@ -190,6 +204,7 @@ reports/      progress reports
 | `notebooks/more_levers.ipynb` | Remaining items of the improvement list (T4, about 1.5 h): 7-view test-time averaging for the CLIP and SigLIP probes, ResNet-50 with balanced sampling (`src/train.py --balanced-sampler`, 3 seeds), ensembles with SigLIP, Wikidata-only scores; results go to `wikiart_runs/more_levers/` |
 | `src/ensembles.py` | Seed ensemble and ResNet-50 + CLIP + DINOv2 ensemble from the committed predictions (no GPU), with Wikidata-only scores; output in `results/ensembles/` |
 | `notebooks/colorjitter.ipynb` | Colour-jitter test (with outputs): retrains the ResNet-50 baseline (3 seeds) with `ColorJitter(brightness=0.2, saturation=0.2)` on WikiArt training images only and compares it with the baseline (paired t-test, painter-level bootstrap, McNemar); report in `results/colorjitter/` |
+| `notebooks/grayaug.ipynb` | Grayscale-augmentation test (with outputs): retrains the ResNet-50 baseline (3 seeds) with `--grayscale-aug 0.2`, scores normal and grayscale test images, and compares accuracy and colour reliance with the baseline; report in `results/grayaug/` |
 | `notebooks/rq2_fewshot.ipynb` | RQ2 few-shot curve, both directions |
 | `notebooks/final_extras.ipynb` | CORAL on frozen CLIP / DINOv2 / SigLIP features (CPU, minutes) and grayscale-augmentation training, 3 seeds (T4, about 1 h) |
 | `src/final_analysis.py` | Final statistics from the committed predictions, no GPU: table of record, painter-level CIs, equivalence and paired tests, label source, class-balanced rescoring, confusions, merged styles, confident errors, Rijksmuseum Mannerism, figures |
@@ -305,7 +320,7 @@ This repository keeps everything needed to check and rebuild the work: all code 
 
 ## Status
 
-Done: RQ1 (3 seeds, painter-level statistics, equivalence and paired tests, label source, class-balanced rescoring, ECE), ablations on 3 seeds, colour-jitter training, foundation-model probes, stronger models, RQ2 in both directions, failure analysis and the Rijksmuseum Mannerism check, final paper and slides. CORAL and grayscale-augmentation training run in `notebooks/final_extras.ipynb`.
+Done: RQ1 (3 seeds, painter-level statistics, equivalence and paired tests, label source, class-balanced rescoring, ECE), ablations on 3 seeds, colour-jitter and grayscale-augmentation training, foundation-model probes, stronger models, RQ2 in both directions, failure analysis and the Rijksmuseum Mannerism check, final paper and slides. CORAL runs in `notebooks/final_extras.ipynb`.
 
 ## Limitations
 

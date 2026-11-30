@@ -1,0 +1,938 @@
+id,true,pred,confidence,p_Baroque,p_Mannerism (Late Renaissance),p_Northern Renaissance,p_Realism,p_Rococo,p_Romanticism,artist_group,rule_id
+met:189656,Rococo,Mannerism (Late Renaissance),0.5294,0.3454,0.5294,0.0378,0.0151,0.017,0.0552,seen,R7
+met:435573,Rococo,Baroque,0.4617,0.4617,0.189,0.0896,0.0035,0.1066,0.1497,unseen,R2a
+met:435585,Northern Renaissance,Northern Renaissance,0.956,0.0034,0.0254,0.956,0.0019,0.0109,0.0024,unseen,R7
+met:435590,Baroque,Rococo,0.4415,0.1775,0.0591,0.0823,0.0062,0.4415,0.2334,unseen,R7
+met:435594,Mannerism (Late Renaissance),Northern Renaissance,0.5082,0.0045,0.459,0.5082,0.0018,0.0231,0.0035,unseen,R7
+met:435596,Baroque,Baroque,0.7876,0.7876,0.054,0.1244,0.0067,0.0182,0.0091,unseen,R2c
+met:435597,Baroque,Baroque,0.6603,0.6603,0.0911,0.1159,0.0163,0.0532,0.0632,unseen,R7
+met:435598,Baroque,Northern Renaissance,0.7181,0.102,0.1222,0.7181,0.0185,0.0337,0.0056,unseen,R2c
+met:435622,Rococo,Mannerism (Late Renaissance),0.4529,0.395,0.4529,0.0222,0.0004,0.122,0.0075,unseen,R2a
+met:435623,Rococo,Rococo,0.5167,0.296,0.1001,0.0529,0.0022,0.5167,0.0322,unseen,R2a
+met:435626,Realism,Realism,0.5341,0.0398,0.0851,0.1303,0.5341,0.0516,0.1591,unseen,R2a
+met:435633,Baroque,Baroque,0.8535,0.8535,0.0306,0.0345,0.0061,0.0667,0.0086,unseen,R7
+met:435635,Northern Renaissance,Northern Renaissance,0.9488,0.0056,0.018,0.9488,0.0062,0.0186,0.0028,unseen,R2a
+met:435637,Northern Renaissance,Northern Renaissance,0.9429,0.023,0.0253,0.9429,0.0013,0.0051,0.0023,unseen,R2a
+met:435638,Northern Renaissance,Northern Renaissance,0.9539,0.0022,0.03,0.9539,0.0006,0.0107,0.0026,unseen,R2a
+met:435639,Rococo,Romanticism,0.4364,0.1149,0.0882,0.1225,0.0816,0.1564,0.4364,unseen,R7
+met:435646,Rococo,Rococo,0.8151,0.0363,0.0624,0.0664,0.0026,0.8151,0.0171,seen,R7
+met:435647,Rococo,Rococo,0.7988,0.0194,0.0541,0.0872,0.023,0.7988,0.0174,seen,R7
+met:435651,Northern Renaissance,Northern Renaissance,0.8494,0.0016,0.0976,0.8494,0.0036,0.0405,0.0073,unseen,R7
+met:435655,Baroque,Baroque,0.4511,0.4511,0.0506,0.0243,0.005,0.2344,0.2346,unseen,R2a
+met:435663,Baroque,Baroque,0.4757,0.4757,0.3831,0.0196,0.0698,0.0281,0.0236,unseen,R7
+met:435670,Baroque,Baroque,0.8574,0.8574,0.0551,0.0552,0.0094,0.0144,0.0085,unseen,R2a
+met:435671,Romanticism,Baroque,0.5043,0.5043,0.0689,0.1787,0.0683,0.028,0.1518,unseen,R2a
+met:435672,Baroque,Baroque,0.8487,0.8487,0.0558,0.025,0.0024,0.0607,0.0075,unseen,R7
+met:435673,Rococo,Baroque,0.677,0.677,0.0775,0.033,0.018,0.1794,0.0151,unseen,R7
+met:435678,Northern Renaissance,Romanticism,0.4862,0.1064,0.0819,0.1143,0.1605,0.0507,0.4862,unseen,R7
+met:435680,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.7908,0.089,0.7908,0.0745,0.0047,0.0175,0.0236,unseen,R2a
+met:435689,Baroque,Baroque,0.8766,0.8766,0.078,0.0283,0.0027,0.0115,0.0029,unseen,R2a
+met:435690,Baroque,Rococo,0.9246,0.0097,0.0464,0.0153,0.0004,0.9246,0.0036,unseen,R2a
+met:435705,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.7121,0.0084,0.7121,0.0653,0.1263,0.0163,0.0716,unseen,R7
+met:435706,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9207,0.0052,0.9207,0.0597,0.0016,0.009,0.0038,unseen,R7
+met:435713,Baroque,Baroque,0.339,0.339,0.3273,0.0533,0.0095,0.2101,0.061,unseen,R7
+met:435715,Baroque,Baroque,0.9195,0.9195,0.025,0.0209,0.0074,0.0215,0.0057,unseen,R2a
+met:435716,Baroque,Baroque,0.6209,0.6209,0.1057,0.0707,0.0051,0.1868,0.0109,unseen,R2a
+met:435717,Baroque,Baroque,0.5284,0.5284,0.111,0.1716,0.0503,0.1153,0.0233,unseen,R2a
+met:435718,Baroque,Baroque,0.8428,0.8428,0.0303,0.0395,0.0427,0.0253,0.0194,unseen,R2a
+met:435722,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.7105,0.0156,0.7105,0.2548,0.0006,0.016,0.0025,unseen,R7
+met:435723,Baroque,Romanticism,0.5303,0.1583,0.0845,0.0425,0.0384,0.146,0.5303,unseen,R2a
+met:435725,Northern Renaissance,Northern Renaissance,0.4709,0.0191,0.3593,0.4709,0.0031,0.0379,0.1098,seen,R1
+met:435727,Rococo,Mannerism (Late Renaissance),0.9618,0.0118,0.9618,0.0061,0.001,0.011,0.0083,unseen,R7
+met:435737,Rococo,Baroque,0.4291,0.4291,0.2124,0.0398,0.0008,0.3008,0.0172,unseen,R2a
+met:435740,Rococo,Mannerism (Late Renaissance),0.4798,0.022,0.4798,0.0398,0.0074,0.2763,0.1748,unseen,R2a
+met:435741,Rococo,Mannerism (Late Renaissance),0.6187,0.0929,0.6187,0.044,0.0055,0.174,0.0649,unseen,R2a
+met:435742,Rococo,Rococo,0.468,0.0218,0.4114,0.0202,0.0011,0.468,0.0775,unseen,R2a
+met:435743,Rococo,Mannerism (Late Renaissance),0.791,0.0042,0.791,0.0198,0.0018,0.1557,0.0275,unseen,R2a
+met:435744,Rococo,Rococo,0.554,0.1224,0.2308,0.0548,0.0035,0.554,0.0344,unseen,R2a
+met:435746,Rococo,Baroque,0.3555,0.3555,0.0789,0.0352,0.0107,0.1964,0.3233,unseen,R2a
+met:435747,Rococo,Mannerism (Late Renaissance),0.8263,0.0392,0.8263,0.0237,0.0012,0.0728,0.0368,unseen,R2a
+met:435755,Baroque,Mannerism (Late Renaissance),0.9615,0.008,0.9615,0.0106,0.0011,0.0161,0.0027,seen,R7
+met:435756,Baroque,Romanticism,0.4358,0.2774,0.0884,0.0817,0.0116,0.105,0.4358,seen,R7
+met:435759,Northern Renaissance,Baroque,0.6353,0.6353,0.1273,0.1731,0.0079,0.0196,0.0368,unseen,R1
+met:435760,Northern Renaissance,Northern Renaissance,0.961,0.0032,0.0201,0.961,0.0003,0.0106,0.0048,unseen,R2c
+met:435762,Northern Renaissance,Northern Renaissance,0.9714,0.0088,0.0078,0.9714,0.0025,0.0081,0.0014,unseen,R1
+met:435763,Northern Renaissance,Northern Renaissance,0.9392,0.0064,0.0395,0.9392,0.0013,0.007,0.0066,unseen,R7
+met:435764,Northern Renaissance,Northern Renaissance,0.925,0.0074,0.031,0.925,0.0041,0.0264,0.0062,unseen,R7
+met:435765,Northern Renaissance,Northern Renaissance,0.9439,0.0058,0.0307,0.9439,0.0024,0.0144,0.0028,unseen,R2c
+met:435766,Northern Renaissance,Northern Renaissance,0.9303,0.0108,0.0228,0.9303,0.0035,0.0304,0.0022,unseen,R1
+met:435769,Baroque,Rococo,0.6477,0.1576,0.0632,0.0659,0.0119,0.6477,0.0537,unseen,R7
+met:435770,Baroque,Rococo,0.7882,0.1401,0.0252,0.0427,0.0005,0.7882,0.0033,unseen,R7
+met:435771,Baroque,Baroque,0.4514,0.4514,0.0547,0.0724,0.0651,0.3146,0.0418,unseen,R7
+met:435772,Baroque,Baroque,0.6188,0.6188,0.0998,0.0773,0.0391,0.1042,0.0607,unseen,R7
+met:435774,Realism,Realism,0.5637,0.0387,0.0912,0.056,0.5637,0.0517,0.1988,seen,R2a
+met:435776,Northern Renaissance,Northern Renaissance,0.9242,0.0098,0.013,0.9242,0.0008,0.0449,0.0073,unseen,R2c
+met:435778,Mannerism (Late Renaissance),Northern Renaissance,0.7982,0.0041,0.1774,0.7982,0.0011,0.0183,0.0009,unseen,R7
+met:435779,Baroque,Northern Renaissance,0.6191,0.005,0.3576,0.6191,0.0002,0.0148,0.0033,unseen,R7
+met:435804,Northern Renaissance,Northern Renaissance,0.975,0.003,0.0078,0.975,0.0011,0.0119,0.0011,unseen,R7
+met:435809,Northern Renaissance,Northern Renaissance,0.875,0.0207,0.0281,0.875,0.0172,0.028,0.031,seen,R1
+met:435810,Baroque,Romanticism,0.3426,0.1569,0.0969,0.1817,0.15,0.0719,0.3426,unseen,R2a
+met:435813,Baroque,Baroque,0.6017,0.6017,0.097,0.1041,0.004,0.1728,0.0205,unseen,R2a
+met:435814,Baroque,Baroque,0.468,0.468,0.1608,0.0531,0.2497,0.0312,0.0372,unseen,R2a
+met:435818,Northern Renaissance,Northern Renaissance,0.8193,0.0057,0.1551,0.8193,0.0016,0.0155,0.0027,unseen,R2a
+met:435819,Northern Renaissance,Northern Renaissance,0.7472,0.0258,0.0713,0.7472,0.0037,0.145,0.007,unseen,R2a
+met:435820,Northern Renaissance,Northern Renaissance,0.9641,0.0009,0.0181,0.9641,0.001,0.0147,0.0011,unseen,R7
+met:435833,Baroque,Baroque,0.6512,0.6512,0.0475,0.0641,0.0091,0.1997,0.0284,unseen,R7
+met:435835,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.5116,0.0362,0.5116,0.031,0.0009,0.4154,0.0049,unseen,R7
+met:435837,Northern Renaissance,Northern Renaissance,0.8999,0.0036,0.0806,0.8999,0.0029,0.0111,0.0019,unseen,R2c
+met:435838,Northern Renaissance,Northern Renaissance,0.9529,0.0067,0.0234,0.9529,0.0004,0.0156,0.001,seen,R1
+met:435842,Baroque,Romanticism,0.5989,0.1246,0.0945,0.0655,0.0691,0.0474,0.5989,unseen,R7
+met:435843,Baroque,Baroque,0.7227,0.7227,0.0735,0.0452,0.035,0.0727,0.0508,unseen,R7
+met:435858,Rococo,Romanticism,0.7291,0.0512,0.0476,0.0372,0.0167,0.1182,0.7291,unseen,R7
+met:435861,Baroque,Baroque,0.5712,0.5712,0.0499,0.0254,0.0022,0.3469,0.0044,unseen,R7
+met:435864,Baroque,Rococo,0.8323,0.0267,0.0627,0.0325,0.0113,0.8323,0.0346,unseen,R2a
+met:435886,Baroque,Baroque,0.7777,0.7777,0.0822,0.0797,0.0094,0.0358,0.0152,unseen,R2a
+met:435894,Baroque,Mannerism (Late Renaissance),0.9104,0.0506,0.9104,0.0191,0.0005,0.017,0.0025,unseen,R7
+met:435896,Northern Renaissance,Mannerism (Late Renaissance),0.44,0.1485,0.44,0.2832,0.0108,0.03,0.0874,seen,R1
+met:435898,Northern Renaissance,Northern Renaissance,0.9667,0.008,0.0141,0.9667,0.0014,0.0079,0.002,seen,R1
+met:435899,Northern Renaissance,Northern Renaissance,0.5686,0.1747,0.1651,0.5686,0.0054,0.0314,0.055,seen,R1
+met:435900,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.7373,0.1571,0.7373,0.054,0.0016,0.0434,0.0066,unseen,R2a
+met:435905,Baroque,Rococo,0.6094,0.0305,0.0761,0.0609,0.0347,0.6094,0.1883,seen,R2a
+met:435906,Baroque,Rococo,0.7573,0.0348,0.0423,0.0698,0.0024,0.7573,0.0934,seen,R2a
+met:435907,Baroque,Rococo,0.3822,0.0462,0.0838,0.0887,0.0781,0.3822,0.321,seen,R2a
+met:435908,Baroque,Romanticism,0.5132,0.1009,0.1381,0.0791,0.0238,0.1449,0.5132,seen,R2a
+met:435909,Baroque,Rococo,0.2626,0.1558,0.229,0.1079,0.0615,0.2626,0.1832,seen,R2a
+met:435912,Northern Renaissance,Mannerism (Late Renaissance),0.723,0.0122,0.723,0.1103,0.0391,0.0473,0.0682,unseen,R7
+met:435914,Northern Renaissance,Northern Renaissance,0.9499,0.004,0.0281,0.9499,0.0022,0.0147,0.001,unseen,R2a
+met:435916,Northern Renaissance,Baroque,0.4596,0.4596,0.0802,0.0744,0.0114,0.362,0.0122,unseen,R7
+met:435917,Northern Renaissance,Northern Renaissance,0.9583,0.0082,0.0249,0.9583,0.0013,0.0051,0.0022,unseen,R7
+met:435918,Baroque,Baroque,0.7785,0.7785,0.0543,0.0299,0.0097,0.0996,0.0279,unseen,R7
+met:435923,Romanticism,Realism,0.4517,0.0431,0.0756,0.0963,0.4517,0.0834,0.2498,unseen,R2a
+met:435945,Northern Renaissance,Northern Renaissance,0.8279,0.0398,0.0463,0.8279,0.0008,0.0821,0.003,unseen,R7
+met:435948,Northern Renaissance,Northern Renaissance,0.4484,0.0193,0.3045,0.4484,0.0973,0.0888,0.0416,unseen,R7
+met:435950,Northern Renaissance,Northern Renaissance,0.5209,0.1611,0.2493,0.5209,0.0165,0.0365,0.0157,unseen,R7
+met:435951,Northern Renaissance,Northern Renaissance,0.486,0.0141,0.2902,0.486,0.0365,0.147,0.0263,unseen,R7
+met:435953,Northern Renaissance,Northern Renaissance,0.9079,0.0074,0.0256,0.9079,0.0078,0.0214,0.03,unseen,R7
+met:435954,Northern Renaissance,Romanticism,0.3096,0.0262,0.1688,0.221,0.211,0.0634,0.3096,unseen,R7
+met:435955,Northern Renaissance,Mannerism (Late Renaissance),0.7756,0.0103,0.7756,0.2005,0.0042,0.0084,0.0011,unseen,R7
+met:435956,Northern Renaissance,Northern Renaissance,0.5378,0.0627,0.2517,0.5378,0.0046,0.1361,0.0071,unseen,R7
+met:435958,Northern Renaissance,Rococo,0.7071,0.1223,0.0971,0.0591,0.0047,0.7071,0.0098,unseen,R7
+met:435963,Realism,Romanticism,0.4987,0.0265,0.1251,0.096,0.2116,0.0421,0.4987,unseen,R2a
+met:435964,Realism,Romanticism,0.3874,0.0996,0.0878,0.0885,0.3009,0.0357,0.3874,unseen,R2a
+met:435965,Realism,Romanticism,0.6529,0.0117,0.0709,0.0579,0.1607,0.0458,0.6529,unseen,R2a
+met:435966,Realism,Realism,0.5447,0.0315,0.0965,0.0795,0.5447,0.0725,0.1754,unseen,R2a
+met:435968,Realism,Realism,0.5963,0.0356,0.0874,0.0689,0.5963,0.0768,0.1351,unseen,R2a
+met:435969,Realism,Romanticism,0.5047,0.036,0.1101,0.1024,0.1796,0.0672,0.5047,unseen,R2a
+met:435971,Realism,Romanticism,0.4058,0.0826,0.0679,0.1016,0.1927,0.1495,0.4058,unseen,R2a
+met:435975,Realism,Realism,0.7631,0.0376,0.0641,0.0459,0.7631,0.0497,0.0396,unseen,R2a
+met:435977,Realism,Realism,0.4281,0.0317,0.0741,0.0458,0.4281,0.1243,0.296,unseen,R2a
+met:435978,Realism,Romanticism,0.555,0.0205,0.0767,0.0733,0.1756,0.0988,0.555,unseen,R2a
+met:435979,Realism,Romanticism,0.5379,0.0907,0.1169,0.0701,0.1533,0.0311,0.5379,unseen,R2a
+met:435980,Realism,Romanticism,0.2967,0.0336,0.2636,0.0899,0.1704,0.1459,0.2967,unseen,R2a
+met:435981,Realism,Romanticism,0.659,0.0633,0.135,0.0276,0.0176,0.0975,0.659,unseen,R2a
+met:435983,Realism,Romanticism,0.5299,0.0742,0.1017,0.0721,0.1628,0.0592,0.5299,unseen,R2a
+met:435985,Realism,Baroque,0.4679,0.4679,0.1029,0.125,0.0012,0.2992,0.0038,unseen,R2a
+met:435986,Realism,Northern Renaissance,0.2727,0.119,0.0779,0.2727,0.2216,0.1366,0.1722,unseen,R2a
+met:435989,Realism,Realism,0.5983,0.0517,0.1073,0.0652,0.5983,0.041,0.1365,unseen,R2a
+met:435990,Realism,Realism,0.3042,0.1255,0.1295,0.0835,0.3042,0.0647,0.2926,unseen,R2a
+met:435998,Rococo,Rococo,0.8999,0.019,0.0503,0.0249,0.0017,0.8999,0.0042,unseen,R7
+met:436000,Realism,Realism,0.3727,0.1698,0.2313,0.0731,0.3727,0.0454,0.1077,unseen,R2a
+met:436003,Realism,Romanticism,0.5059,0.0166,0.0588,0.3199,0.0793,0.0196,0.5059,unseen,R2a
+met:436006,Realism,Romanticism,0.6099,0.0269,0.1227,0.0643,0.1143,0.0621,0.6099,unseen,R2a
+met:436008,Realism,Baroque,0.6009,0.6009,0.0908,0.0482,0.1375,0.0262,0.0964,unseen,R2a
+met:436009,Realism,Realism,0.4173,0.0305,0.0619,0.0601,0.4173,0.0545,0.3757,unseen,R2a
+met:436010,Realism,Romanticism,0.3942,0.0568,0.0559,0.0654,0.364,0.0637,0.3942,unseen,R2a
+met:436011,Realism,Realism,0.6054,0.0418,0.1098,0.0595,0.6054,0.0538,0.1297,unseen,R2a
+met:436012,Realism,Romanticism,0.5262,0.0226,0.1213,0.0815,0.1822,0.0662,0.5262,unseen,R2a
+met:436013,Realism,Realism,0.4654,0.046,0.0876,0.0689,0.4654,0.0605,0.2716,unseen,R2a
+met:436015,Realism,Baroque,0.8515,0.8515,0.0486,0.0334,0.0135,0.0394,0.0135,unseen,R2a
+met:436017,Realism,Realism,0.3648,0.1106,0.0583,0.1707,0.3648,0.0302,0.2655,unseen,R2a
+met:436018,Realism,Romanticism,0.4505,0.0637,0.1327,0.2104,0.0794,0.0633,0.4505,unseen,R2a
+met:436019,Realism,Romanticism,0.3518,0.3032,0.0649,0.0547,0.2093,0.016,0.3518,unseen,R2a
+met:436020,Realism,Realism,0.5133,0.0754,0.0811,0.0749,0.5133,0.0682,0.1872,unseen,R2a
+met:436021,Realism,Romanticism,0.4261,0.0248,0.121,0.0753,0.2908,0.062,0.4261,unseen,R2a
+met:436024,Realism,Romanticism,0.4737,0.0893,0.1098,0.076,0.0713,0.1798,0.4737,unseen,R2a
+met:436025,Realism,Realism,0.3782,0.0423,0.0911,0.0803,0.3782,0.1024,0.3058,unseen,R2a
+met:436034,Northern Renaissance,Northern Renaissance,0.7774,0.0091,0.1901,0.7774,0.0029,0.0154,0.0051,seen,R2a
+met:436035,Northern Renaissance,Mannerism (Late Renaissance),0.8573,0.0051,0.8573,0.1243,0.001,0.0096,0.0027,seen,R2a
+met:436044,Northern Renaissance,Northern Renaissance,0.9789,0.0033,0.0086,0.9789,0.0005,0.0076,0.001,seen,R2c
+met:436049,Baroque,Rococo,0.7964,0.0743,0.096,0.0273,0.0013,0.7964,0.0047,unseen,R2a
+met:436060,Baroque,Baroque,0.4328,0.4328,0.0675,0.0497,0.0033,0.4029,0.0437,unseen,R7
+met:436061,Baroque,Baroque,0.3109,0.3109,0.0813,0.0601,0.047,0.3088,0.1918,seen,R2a
+met:436062,Baroque,Romanticism,0.3708,0.2138,0.1305,0.0538,0.0378,0.1934,0.3708,seen,R2a
+met:436063,Baroque,Romanticism,0.4775,0.1436,0.0745,0.0526,0.0276,0.2242,0.4775,seen,R2a
+met:436064,Baroque,Romanticism,0.4999,0.224,0.0744,0.066,0.0086,0.1272,0.4999,seen,R2a
+met:436065,Baroque,Baroque,0.3515,0.3515,0.1008,0.0566,0.0096,0.2215,0.26,seen,R2c
+met:436077,Baroque,Baroque,0.4643,0.4643,0.0512,0.0996,0.0266,0.1911,0.1672,unseen,R2a
+met:436078,Baroque,Mannerism (Late Renaissance),0.6204,0.0073,0.6204,0.0485,0.0032,0.262,0.0587,unseen,R2a
+met:436079,Rococo,Rococo,0.8554,0.0742,0.0354,0.0276,0.0016,0.8554,0.0058,unseen,R7
+met:436081,Realism,Realism,0.7241,0.064,0.0737,0.0632,0.7241,0.0499,0.025,seen,R2a
+met:436083,Realism,Realism,0.7024,0.0329,0.0799,0.0657,0.7024,0.061,0.0582,seen,R2a
+met:436084,Realism,Realism,0.7666,0.0439,0.0713,0.0454,0.7666,0.034,0.0388,seen,R2a
+met:436085,Realism,Realism,0.7127,0.0286,0.0954,0.0722,0.7127,0.0519,0.0392,seen,R2a
+met:436086,Realism,Realism,0.697,0.0385,0.0923,0.0585,0.697,0.0386,0.075,seen,R2a
+met:436088,Realism,Realism,0.8283,0.0226,0.0508,0.0396,0.8283,0.037,0.0217,seen,R2a
+met:436090,Realism,Realism,0.6884,0.0455,0.0623,0.0674,0.6884,0.0445,0.0919,seen,R2a
+met:436091,Realism,Romanticism,0.4422,0.0454,0.0627,0.1595,0.2657,0.0244,0.4422,seen,R2a
+met:436092,Realism,Romanticism,0.4388,0.0538,0.069,0.0576,0.3225,0.0583,0.4388,seen,R2a
+met:436093,Realism,Romanticism,0.4259,0.0514,0.0847,0.0627,0.2302,0.145,0.4259,seen,R2a
+met:436096,Northern Renaissance,Northern Renaissance,0.9484,0.011,0.0127,0.9484,0.0025,0.0068,0.0186,unseen,R1
+met:436097,Northern Renaissance,Northern Renaissance,0.7772,0.0517,0.0962,0.7772,0.008,0.0175,0.0493,unseen,R1
+met:436098,Northern Renaissance,Northern Renaissance,0.7356,0.0107,0.2227,0.7356,0.0025,0.0202,0.0083,unseen,R1
+met:436100,Northern Renaissance,Northern Renaissance,0.9807,0.0024,0.0102,0.9807,0.0003,0.006,0.0004,unseen,R1
+met:436103,Northern Renaissance,Northern Renaissance,0.9323,0.0056,0.0421,0.9323,0.0016,0.0155,0.0028,unseen,R2a
+met:436114,Romanticism,Baroque,0.7264,0.7264,0.1537,0.0827,0.0075,0.0184,0.0112,unseen,R2a
+met:436115,Romanticism,Baroque,0.8709,0.8709,0.0305,0.0351,0.0022,0.0454,0.016,unseen,R2a
+met:436175,Romanticism,Realism,0.3985,0.0807,0.0764,0.039,0.3985,0.0813,0.3241,seen,R2a
+met:436176,Romanticism,Romanticism,0.4278,0.0444,0.3073,0.0541,0.1049,0.0615,0.4278,seen,R2a
+met:436177,Romanticism,Realism,0.4047,0.0972,0.0784,0.0931,0.4047,0.0585,0.2682,seen,R2a
+met:436178,Romanticism,Romanticism,0.4083,0.2388,0.0862,0.0547,0.1579,0.0542,0.4083,seen,R2a
+met:436179,Romanticism,Romanticism,0.7099,0.042,0.117,0.042,0.0308,0.0584,0.7099,seen,R2a
+met:436182,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9262,0.0149,0.9262,0.0355,0.0002,0.0214,0.0019,unseen,R2a
+met:436183,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.7428,0.0715,0.7428,0.0764,0.0028,0.0841,0.0223,unseen,R2a
+met:436186,Rococo,Baroque,0.4988,0.4988,0.3775,0.0845,0.0023,0.0311,0.0058,unseen,R7
+met:436191,Realism,Mannerism (Late Renaissance),0.2937,0.1468,0.2937,0.1818,0.0438,0.0435,0.2905,unseen,R2a
+met:436192,Realism,Romanticism,0.3387,0.1535,0.1018,0.066,0.192,0.148,0.3387,unseen,R2a
+met:436193,Realism,Realism,0.6364,0.0434,0.073,0.0901,0.6364,0.0789,0.0782,unseen,R2a
+met:436195,Realism,Realism,0.7341,0.0422,0.0623,0.0509,0.7341,0.0521,0.0585,unseen,R2a
+met:436196,Realism,Realism,0.6331,0.0555,0.067,0.0622,0.6331,0.0833,0.099,unseen,R2a
+met:436198,Baroque,Baroque,0.8233,0.8233,0.07,0.046,0.0044,0.0435,0.0129,unseen,R2a
+met:436199,Rococo,Baroque,0.7533,0.7533,0.0565,0.0366,0.0075,0.11,0.036,unseen,R7
+met:436201,Rococo,Baroque,0.721,0.721,0.0694,0.0401,0.0041,0.1035,0.0619,unseen,R7
+met:436203,Rococo,Mannerism (Late Renaissance),0.852,0.0159,0.852,0.0321,0.003,0.0709,0.0262,unseen,R7
+met:436205,Baroque,Baroque,0.4905,0.4905,0.1354,0.1623,0.0048,0.1653,0.0418,unseen,R7
+met:436209,Baroque,Baroque,0.8772,0.8772,0.0402,0.0293,0.0087,0.0359,0.0088,seen,R2a
+met:436210,Baroque,Baroque,0.9562,0.9562,0.0177,0.0173,0.0007,0.007,0.001,seen,R2a
+met:436211,Baroque,Baroque,0.4001,0.4001,0.1819,0.0909,0.1309,0.0127,0.1834,unseen,R2a
+met:436212,Baroque,Romanticism,0.5928,0.1393,0.0695,0.0451,0.0335,0.1198,0.5928,unseen,R7
+met:436213,Rococo,Rococo,0.8933,0.0119,0.0678,0.0225,0.0014,0.8933,0.0031,unseen,R7
+met:436214,Rococo,Rococo,0.9546,0.0033,0.0252,0.012,0.0015,0.9546,0.0035,unseen,R7
+met:436216,Rococo,Mannerism (Late Renaissance),0.4218,0.0201,0.4218,0.28,0.001,0.2756,0.0014,unseen,R7
+met:436217,Rococo,Rococo,0.8991,0.0073,0.0515,0.0248,0.0018,0.8991,0.0155,unseen,R7
+met:436221,Baroque,Baroque,0.7435,0.7435,0.0972,0.0785,0.0011,0.0698,0.0099,unseen,R7
+met:436229,Baroque,Rococo,0.3834,0.0338,0.0838,0.0941,0.0277,0.3834,0.3771,unseen,R7
+met:436230,Rococo,Baroque,0.5256,0.5256,0.0901,0.0456,0.022,0.2385,0.0783,unseen,R7
+met:436235,Rococo,Rococo,0.9516,0.0028,0.0243,0.0163,0.0024,0.9516,0.0028,unseen,R7
+met:436236,Rococo,Mannerism (Late Renaissance),0.9759,0.0039,0.9759,0.0037,0.0026,0.0068,0.0071,unseen,R7
+met:436238,Rococo,Rococo,0.8298,0.0669,0.0431,0.0482,0.0026,0.8298,0.0094,unseen,R7
+met:436245,Northern Renaissance,Northern Renaissance,0.9636,0.0017,0.0268,0.9636,0.0007,0.0061,0.0011,seen,R2a
+met:436246,Northern Renaissance,Northern Renaissance,0.9674,0.0104,0.0085,0.9674,0.0008,0.0118,0.0011,unseen,R7
+met:436248,Baroque,Rococo,0.399,0.1932,0.0502,0.2322,0.0302,0.399,0.0951,unseen,R7
+met:436253,Baroque,Baroque,0.6054,0.6054,0.1028,0.052,0.0116,0.1461,0.0821,unseen,R2a
+met:436254,Baroque,Baroque,0.838,0.838,0.0766,0.047,0.0142,0.0126,0.0115,unseen,R2a
+met:436256,Baroque,Rococo,0.3664,0.2493,0.2095,0.0652,0.006,0.3664,0.1036,unseen,R1
+met:436257,Baroque,Baroque,0.695,0.695,0.2144,0.0282,0.0082,0.0222,0.032,unseen,R1
+met:436261,Baroque,Baroque,0.8398,0.8398,0.0422,0.0341,0.011,0.0205,0.0524,unseen,R2a
+met:436262,Baroque,Baroque,0.8542,0.8542,0.053,0.0336,0.004,0.0389,0.0164,unseen,R2a
+met:436263,Baroque,Northern Renaissance,0.8282,0.1162,0.0276,0.8282,0.0026,0.0177,0.0077,unseen,R2c
+met:436264,Baroque,Northern Renaissance,0.7743,0.0176,0.093,0.7743,0.0007,0.0982,0.0162,unseen,R2c
+met:436266,Baroque,Baroque,0.4808,0.4808,0.0685,0.0574,0.0142,0.3203,0.0587,unseen,R2a
+met:436267,Baroque,Baroque,0.7648,0.7648,0.055,0.0375,0.0306,0.0276,0.0845,unseen,R2a
+met:436268,Rococo,Mannerism (Late Renaissance),0.957,0.0032,0.957,0.0063,0.0013,0.0192,0.013,unseen,R7
+met:436269,Rococo,Mannerism (Late Renaissance),0.8785,0.0087,0.8785,0.0066,0.0024,0.0375,0.0663,unseen,R7
+met:436271,Northern Renaissance,Northern Renaissance,0.877,0.0368,0.0733,0.877,0.0018,0.008,0.0032,unseen,R7
+met:436272,Northern Renaissance,Northern Renaissance,0.9747,0.0056,0.0103,0.9747,0.0009,0.005,0.0034,unseen,R7
+met:436282,Northern Renaissance,Northern Renaissance,0.9619,0.0056,0.0186,0.9619,0.0012,0.0079,0.0048,unseen,R1
+met:436283,Northern Renaissance,Northern Renaissance,0.9439,0.0077,0.0167,0.9439,0.0038,0.0129,0.015,unseen,R2c
+met:436284,Northern Renaissance,Northern Renaissance,0.9364,0.0215,0.0239,0.9364,0.0015,0.0158,0.0011,unseen,R1
+met:436286,Northern Renaissance,Northern Renaissance,0.9757,0.003,0.0092,0.9757,0.0015,0.0097,0.0009,unseen,R7
+met:436287,Northern Renaissance,Northern Renaissance,0.9335,0.0094,0.0231,0.9335,0.0036,0.0265,0.0039,unseen,R7
+met:436288,Baroque,Baroque,0.6019,0.6019,0.1811,0.0236,0.0058,0.0285,0.1591,unseen,R7
+met:436292,Realism,Realism,0.432,0.1892,0.2284,0.0342,0.432,0.0641,0.0521,unseen,R2a
+met:436296,Realism,Romanticism,0.4112,0.2963,0.0858,0.0768,0.1027,0.0272,0.4112,unseen,R2a
+met:436297,Realism,Romanticism,0.3603,0.3435,0.0541,0.0943,0.081,0.0668,0.3603,unseen,R2a
+met:436301,Baroque,Mannerism (Late Renaissance),0.9851,0.0091,0.9851,0.0022,0.0004,0.0018,0.0015,unseen,R7
+met:436302,Baroque,Rococo,0.3401,0.2877,0.2698,0.0374,0.007,0.3401,0.058,unseen,R7
+met:436305,Baroque,Mannerism (Late Renaissance),0.3599,0.1055,0.3599,0.1728,0.2247,0.1067,0.0305,unseen,R7
+met:436310,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.5002,0.1154,0.5002,0.2741,0.0025,0.0846,0.0231,seen,R2a
+met:436318,Romanticism,Romanticism,0.4019,0.0187,0.0986,0.0517,0.3803,0.0489,0.4019,unseen,R2a
+met:436319,Rococo,Baroque,0.7545,0.7545,0.0664,0.048,0.005,0.1049,0.0212,seen,R2a
+met:436320,Rococo,Rococo,0.9441,0.0019,0.0361,0.0155,0.0007,0.9441,0.0018,seen,R2a
+met:436321,Rococo,Rococo,0.5326,0.313,0.0472,0.0458,0.0178,0.5326,0.0436,seen,R2a
+met:436323,Rococo,Rococo,0.6425,0.2546,0.0591,0.0344,0.0021,0.6425,0.0074,seen,R2a
+met:436324,Rococo,Baroque,0.8963,0.8963,0.029,0.0213,0.0078,0.0189,0.0267,seen,R2a
+met:436325,Rococo,Rococo,0.555,0.209,0.1126,0.0874,0.0099,0.555,0.0261,seen,R2a
+met:436327,Rococo,Rococo,0.9172,0.0028,0.0403,0.0303,0.0007,0.9172,0.0087,seen,R2a
+met:436329,Realism,Baroque,0.7006,0.7006,0.0431,0.1287,0.0258,0.0359,0.066,unseen,R2a
+met:436336,Northern Renaissance,Northern Renaissance,0.8754,0.0194,0.0354,0.8754,0.0063,0.0182,0.0453,unseen,R7
+met:436337,Northern Renaissance,Northern Renaissance,0.8638,0.021,0.0422,0.8638,0.0211,0.0285,0.0235,unseen,R7
+met:436344,Baroque,Baroque,0.6281,0.6281,0.186,0.113,0.0038,0.0455,0.0237,unseen,R7
+met:436345,Baroque,Mannerism (Late Renaissance),0.2536,0.2468,0.2536,0.1526,0.0417,0.1192,0.1861,unseen,R7
+met:436346,Baroque,Romanticism,0.464,0.2212,0.1439,0.0361,0.0198,0.115,0.464,unseen,R7
+met:436347,Baroque,Northern Renaissance,0.4171,0.1569,0.0838,0.4171,0.1578,0.0788,0.1056,unseen,R7
+met:436397,Baroque,Baroque,0.7997,0.7997,0.0634,0.0623,0.0053,0.0569,0.0125,unseen,R7
+met:436398,Baroque,Rococo,0.4762,0.3373,0.0638,0.0956,0.0077,0.4762,0.0194,unseen,R7
+met:436404,Rococo,Baroque,0.4286,0.4286,0.0736,0.1006,0.0064,0.3156,0.0752,unseen,R7
+met:436409,Northern Renaissance,Mannerism (Late Renaissance),0.3829,0.3733,0.3829,0.1288,0.0159,0.0213,0.0779,unseen,R7
+met:436410,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.3613,0.2356,0.3613,0.2763,0.003,0.0962,0.0276,unseen,R1
+met:436411,Northern Renaissance,Northern Renaissance,0.9767,0.0045,0.0102,0.9767,0.001,0.0065,0.0012,unseen,R7
+met:436414,Northern Renaissance,Northern Renaissance,0.9059,0.0072,0.0256,0.9059,0.0137,0.0213,0.0264,unseen,R7
+met:436424,Baroque,Baroque,0.7437,0.7437,0.0311,0.0358,0.0695,0.044,0.0758,unseen,R2a
+met:436425,Baroque,Romanticism,0.4034,0.3259,0.0477,0.0736,0.0922,0.0571,0.4034,unseen,R2a
+met:436427,Baroque,Baroque,0.5701,0.5701,0.2935,0.0236,0.0069,0.042,0.0639,unseen,R2a
+met:436433,Rococo,Rococo,0.4823,0.2865,0.0998,0.0545,0.0389,0.4823,0.038,unseen,R2a
+met:436434,Rococo,Rococo,0.8689,0.0226,0.0461,0.0388,0.0077,0.8689,0.0158,unseen,R2a
+met:436436,Rococo,Rococo,0.9124,0.0071,0.0595,0.0144,0.0016,0.9124,0.0051,unseen,R2a
+met:436440,Rococo,Rococo,0.5108,0.2801,0.0984,0.0499,0.0068,0.5108,0.0539,unseen,R2a
+met:436443,Mannerism (Late Renaissance),Northern Renaissance,0.6086,0.2674,0.0702,0.6086,0.0138,0.0231,0.0169,seen,R7
+met:436453,Baroque,Baroque,0.617,0.617,0.3145,0.0361,0.0013,0.0291,0.002,unseen,R2a
+met:436455,Romanticism,Northern Renaissance,0.6175,0.0465,0.0862,0.6175,0.001,0.2432,0.0057,unseen,R2a
+met:436476,Northern Renaissance,Northern Renaissance,0.9524,0.0053,0.0162,0.9524,0.0032,0.0187,0.0042,unseen,R7
+met:436477,Northern Renaissance,Northern Renaissance,0.9627,0.0063,0.0152,0.9627,0.0016,0.0125,0.0017,unseen,R7
+met:436480,Northern Renaissance,Northern Renaissance,0.9665,0.0049,0.0072,0.9665,0.0024,0.0109,0.0081,unseen,R7
+met:436485,Baroque,Baroque,0.8283,0.8283,0.0405,0.0238,0.0126,0.0773,0.0174,unseen,R7
+met:436494,Mannerism (Late Renaissance),Northern Renaissance,0.9627,0.014,0.0142,0.9627,0.0007,0.0046,0.0038,unseen,R7
+met:436499,Mannerism (Late Renaissance),Northern Renaissance,0.9543,0.0046,0.022,0.9543,0.0013,0.0138,0.004,unseen,R7
+met:436503,Baroque,Mannerism (Late Renaissance),0.7778,0.1451,0.7778,0.0346,0.0033,0.0349,0.0042,unseen,R2a
+met:436520,Baroque,Rococo,0.8727,0.0025,0.0895,0.0216,0.002,0.8727,0.0117,unseen,R7
+met:436523,Northern Renaissance,Northern Renaissance,0.9846,0.0031,0.0058,0.9846,0.0012,0.0042,0.0011,seen,R7
+met:436538,Northern Renaissance,Northern Renaissance,0.9737,0.0077,0.01,0.9737,0.0009,0.0065,0.0011,unseen,R7
+met:436539,Northern Renaissance,Mannerism (Late Renaissance),0.5739,0.0495,0.5739,0.2049,0.0018,0.1651,0.0047,unseen,R7
+met:436551,Romanticism,Rococo,0.6314,0.0701,0.0851,0.0772,0.0614,0.6314,0.0747,unseen,R2a
+met:436554,Romanticism,Rococo,0.4743,0.1587,0.029,0.3086,0.0015,0.4743,0.0279,unseen,R2c
+met:436555,Baroque,Baroque,0.9175,0.9175,0.0288,0.0143,0.0031,0.0274,0.0089,unseen,R2a
+met:436556,Baroque,Baroque,0.7917,0.7917,0.0507,0.0363,0.0094,0.0209,0.091,unseen,R2a
+met:436557,Baroque,Baroque,0.7998,0.7998,0.0486,0.0248,0.0061,0.0176,0.1031,unseen,R2a
+met:436558,Baroque,Baroque,0.824,0.824,0.0508,0.0276,0.0435,0.0384,0.0158,unseen,R2a
+met:436559,Baroque,Baroque,0.5519,0.5519,0.0748,0.0525,0.044,0.061,0.2158,unseen,R2a
+met:436560,Baroque,Baroque,0.6525,0.6525,0.0803,0.0472,0.0286,0.0494,0.142,unseen,R7
+met:436571,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9876,0.0012,0.9876,0.0059,0.0004,0.0044,0.0006,seen,R2a
+met:436572,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9724,0.0022,0.9724,0.0117,0.0016,0.0103,0.0018,seen,R1
+met:436573,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.981,0.0027,0.981,0.0058,0.0008,0.0091,0.0007,seen,R2a
+met:436574,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.8218,0.0384,0.8218,0.0439,0.0464,0.0372,0.0122,seen,R1
+met:436577,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.7503,0.2046,0.7503,0.0223,0.0014,0.0167,0.0047,seen,R2c
+met:436580,Rococo,Rococo,0.8045,0.0093,0.0788,0.0291,0.0032,0.8045,0.0751,seen,R2a
+met:436581,Rococo,Rococo,0.8904,0.0184,0.0433,0.0395,0.0044,0.8904,0.004,seen,R2a
+met:436582,Rococo,Romanticism,0.3512,0.0296,0.1639,0.1065,0.0084,0.3404,0.3512,seen,R2a
+met:436583,Rococo,Romanticism,0.5565,0.0284,0.1461,0.056,0.0094,0.2035,0.5565,seen,R2a
+met:436584,Rococo,Rococo,0.9495,0.0071,0.0236,0.017,0.0007,0.9495,0.0021,seen,R2a
+met:436586,Rococo,Rococo,0.8608,0.0092,0.0854,0.034,0.0023,0.8608,0.0083,seen,R2a
+met:436587,Rococo,Rococo,0.8496,0.0151,0.0685,0.0444,0.0037,0.8496,0.0187,seen,R2a
+met:436588,Rococo,Rococo,0.8014,0.0158,0.049,0.0884,0.0067,0.8014,0.0387,seen,R2a
+met:436590,Rococo,Romanticism,0.7136,0.0336,0.0704,0.0386,0.008,0.1357,0.7136,unseen,R7
+met:436593,Rococo,Baroque,0.6036,0.6036,0.1303,0.0589,0.0163,0.1553,0.0356,seen,R2a
+met:436594,Rococo,Baroque,0.6298,0.6298,0.0872,0.058,0.002,0.1755,0.0474,seen,R2a
+met:436595,Rococo,Baroque,0.737,0.737,0.1124,0.0624,0.0244,0.0424,0.0214,seen,R2a
+met:436597,Rococo,Baroque,0.9135,0.9135,0.0272,0.0193,0.0129,0.0156,0.0115,seen,R2a
+met:436598,Rococo,Baroque,0.9736,0.9736,0.0078,0.0088,0.0017,0.0077,0.0006,seen,R2a
+met:436599,Rococo,Baroque,0.9392,0.9392,0.0165,0.0126,0.0015,0.0288,0.0014,seen,R2a
+met:436600,Rococo,Baroque,0.8582,0.8582,0.0275,0.0587,0.0151,0.0277,0.0128,seen,R2c
+met:436601,Rococo,Rococo,0.3823,0.2593,0.0372,0.2803,0.0091,0.3823,0.0318,seen,R2c
+met:436604,Baroque,Baroque,0.7515,0.7515,0.1315,0.0764,0.0023,0.0296,0.0088,seen,R2a
+met:436607,Baroque,Baroque,0.8661,0.8661,0.0916,0.0324,0.0009,0.0072,0.0017,unseen,R7
+met:436615,Baroque,Rococo,0.2792,0.2723,0.094,0.1784,0.0401,0.2792,0.1359,unseen,R2a
+met:436624,Baroque,Baroque,0.8003,0.8003,0.0456,0.0891,0.0148,0.0229,0.0273,seen,R2a
+met:436625,Baroque,Baroque,0.5034,0.5034,0.1574,0.0459,0.0101,0.2533,0.03,seen,R2a
+met:436627,Baroque,Baroque,0.9292,0.9292,0.0247,0.0244,0.0044,0.0141,0.0033,seen,R7
+met:436628,Baroque,Baroque,0.3393,0.3393,0.1016,0.1122,0.2252,0.0713,0.1504,seen,R2c
+met:436630,Baroque,Baroque,0.5402,0.5402,0.0516,0.1499,0.0021,0.2413,0.015,unseen,R2a
+met:436634,Baroque,Baroque,0.3553,0.3553,0.3484,0.0453,0.0847,0.0513,0.1151,unseen,R7
+met:436636,Baroque,Northern Renaissance,0.5168,0.1668,0.0756,0.5168,0.1512,0.0404,0.0493,unseen,R7
+met:436637,Baroque,Baroque,0.8283,0.8283,0.041,0.0296,0.0418,0.0192,0.0401,unseen,R7
+met:436642,Baroque,Baroque,0.8729,0.8729,0.0441,0.0223,0.0013,0.0552,0.0042,unseen,R2a
+met:436647,Baroque,Baroque,0.4646,0.4646,0.0896,0.0408,0.0583,0.2585,0.0882,unseen,R7
+met:436648,Baroque,Baroque,0.4618,0.4618,0.0941,0.0771,0.1582,0.1257,0.0831,unseen,R7
+met:436652,Baroque,Baroque,0.7698,0.7698,0.045,0.0248,0.0927,0.0459,0.0218,unseen,R7
+met:436653,Baroque,Baroque,0.8885,0.8885,0.0268,0.0203,0.0233,0.0209,0.0201,unseen,R7
+met:436660,Northern Renaissance,Mannerism (Late Renaissance),0.8168,0.0026,0.8168,0.1503,0.0018,0.0115,0.017,unseen,R2a
+met:436667,Northern Renaissance,Northern Renaissance,0.9618,0.0107,0.0095,0.9618,0.0016,0.0153,0.0011,unseen,R2c
+met:436669,Northern Renaissance,Northern Renaissance,0.923,0.0129,0.0216,0.923,0.007,0.0337,0.0018,unseen,R2c
+met:436671,Baroque,Baroque,0.3644,0.3644,0.1912,0.0808,0.003,0.2681,0.0924,seen,R7
+met:436672,Baroque,Rococo,0.5802,0.2723,0.0836,0.0387,0.0021,0.5802,0.023,unseen,R7
+met:436675,Baroque,Mannerism (Late Renaissance),0.7019,0.1312,0.7019,0.056,0.0527,0.017,0.0412,unseen,R2a
+met:436676,Baroque,Romanticism,0.3086,0.3007,0.0843,0.0597,0.1339,0.1128,0.3086,unseen,R2a
+met:436677,Baroque,Rococo,0.6681,0.1748,0.0441,0.047,0.0099,0.6681,0.0561,unseen,R2a
+met:436679,Baroque,Baroque,0.9612,0.9612,0.01,0.0112,0.0019,0.012,0.0036,unseen,R2a
+met:436680,Baroque,Baroque,0.5224,0.5224,0.0522,0.0737,0.0119,0.3131,0.0266,unseen,R2a
+met:436693,Rococo,Rococo,0.609,0.3222,0.0339,0.0325,0.0004,0.609,0.0021,unseen,R7
+met:436702,Northern Renaissance,Northern Renaissance,0.9026,0.0044,0.0803,0.9026,0.0006,0.0113,0.0008,unseen,R7
+met:436705,Romanticism,Mannerism (Late Renaissance),0.4001,0.0849,0.4001,0.1801,0.0331,0.0464,0.2554,unseen,R2a
+met:436721,Northern Renaissance,Northern Renaissance,0.8074,0.0289,0.1494,0.8074,0.0007,0.0111,0.0025,unseen,R7
+met:436722,Northern Renaissance,Baroque,0.4077,0.4077,0.1325,0.2876,0.0381,0.1119,0.0222,unseen,R7
+met:436723,Northern Renaissance,Northern Renaissance,0.9451,0.011,0.0215,0.9451,0.0033,0.0068,0.0122,unseen,R7
+met:436724,Realism,Baroque,0.4029,0.4029,0.0656,0.0426,0.1704,0.0788,0.2397,unseen,R2a
+met:436739,Mannerism (Late Renaissance),Rococo,0.7714,0.0035,0.2097,0.0117,0.001,0.7714,0.0026,unseen,R7
+met:436741,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.8519,0.0312,0.8519,0.0537,0.027,0.0125,0.0236,unseen,R7
+met:436749,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.4485,0.1903,0.4485,0.1368,0.0651,0.0478,0.1115,unseen,R7
+met:436752,Baroque,Mannerism (Late Renaissance),0.7553,0.1761,0.7553,0.0117,0.0322,0.0144,0.0102,unseen,R2a
+met:436772,Realism,Realism,0.4026,0.0371,0.1202,0.1028,0.4026,0.0495,0.2879,seen,R2a
+met:436774,Realism,Rococo,0.6371,0.0895,0.0442,0.0497,0.0097,0.6371,0.1698,seen,R2a
+met:436776,Baroque,Baroque,0.8256,0.8256,0.0902,0.055,0.0107,0.0083,0.0102,unseen,R2a
+met:436781,Northern Renaissance,Northern Renaissance,0.7123,0.0204,0.2457,0.7123,0.0021,0.0113,0.0083,unseen,R7
+met:436782,Rococo,Baroque,0.3797,0.3797,0.1831,0.1271,0.0035,0.2693,0.0374,unseen,R7
+met:436784,Baroque,Baroque,0.2944,0.2944,0.1175,0.2323,0.0651,0.0831,0.2076,unseen,R7
+met:436788,Baroque,Baroque,0.9451,0.9451,0.0391,0.0088,0.0008,0.0044,0.0017,unseen,R7
+met:436789,Baroque,Baroque,0.799,0.799,0.0328,0.0408,0.0041,0.1058,0.0174,unseen,R7
+met:436790,Baroque,Baroque,0.7686,0.7686,0.1489,0.0298,0.0242,0.0181,0.0105,unseen,R7
+met:436791,Northern Renaissance,Northern Renaissance,0.9621,0.016,0.0137,0.9621,0.0006,0.0057,0.0018,unseen,R7
+met:436792,Northern Renaissance,Northern Renaissance,0.972,0.0011,0.0204,0.972,1e-04,0.0055,0.0009,unseen,R7
+met:436793,Northern Renaissance,Northern Renaissance,0.9422,0.0063,0.0363,0.9422,0.0017,0.0118,0.0016,unseen,R7
+met:436794,Northern Renaissance,Mannerism (Late Renaissance),0.9199,0.0007,0.9199,0.0644,0.0002,0.0146,0.0002,unseen,R7
+met:436795,Northern Renaissance,Northern Renaissance,0.9499,0.0054,0.0268,0.9499,0.0012,0.0152,0.0015,unseen,R7
+met:436796,Northern Renaissance,Baroque,0.6472,0.6472,0.1746,0.1579,0.0032,0.0116,0.0055,unseen,R7
+met:436797,Northern Renaissance,Northern Renaissance,0.9101,0.0091,0.0657,0.9101,0.002,0.0112,0.0018,unseen,R7
+met:436801,Northern Renaissance,Northern Renaissance,0.8416,0.0145,0.1153,0.8416,0.0034,0.0222,0.0031,unseen,R7
+met:436802,Northern Renaissance,Northern Renaissance,0.9491,0.0111,0.0266,0.9491,0.0007,0.0107,0.0018,unseen,R7
+met:436803,Northern Renaissance,Baroque,0.6633,0.6633,0.0468,0.1437,0.0029,0.1342,0.0091,unseen,R1
+met:436816,Baroque,Baroque,0.867,0.867,0.1,0.0143,0.0033,0.0103,0.0052,unseen,R7
+met:436817,Baroque,Baroque,0.9015,0.9015,0.0417,0.0165,0.0032,0.0147,0.0224,unseen,R7
+met:436818,Baroque,Baroque,0.6761,0.6761,0.0536,0.113,0.0012,0.1531,0.003,unseen,R7
+met:436821,Rococo,Rococo,0.9354,0.0041,0.0373,0.0178,0.0034,0.9354,0.0019,unseen,R7
+met:436823,Baroque,Rococo,0.9302,0.007,0.0354,0.0204,0.0015,0.9302,0.0055,unseen,R7
+met:436824,Baroque,Rococo,0.8543,0.0766,0.0417,0.0214,0.0022,0.8543,0.0038,unseen,R7
+met:436826,Realism,Realism,0.7409,0.0276,0.0763,0.0483,0.7409,0.0463,0.0607,unseen,R2a
+met:436827,Realism,Romanticism,0.4206,0.1258,0.1092,0.1111,0.0813,0.152,0.4206,unseen,R2a
+met:436830,Baroque,Baroque,0.7177,0.7177,0.0525,0.0516,0.0145,0.1489,0.0148,unseen,R7
+met:436831,Baroque,Realism,0.5539,0.1338,0.1122,0.0764,0.5539,0.0347,0.089,unseen,R7
+met:436832,Baroque,Romanticism,0.2998,0.2967,0.0902,0.0867,0.1223,0.1043,0.2998,unseen,R7
+met:436834,Northern Renaissance,Northern Renaissance,0.4043,0.3617,0.0375,0.4043,0.0371,0.1165,0.0429,unseen,R2a
+met:436835,Northern Renaissance,Mannerism (Late Renaissance),0.7736,0.0211,0.7736,0.1757,0.0028,0.0193,0.0074,unseen,R2a
+met:436836,Baroque,Mannerism (Late Renaissance),0.4786,0.0278,0.4786,0.4198,0.0012,0.0646,0.008,unseen,R2a
+met:436837,Rococo,Rococo,0.3501,0.0792,0.1254,0.111,0.0091,0.3501,0.3252,unseen,R1
+met:436843,Baroque,Rococo,0.5242,0.073,0.0691,0.0567,0.0419,0.5242,0.2351,unseen,R2a
+met:436845,Romanticism,Baroque,0.9219,0.9219,0.0363,0.0115,0.0046,0.015,0.0107,unseen,R2a
+met:436846,Baroque,Rococo,0.9063,0.0259,0.0281,0.0267,0.0032,0.9063,0.0098,unseen,R2a
+met:436847,Baroque,Rococo,0.9057,0.0239,0.0324,0.0301,0.0021,0.9057,0.0058,unseen,R2a
+met:436850,Romanticism,Rococo,0.7288,0.0128,0.0789,0.0393,0.0091,0.7288,0.1311,seen,R2a
+met:436853,Romanticism,Romanticism,0.4348,0.0224,0.1398,0.0699,0.0821,0.2511,0.4348,seen,R2a
+met:436861,Rococo,Mannerism (Late Renaissance),0.8125,0.1002,0.8125,0.0397,0.0046,0.0206,0.0224,unseen,R7
+met:436867,Realism,Realism,0.7537,0.0169,0.0818,0.0692,0.7537,0.0532,0.0252,seen,R2a
+met:436871,Baroque,Baroque,0.7464,0.7464,0.1458,0.0448,0.0055,0.0504,0.0071,unseen,R2a
+met:436872,Baroque,Romanticism,0.5317,0.2912,0.0411,0.0607,0.0183,0.057,0.5317,unseen,R2a
+met:436873,Baroque,Baroque,0.4271,0.4271,0.3478,0.0727,0.0066,0.1351,0.0107,unseen,R2a
+met:436874,Baroque,Baroque,0.8049,0.8049,0.0575,0.0281,0.0075,0.0788,0.0234,unseen,R2c
+met:436888,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.93,0.029,0.93,0.0175,0.0006,0.0184,0.0044,unseen,R2a
+met:436889,Baroque,Baroque,0.4006,0.4006,0.123,0.1426,0.0061,0.1833,0.1444,unseen,R7
+met:436890,Baroque,Romanticism,0.5483,0.0293,0.102,0.0978,0.0175,0.2051,0.5483,unseen,R7
+met:436891,Baroque,Northern Renaissance,0.579,0.0891,0.2442,0.579,0.0022,0.0189,0.0666,unseen,R7
+met:436902,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.5222,0.391,0.5222,0.0336,0.0003,0.0495,0.0035,unseen,R7
+met:436922,Mannerism (Late Renaissance),Northern Renaissance,0.8524,0.0498,0.0338,0.8524,0.0015,0.0576,0.0048,unseen,R7
+met:436926,Realism,Romanticism,0.4333,0.0233,0.1249,0.1066,0.2468,0.065,0.4333,unseen,R2a
+met:436927,Realism,Romanticism,0.8284,0.0079,0.0388,0.0548,0.0482,0.0218,0.8284,unseen,R2a
+met:436928,Realism,Romanticism,0.4164,0.0318,0.073,0.2188,0.1065,0.1535,0.4164,unseen,R2a
+met:436929,Baroque,Baroque,0.928,0.928,0.0204,0.0227,0.0056,0.0157,0.0076,seen,R7
+met:436930,Baroque,Mannerism (Late Renaissance),0.4659,0.0412,0.4659,0.3144,0.0055,0.0377,0.1353,seen,R7
+met:436931,Baroque,Mannerism (Late Renaissance),0.5424,0.0511,0.5424,0.1424,0.0075,0.0183,0.2383,seen,R7
+met:436933,Baroque,Baroque,0.9048,0.9048,0.0259,0.0361,0.0032,0.0202,0.0099,seen,R7
+met:436934,Baroque,Romanticism,0.5765,0.0605,0.1145,0.0423,0.1302,0.076,0.5765,seen,R7
+met:436935,Baroque,Baroque,0.5113,0.5113,0.0528,0.0857,0.0537,0.1061,0.1905,unseen,R2a
+met:436936,Baroque,Baroque,0.7193,0.7193,0.0755,0.0491,0.0065,0.1344,0.0152,unseen,R2c
+met:436941,Northern Renaissance,Northern Renaissance,0.9507,0.008,0.0171,0.9507,0.005,0.0132,0.006,unseen,R7
+met:436942,Northern Renaissance,Northern Renaissance,0.9221,0.0032,0.0576,0.9221,0.003,0.0128,0.0013,unseen,R7
+met:436971,Realism,Realism,0.6244,0.0167,0.0761,0.0632,0.6244,0.0513,0.1683,unseen,R2a
+met:436974,Realism,Realism,0.8023,0.0427,0.0576,0.0526,0.8023,0.0252,0.0196,unseen,R2a
+met:436975,Realism,Baroque,0.4845,0.4845,0.0993,0.1186,0.1162,0.0559,0.1255,unseen,R2a
+met:436976,Baroque,Northern Renaissance,0.4093,0.0877,0.0514,0.4093,0.2539,0.052,0.1457,unseen,R2a
+met:436984,Northern Renaissance,Northern Renaissance,0.9712,0.002,0.0171,0.9712,0.0006,0.008,0.0011,unseen,R2a
+met:436985,Northern Renaissance,Northern Renaissance,0.9225,0.0202,0.0423,0.9225,0.0013,0.0117,0.002,unseen,R2c
+met:436986,Northern Renaissance,Northern Renaissance,0.962,0.0066,0.0158,0.962,0.0021,0.0108,0.0028,unseen,R2a
+met:436987,Northern Renaissance,Northern Renaissance,0.9552,0.002,0.0319,0.9552,0.0008,0.009,0.0011,unseen,R2a
+met:436990,Northern Renaissance,Northern Renaissance,0.8786,0.0164,0.061,0.8786,0.0058,0.0113,0.0269,unseen,R7
+met:436991,Northern Renaissance,Baroque,0.5206,0.5206,0.3376,0.073,0.0103,0.0439,0.0146,unseen,R7
+met:436992,Baroque,Baroque,0.5159,0.5159,0.3461,0.0535,0.0198,0.0165,0.0481,seen,R7
+met:436995,Baroque,Mannerism (Late Renaissance),0.5703,0.3599,0.5703,0.0133,0.0053,0.0282,0.023,unseen,R7
+met:436997,Northern Renaissance,Northern Renaissance,0.926,0.0054,0.0424,0.926,0.0014,0.0099,0.0148,unseen,R7
+met:437004,Northern Renaissance,Northern Renaissance,0.9435,0.0184,0.0119,0.9435,0.002,0.0059,0.0183,unseen,R7
+met:437005,Northern Renaissance,Mannerism (Late Renaissance),0.9094,0.0028,0.9094,0.0642,0.0003,0.0224,0.0009,unseen,R7
+met:437006,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.8203,0.0036,0.8203,0.0395,0.0023,0.009,0.1254,unseen,R7
+met:437008,Northern Renaissance,Northern Renaissance,0.8969,0.0128,0.0702,0.8969,0.0021,0.0135,0.0044,unseen,R7
+met:437013,Northern Renaissance,Northern Renaissance,0.494,0.2205,0.1126,0.494,0.0148,0.0755,0.0826,unseen,R7
+met:437017,Northern Renaissance,Northern Renaissance,0.8995,0.017,0.0618,0.8995,0.0015,0.0187,0.0015,unseen,R7
+met:437028,Northern Renaissance,Northern Renaissance,0.9632,0.008,0.0147,0.9632,0.0019,0.0084,0.0037,unseen,R2a
+met:437029,Northern Renaissance,Northern Renaissance,0.9498,0.0113,0.022,0.9498,0.0041,0.0075,0.0052,unseen,R7
+met:437030,Northern Renaissance,Northern Renaissance,0.9391,0.0026,0.0111,0.9391,0.0025,0.0366,0.0082,unseen,R1
+met:437032,Northern Renaissance,Northern Renaissance,0.9443,0.0112,0.0239,0.9443,0.0029,0.0135,0.0042,unseen,R7
+met:437033,Northern Renaissance,Northern Renaissance,0.5973,0.004,0.3887,0.5973,0.0006,0.0079,0.0015,unseen,R2b
+met:437034,Northern Renaissance,Mannerism (Late Renaissance),0.8334,0.0047,0.8334,0.1391,0.0012,0.0179,0.0038,unseen,R2a
+met:437035,Northern Renaissance,Northern Renaissance,0.9068,0.014,0.0536,0.9068,0.0027,0.0173,0.0057,unseen,R2c
+met:437039,Baroque,Rococo,0.4556,0.0822,0.138,0.1076,0.0401,0.4556,0.1764,unseen,R7
+met:437040,Realism,Realism,0.6071,0.0251,0.1184,0.0807,0.6071,0.0492,0.1195,unseen,R2a
+met:437041,Realism,Realism,0.8007,0.0169,0.0661,0.0495,0.8007,0.0275,0.0392,unseen,R2a
+met:437042,Realism,Realism,0.7488,0.0113,0.0921,0.0641,0.7488,0.0393,0.0444,unseen,R2a
+met:437043,Realism,Realism,0.556,0.027,0.1225,0.1045,0.556,0.0684,0.1215,unseen,R2a
+met:437046,Baroque,Baroque,0.9639,0.9639,0.0123,0.0175,0.0008,0.0049,0.0006,unseen,R2a
+met:437055,Northern Renaissance,Northern Renaissance,0.9653,0.008,0.0098,0.9653,0.0035,0.0119,0.0016,unseen,R1
+met:437057,Northern Renaissance,Mannerism (Late Renaissance),0.9854,0.0002,0.9854,0.0111,1e-04,0.0016,0.0015,unseen,R1
+met:437060,Northern Renaissance,Northern Renaissance,0.7561,0.0241,0.0578,0.7561,0.0112,0.021,0.1298,unseen,R2c
+met:437061,Northern Renaissance,Mannerism (Late Renaissance),0.978,0.0013,0.978,0.0119,0.0003,0.0062,0.0023,unseen,R2c
+met:437067,Rococo,Rococo,0.9174,0.0141,0.0391,0.0167,0.0028,0.9174,0.0099,unseen,R7
+met:437070,Baroque,Baroque,0.8921,0.8921,0.0247,0.0241,0.0024,0.0536,0.0032,unseen,R2a
+met:437072,Baroque,Baroque,0.8329,0.8329,0.0279,0.0282,0.0426,0.0386,0.0299,unseen,R7
+met:437074,Baroque,Rococo,0.4555,0.3341,0.0524,0.0505,0.002,0.4555,0.1056,unseen,R2a
+met:437082,Baroque,Baroque,0.79,0.79,0.0722,0.032,0.0156,0.0766,0.0137,unseen,R7
+met:437084,Baroque,Baroque,0.4203,0.4203,0.0988,0.0557,0.045,0.2812,0.099,unseen,R2a
+met:437085,Baroque,Baroque,0.9284,0.9284,0.0236,0.0329,0.0024,0.0092,0.0035,unseen,R7
+met:437087,Baroque,Baroque,0.963,0.963,0.0183,0.0093,0.0015,0.006,0.0021,unseen,R7
+met:437088,Baroque,Baroque,0.8965,0.8965,0.0537,0.0197,0.0057,0.0165,0.0079,unseen,R2a
+met:437089,Rococo,Rococo,0.473,0.3319,0.1227,0.0661,0.002,0.473,0.0043,unseen,R7
+met:437090,Baroque,Baroque,0.8721,0.8721,0.0557,0.0292,0.0104,0.0169,0.0157,unseen,R7
+met:437093,Baroque,Romanticism,0.3153,0.1154,0.0953,0.1223,0.2697,0.0819,0.3153,unseen,R2a
+met:437095,Realism,Realism,0.5761,0.0301,0.1098,0.0631,0.5761,0.0823,0.1386,seen,R2a
+met:437099,Realism,Realism,0.4199,0.0994,0.1106,0.0835,0.4199,0.0849,0.2017,seen,R2a
+met:437100,Baroque,Mannerism (Late Renaissance),0.6754,0.1187,0.6754,0.1202,0.0023,0.0763,0.0071,unseen,R7
+met:437101,Baroque,Mannerism (Late Renaissance),0.6133,0.106,0.6133,0.0668,0.002,0.1964,0.0156,unseen,R2a
+met:437102,Baroque,Baroque,0.7557,0.7557,0.0554,0.0284,0.0889,0.0418,0.0297,unseen,R7
+met:437103,Baroque,Romanticism,0.4064,0.1085,0.1056,0.0566,0.0937,0.2292,0.4064,unseen,R2a
+met:437143,Northern Renaissance,Northern Renaissance,0.873,0.0144,0.0321,0.873,0.0098,0.0219,0.0489,unseen,R7
+met:437146,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.968,0.0048,0.968,0.0211,0.0012,0.0042,0.0007,unseen,R7
+met:437154,Baroque,Baroque,0.8492,0.8492,0.0571,0.0307,0.0066,0.0455,0.0108,unseen,R7
+met:437163,Mannerism (Late Renaissance),Baroque,0.3564,0.3564,0.2918,0.2723,0.02,0.034,0.0254,unseen,R7
+met:437164,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.4664,0.3515,0.4664,0.0367,0.0915,0.0322,0.0216,unseen,R7
+met:437165,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.972,0.0024,0.972,0.0126,0.0075,0.0037,0.0019,unseen,R7
+met:437168,Northern Renaissance,Northern Renaissance,0.8721,0.0122,0.0352,0.8721,0.0059,0.0165,0.0581,unseen,R7
+met:437171,Baroque,Baroque,0.8479,0.8479,0.0436,0.023,0.0208,0.0282,0.0366,unseen,R7
+met:437174,Baroque,Baroque,0.8936,0.8936,0.047,0.0279,0.0062,0.0201,0.0052,seen,R2a
+met:437177,Rococo,Rococo,0.9087,0.0179,0.0327,0.0381,0.0003,0.9087,0.0022,unseen,R7
+met:437178,Baroque,Baroque,0.7821,0.7821,0.075,0.0885,0.0032,0.0446,0.0066,unseen,R2a
+met:437179,Realism,Baroque,0.8604,0.8604,0.0366,0.0214,0.0252,0.0338,0.0224,unseen,R2a
+met:437180,Rococo,Mannerism (Late Renaissance),0.8128,0.0862,0.8128,0.0314,0.0033,0.0166,0.0496,unseen,R2a
+met:437181,Rococo,Rococo,0.9302,0.0126,0.0444,0.0111,0.0005,0.9302,0.0012,seen,R2a
+met:437182,Rococo,Rococo,0.9529,0.0071,0.0221,0.0167,0.0003,0.9529,0.0008,seen,R2a
+met:437183,Rococo,Rococo,0.9057,0.0361,0.0391,0.0176,0.0006,0.9057,0.0009,seen,R2a
+met:437184,Rococo,Rococo,0.9396,0.0048,0.0406,0.0121,0.0012,0.9396,0.0017,seen,R2a
+met:437185,Rococo,Rococo,0.8093,0.0826,0.0596,0.0372,0.003,0.8093,0.0083,seen,R2a
+met:437189,Baroque,Baroque,0.6029,0.6029,0.1269,0.0561,0.0271,0.0474,0.1396,unseen,R7
+met:437190,Baroque,Rococo,0.3549,0.3487,0.0764,0.0617,0.0564,0.3549,0.1018,unseen,R2a
+met:437191,Baroque,Baroque,0.7471,0.7471,0.0951,0.0324,0.0189,0.0741,0.0322,unseen,R2a
+met:437192,Baroque,Romanticism,0.5008,0.1675,0.1279,0.0712,0.0739,0.0586,0.5008,unseen,R2a
+met:437193,Baroque,Baroque,0.3734,0.3734,0.0553,0.3268,0.0234,0.1797,0.0414,unseen,R7
+met:437199,Northern Renaissance,Northern Renaissance,0.9681,0.0061,0.0108,0.9681,0.0019,0.0071,0.006,unseen,R7
+met:437202,Northern Renaissance,Northern Renaissance,0.9497,0.0049,0.0351,0.9497,0.0008,0.0085,0.001,unseen,R7
+met:437203,Northern Renaissance,Northern Renaissance,0.9886,0.002,0.0058,0.9886,0.0006,0.0026,0.0004,unseen,R7
+met:437204,Northern Renaissance,Northern Renaissance,0.9656,0.016,0.0034,0.9656,0.0015,0.0113,0.0022,unseen,R7
+met:437205,Northern Renaissance,Northern Renaissance,0.586,0.0531,0.148,0.586,0.0018,0.206,0.0051,unseen,R7
+met:437206,Northern Renaissance,Mannerism (Late Renaissance),0.4563,0.2462,0.4563,0.1116,0.1061,0.0564,0.0233,unseen,R7
+met:437207,Northern Renaissance,Northern Renaissance,0.9692,0.0022,0.0154,0.9692,0.0006,0.0114,0.0012,unseen,R7
+met:437208,Northern Renaissance,Northern Renaissance,0.6629,0.0073,0.2561,0.6629,0.0054,0.0603,0.008,unseen,R7
+met:437209,Northern Renaissance,Northern Renaissance,0.9482,0.004,0.03,0.9482,0.0014,0.0148,0.0015,unseen,R7
+met:437210,Northern Renaissance,Northern Renaissance,0.4912,0.334,0.089,0.4912,0.0063,0.0733,0.0062,unseen,R7
+met:437211,Northern Renaissance,Northern Renaissance,0.9804,0.0018,0.0138,0.9804,0.0003,0.0036,0.0002,unseen,R7
+met:437212,Northern Renaissance,Northern Renaissance,0.8079,0.0291,0.1471,0.8079,0.0007,0.0116,0.0036,unseen,R7
+met:437213,Northern Renaissance,Northern Renaissance,0.8845,0.0012,0.1015,0.8845,0.0002,0.0123,0.0003,unseen,R7
+met:437214,Northern Renaissance,Northern Renaissance,0.9757,0.0016,0.0154,0.9757,0.0016,0.0043,0.0014,unseen,R7
+met:437216,Northern Renaissance,Northern Renaissance,0.8023,0.1207,0.0504,0.8023,0.0009,0.0224,0.0032,unseen,R7
+met:437217,Northern Renaissance,Northern Renaissance,0.7626,0.0058,0.2006,0.7626,0.0024,0.0169,0.0118,unseen,R7
+met:437218,Baroque,Baroque,0.8707,0.8707,0.0385,0.0486,0.0077,0.0279,0.0066,unseen,R7
+met:437227,Baroque,Baroque,0.7772,0.7772,0.0553,0.0263,0.0059,0.1132,0.0221,unseen,R7
+met:437229,Northern Renaissance,Northern Renaissance,0.9556,0.0014,0.0325,0.9556,0.0003,0.0095,0.0008,unseen,R7
+met:437230,Northern Renaissance,Mannerism (Late Renaissance),0.4722,0.0999,0.4722,0.3945,0.0014,0.0221,0.01,unseen,R7
+met:437231,Mannerism (Late Renaissance),Northern Renaissance,0.9757,0.0025,0.0158,0.9757,0.0003,0.0048,0.0009,unseen,R7
+met:437233,Baroque,Realism,0.3488,0.2031,0.0863,0.0798,0.3488,0.0962,0.1857,unseen,R7
+met:437235,Rococo,Rococo,0.6706,0.0945,0.0566,0.0363,0.0034,0.6706,0.1386,seen,R7
+met:437236,Northern Renaissance,Northern Renaissance,0.8841,0.0055,0.0985,0.8841,0.0003,0.0113,0.0003,unseen,R7
+met:437237,Baroque,Baroque,0.9257,0.9257,0.0347,0.0283,0.0018,0.0055,0.004,unseen,R2a
+met:437244,Baroque,Baroque,0.7461,0.7461,0.1105,0.0601,0.0028,0.0267,0.0538,unseen,R2a
+met:437246,Baroque,Romanticism,0.4287,0.0999,0.1122,0.0757,0.2571,0.0264,0.4287,unseen,R2a
+met:437250,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.4715,0.389,0.4715,0.0764,0.0055,0.0403,0.0173,unseen,R7
+met:437255,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.5313,0.0186,0.5313,0.0484,0.227,0.0591,0.1156,unseen,R7
+met:437256,Rococo,Rococo,0.927,0.0201,0.0217,0.0185,0.0007,0.927,0.012,unseen,R7
+met:437257,Rococo,Rococo,0.9636,0.0147,0.0074,0.0121,1e-04,0.9636,0.0021,unseen,R7
+met:437258,Rococo,Rococo,0.7706,0.0119,0.0595,0.0401,0.0027,0.7706,0.1152,unseen,R7
+met:437259,Rococo,Rococo,0.9735,0.01,0.0063,0.0082,0.0004,0.9735,0.0017,unseen,R7
+met:437260,Rococo,Rococo,0.878,0.0348,0.0481,0.034,0.0005,0.878,0.0046,unseen,R7
+met:437262,Baroque,Northern Renaissance,0.8441,0.0374,0.067,0.8441,0.0012,0.0493,0.0011,unseen,R7
+met:437263,Baroque,Northern Renaissance,0.881,0.0835,0.0181,0.881,0.0008,0.0156,0.0011,unseen,R7
+met:437265,Rococo,Rococo,0.923,0.0084,0.0396,0.0259,0.0015,0.923,0.0016,unseen,R7
+met:437268,Rococo,Baroque,0.6966,0.6966,0.0723,0.0561,0.0167,0.1166,0.0417,unseen,R7
+met:437269,Realism,Realism,0.4231,0.2278,0.0948,0.1139,0.4231,0.0392,0.1012,unseen,R2a
+met:437280,Rococo,Rococo,0.5299,0.2973,0.0873,0.0727,0.0043,0.5299,0.0086,unseen,R7
+met:437281,Rococo,Baroque,0.8506,0.8506,0.055,0.0349,0.0279,0.0157,0.0159,unseen,R7
+met:437282,Baroque,Baroque,0.8208,0.8208,0.0374,0.1294,0.0027,0.0069,0.0028,unseen,R7
+met:437286,Rococo,Mannerism (Late Renaissance),0.9759,0.0123,0.9759,0.0058,0.0005,0.0046,0.0009,unseen,R2a
+met:437323,Baroque,Romanticism,0.3822,0.155,0.0885,0.1167,0.0434,0.2142,0.3822,unseen,R2a
+met:437324,Northern Renaissance,Northern Renaissance,0.5788,0.0214,0.3574,0.5788,0.003,0.0367,0.0027,unseen,R7
+met:437325,Baroque,Rococo,0.9168,0.0109,0.0531,0.0144,0.0018,0.9168,0.0029,unseen,R7
+met:437326,Baroque,Romanticism,0.5498,0.0603,0.0734,0.0811,0.1144,0.1209,0.5498,unseen,R2a
+met:437327,Baroque,Baroque,0.5614,0.5614,0.2299,0.0442,0.0009,0.1308,0.0328,unseen,R2a
+met:437328,Baroque,Baroque,0.7881,0.7881,0.1162,0.0437,0.0087,0.0172,0.0261,unseen,R2a
+met:437329,Baroque,Mannerism (Late Renaissance),0.3838,0.2547,0.3838,0.2491,0.0044,0.0739,0.034,unseen,R2a
+met:437330,Baroque,Mannerism (Late Renaissance),0.5026,0.1114,0.5026,0.0173,0.017,0.0157,0.336,unseen,R2a
+met:437331,Baroque,Rococo,0.4226,0.2883,0.0666,0.1273,0.0041,0.4226,0.091,unseen,R7
+met:437336,Baroque,Mannerism (Late Renaissance),0.5092,0.1429,0.5092,0.3277,0.0011,0.0162,0.0029,unseen,R7
+met:437337,Northern Renaissance,Northern Renaissance,0.9773,0.003,0.0094,0.9773,0.0007,0.0077,0.0019,unseen,R7
+met:437338,Northern Renaissance,Northern Renaissance,0.9623,0.0043,0.0214,0.9623,0.0008,0.01,0.0011,seen,R7
+met:437342,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9692,0.0054,0.9692,0.0238,0.0002,0.0011,0.0004,unseen,R7
+met:437351,Baroque,Mannerism (Late Renaissance),0.7432,0.1866,0.7432,0.0378,0.0094,0.0156,0.0074,unseen,R7
+met:437352,Baroque,Baroque,0.7881,0.7881,0.0624,0.0205,0.0017,0.1166,0.0108,unseen,R7
+met:437355,Romanticism,Romanticism,0.6423,0.0353,0.1134,0.0497,0.0104,0.149,0.6423,seen,R2a
+met:437357,Romanticism,Romanticism,0.4342,0.0204,0.098,0.0564,0.0104,0.3807,0.4342,seen,R2a
+met:437358,Romanticism,Rococo,0.6606,0.0224,0.102,0.0793,0.0448,0.6606,0.0909,seen,R2a
+met:437359,Romanticism,Rococo,0.6214,0.0599,0.0535,0.0359,0.0153,0.6214,0.214,seen,R2a
+met:437360,Romanticism,Rococo,0.5078,0.0152,0.0625,0.0436,0.021,0.5078,0.3498,seen,R2a
+met:437361,Romanticism,Rococo,0.7737,0.0205,0.0543,0.0391,0.0336,0.7737,0.0788,seen,R2a
+met:437365,Romanticism,Baroque,0.3742,0.3742,0.0806,0.055,0.0736,0.1946,0.222,seen,R2a
+met:437373,Mannerism (Late Renaissance),Northern Renaissance,0.8848,0.0146,0.0639,0.8848,0.0012,0.0348,0.0007,unseen,R2c
+met:437374,Baroque,Baroque,0.9409,0.9409,0.022,0.028,0.0011,0.0063,0.0016,unseen,R2a
+met:437376,Baroque,Baroque,0.8148,0.8148,0.0424,0.0276,0.0225,0.0445,0.0482,unseen,R7
+met:437389,Baroque,Baroque,0.8679,0.8679,0.0234,0.0472,0.0153,0.0331,0.013,seen,R2a
+met:437396,Baroque,Baroque,0.9038,0.9038,0.0249,0.0192,0.0075,0.0311,0.0135,seen,R2a
+met:437400,Baroque,Baroque,0.9049,0.9049,0.0242,0.0283,0.013,0.0088,0.0208,seen,R2a
+met:437403,Baroque,Baroque,0.5689,0.5689,0.1147,0.0544,0.0179,0.0562,0.1878,seen,R7
+met:437405,Baroque,Rococo,0.5953,0.1137,0.0917,0.1058,0.0033,0.5953,0.0903,unseen,R2a
+met:437406,Baroque,Baroque,0.9336,0.9336,0.0357,0.0132,0.004,0.0097,0.0037,seen,R2c
+met:437409,Baroque,Baroque,0.7514,0.7514,0.1047,0.0501,0.0086,0.0569,0.0283,seen,R7
+met:437411,Baroque,Baroque,0.8299,0.8299,0.05,0.022,0.039,0.0105,0.0487,seen,R7
+met:437413,Baroque,Baroque,0.9411,0.9411,0.0178,0.0224,0.0046,0.011,0.0031,seen,R7
+met:437414,Baroque,Baroque,0.6402,0.6402,0.1321,0.0553,0.0686,0.0504,0.0534,seen,R7
+met:437415,Baroque,Baroque,0.7295,0.7295,0.0632,0.0412,0.0528,0.0197,0.0936,unseen,R2a
+met:437416,Baroque,Baroque,0.9487,0.9487,0.0198,0.0165,0.0033,0.0082,0.0033,seen,R7
+met:437417,Baroque,Baroque,0.5744,0.5744,0.0568,0.0446,0.0513,0.14,0.1328,seen,R2a
+met:437418,Rococo,Baroque,0.866,0.866,0.0359,0.0375,0.032,0.0208,0.0078,seen,R7
+met:437419,Baroque,Baroque,0.3835,0.3835,0.0723,0.0777,0.0731,0.2049,0.1885,seen,R7
+met:437423,Baroque,Baroque,0.3996,0.3996,0.1514,0.0699,0.0143,0.3015,0.0634,seen,R2a
+met:437456,Realism,Baroque,0.911,0.911,0.0134,0.0362,0.0205,0.0158,0.0031,seen,R2a
+met:437457,Baroque,Baroque,0.5695,0.5695,0.3724,0.0125,0.0005,0.0407,0.0044,unseen,R2a
+met:437458,Baroque,Mannerism (Late Renaissance),0.9249,0.0064,0.9249,0.0551,0.0004,0.0092,0.0039,unseen,R2a
+met:437463,Baroque,Rococo,0.5318,0.3947,0.0374,0.0279,0.0014,0.5318,0.0068,unseen,R1
+met:437464,Baroque,Baroque,0.4304,0.4304,0.072,0.1346,0.0005,0.3559,0.0066,unseen,R1
+met:437465,Baroque,Baroque,0.4475,0.4475,0.0965,0.0823,0.0057,0.3534,0.0146,unseen,R1
+met:437466,Northern Renaissance,Northern Renaissance,0.9589,0.0132,0.013,0.9589,0.0009,0.0034,0.0105,unseen,R7
+met:437468,Romanticism,Rococo,0.651,0.1066,0.0807,0.0494,0.0185,0.651,0.0937,unseen,R2a
+met:437470,Romanticism,Romanticism,0.5698,0.1059,0.0856,0.1455,0.0307,0.0625,0.5698,unseen,R2a
+met:437471,Romanticism,Romanticism,0.5903,0.0368,0.0877,0.0597,0.0768,0.1486,0.5903,unseen,R2a
+met:437472,Romanticism,Romanticism,0.6537,0.0158,0.0755,0.0498,0.0244,0.1807,0.6537,unseen,R2a
+met:437473,Romanticism,Baroque,0.4294,0.4294,0.0633,0.0788,0.0982,0.1623,0.1679,unseen,R2a
+met:437474,Romanticism,Romanticism,0.8151,0.0311,0.0685,0.0348,0.0068,0.0437,0.8151,unseen,R2a
+met:437475,Romanticism,Rococo,0.3555,0.0234,0.0906,0.0546,0.1718,0.3555,0.3042,unseen,R2a
+met:437476,Romanticism,Rococo,0.3145,0.1298,0.0928,0.1423,0.0722,0.3145,0.2485,unseen,R2a
+met:437477,Romanticism,Rococo,0.6644,0.1437,0.0789,0.0635,0.0072,0.6644,0.0423,unseen,R2a
+met:437479,Romanticism,Rococo,0.3306,0.0884,0.0881,0.1197,0.0442,0.3306,0.3289,unseen,R2a
+met:437480,Romanticism,Baroque,0.5701,0.5701,0.1101,0.1015,0.1164,0.0358,0.0662,unseen,R2a
+met:437481,Romanticism,Baroque,0.397,0.397,0.1096,0.0379,0.0243,0.2388,0.1924,unseen,R2a
+met:437487,Northern Renaissance,Northern Renaissance,0.9732,0.0036,0.0099,0.9732,0.0032,0.0057,0.0044,unseen,R1
+met:437488,Northern Renaissance,Northern Renaissance,0.9809,0.0019,0.0065,0.9809,0.0019,0.0078,0.001,unseen,R1
+met:437489,Northern Renaissance,Northern Renaissance,0.9513,0.0052,0.0285,0.9513,0.0014,0.0116,0.002,unseen,R1
+met:437490,Northern Renaissance,Northern Renaissance,0.9753,0.0032,0.0093,0.9753,0.002,0.0077,0.0025,unseen,R1
+met:437491,Northern Renaissance,Northern Renaissance,0.9627,0.0069,0.0125,0.9627,0.0018,0.0065,0.0095,unseen,R2a
+met:437492,Northern Renaissance,Northern Renaissance,0.9326,0.0046,0.0547,0.9326,0.0007,0.0063,0.0011,unseen,R7
+met:437496,Baroque,Baroque,0.9162,0.9162,0.0569,0.01,0.0026,0.0082,0.006,unseen,R7
+met:437497,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.4805,0.0155,0.4805,0.4715,0.0065,0.0134,0.0126,unseen,R2a
+met:437500,Rococo,Rococo,0.9422,0.002,0.029,0.0121,0.003,0.9422,0.0117,seen,R2a
+met:437502,Rococo,Rococo,0.9093,0.0079,0.0536,0.0235,0.0021,0.9093,0.0035,seen,R2a
+met:437505,Rococo,Rococo,0.843,0.03,0.0353,0.0717,0.009,0.843,0.011,seen,R2a
+met:437506,Baroque,Baroque,0.4933,0.4933,0.087,0.0513,0.0118,0.2967,0.0598,unseen,R2a
+met:437507,Baroque,Mannerism (Late Renaissance),0.4984,0.322,0.4984,0.0726,0.0065,0.0642,0.0363,unseen,R2a
+met:437508,Baroque,Baroque,0.8765,0.8765,0.0356,0.0399,0.0104,0.0312,0.0064,unseen,R2a
+met:437515,Realism,Romanticism,0.2999,0.2427,0.0955,0.0809,0.1456,0.1354,0.2999,seen,R2a
+met:437516,Realism,Realism,0.6542,0.0539,0.0903,0.0837,0.6542,0.0396,0.0784,seen,R2a
+met:437517,Realism,Realism,0.6743,0.0211,0.0949,0.0768,0.6743,0.0642,0.0688,seen,R2a
+met:437518,Realism,Realism,0.7375,0.022,0.0756,0.0691,0.7375,0.0623,0.0336,seen,R2a
+met:437519,Realism,Realism,0.5158,0.1228,0.0795,0.0674,0.5158,0.1386,0.0759,seen,R2a
+met:437523,Baroque,Baroque,0.7548,0.7548,0.194,0.0236,0.0061,0.0138,0.0076,seen,R2a
+met:437524,Baroque,Baroque,0.6404,0.6404,0.0962,0.0363,0.0052,0.1605,0.0614,seen,R2a
+met:437527,Baroque,Baroque,0.6306,0.6306,0.2634,0.0275,0.0032,0.0431,0.0322,seen,R2a
+met:437529,Baroque,Baroque,0.4958,0.4958,0.3984,0.055,0.0062,0.0209,0.0238,seen,R2a
+met:437533,Baroque,Baroque,0.3357,0.3357,0.0353,0.332,0.0097,0.0685,0.2188,seen,R2a
+met:437534,Baroque,Baroque,0.8442,0.8442,0.0292,0.0515,0.0092,0.0125,0.0534,seen,R2a
+met:437536,Baroque,Baroque,0.7997,0.7997,0.1325,0.0325,0.004,0.0159,0.0154,seen,R2a
+met:437540,Baroque,Realism,0.7028,0.0143,0.0608,0.1943,0.7028,0.0122,0.0156,seen,R2c
+met:437542,Baroque,Baroque,0.8436,0.8436,0.074,0.0232,0.0058,0.0394,0.014,seen,R2c
+met:437543,Baroque,Baroque,0.8914,0.8914,0.0466,0.0277,0.0068,0.0157,0.0118,seen,R2c
+met:437545,Baroque,Realism,0.4726,0.2384,0.0762,0.0545,0.4726,0.0726,0.0857,seen,R2a
+met:437546,Baroque,Baroque,0.8662,0.8662,0.0286,0.0335,0.0106,0.0225,0.0386,seen,R2a
+met:437547,Baroque,Realism,0.4108,0.2845,0.0821,0.063,0.4108,0.0894,0.0702,seen,R2a
+met:437548,Baroque,Baroque,0.8239,0.8239,0.0724,0.0319,0.0028,0.0492,0.0198,seen,R2a
+met:437549,Baroque,Realism,0.4554,0.16,0.1064,0.0779,0.4554,0.1194,0.0809,seen,R2a
+met:437559,Baroque,Northern Renaissance,0.3306,0.0838,0.1118,0.3306,0.3149,0.0383,0.1206,unseen,R7
+met:437567,Baroque,Baroque,0.399,0.399,0.1222,0.2548,0.0642,0.0879,0.0719,unseen,R7
+met:437585,Baroque,Romanticism,0.5455,0.1285,0.0811,0.0378,0.0258,0.1813,0.5455,unseen,R7
+met:437586,Baroque,Baroque,0.9785,0.9785,0.009,0.0043,0.0014,0.0058,0.0009,unseen,R7
+met:437587,Baroque,Romanticism,0.4355,0.2506,0.1239,0.0681,0.0519,0.0701,0.4355,unseen,R7
+met:437588,Baroque,Baroque,0.823,0.823,0.0386,0.0173,0.018,0.0868,0.0163,unseen,R7
+met:437589,Baroque,Baroque,0.9333,0.9333,0.021,0.0151,0.0056,0.0118,0.0133,unseen,R7
+met:437590,Baroque,Baroque,0.8299,0.8299,0.0482,0.0264,0.0141,0.0383,0.0431,unseen,R7
+met:437591,Baroque,Baroque,0.8893,0.8893,0.0255,0.0333,0.005,0.0416,0.0054,unseen,R7
+met:437592,Baroque,Baroque,0.9226,0.9226,0.0181,0.0139,0.0036,0.0354,0.0064,unseen,R7
+met:437593,Baroque,Baroque,0.8821,0.8821,0.0586,0.0247,0.0025,0.0214,0.0107,unseen,R2a
+met:437598,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9338,0.0154,0.9338,0.0148,0.0052,0.0275,0.0033,unseen,R2a
+met:437600,Northern Renaissance,Mannerism (Late Renaissance),0.9009,0.0786,0.9009,0.0056,0.0013,0.0122,0.0014,unseen,R7
+met:437607,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9746,0.0009,0.9746,0.0164,0.0012,0.0046,0.0023,unseen,R7
+met:437630,Mannerism (Late Renaissance),Baroque,0.9094,0.9094,0.0409,0.0258,0.0055,0.0111,0.0074,unseen,R7
+met:437631,Realism,Realism,0.7627,0.0186,0.0629,0.0433,0.7627,0.0347,0.0777,unseen,R2a
+met:437633,Baroque,Baroque,0.6815,0.6815,0.0726,0.0635,0.0594,0.0665,0.0565,unseen,R7
+met:437636,Rococo,Northern Renaissance,0.5807,0.0362,0.0614,0.5807,0.0048,0.2787,0.0382,unseen,R7
+met:437638,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.4696,0.4439,0.4696,0.0185,0.0119,0.0129,0.0432,unseen,R7
+met:437639,Northern Renaissance,Northern Renaissance,0.9708,0.006,0.0111,0.9708,0.0011,0.0075,0.0035,unseen,R7
+met:437643,Rococo,Rococo,0.8664,0.045,0.0282,0.0308,0.0017,0.8664,0.0279,unseen,R7
+met:437648,Rococo,Rococo,0.9126,0.0063,0.0291,0.0246,0.0027,0.9126,0.0247,unseen,R7
+met:437660,Rococo,Romanticism,0.5632,0.0607,0.1017,0.1502,0.0099,0.1142,0.5632,unseen,R7
+met:437687,Baroque,Baroque,0.7232,0.7232,0.0463,0.029,0.0054,0.1898,0.0063,unseen,R7
+met:437688,Baroque,Baroque,0.5377,0.5377,0.1332,0.0997,0.0658,0.0593,0.1042,unseen,R7
+met:437697,Baroque,Baroque,0.9375,0.9375,0.0318,0.007,0.0008,0.0125,0.0105,unseen,R7
+met:437700,Baroque,Mannerism (Late Renaissance),0.4894,0.447,0.4894,0.0236,0.0042,0.0289,0.0069,unseen,R2a
+met:437701,Baroque,Baroque,0.9529,0.9529,0.0201,0.0141,0.0011,0.0095,0.0024,unseen,R2a
+met:437703,Baroque,Baroque,0.9335,0.9335,0.0274,0.0136,0.0046,0.0186,0.0023,unseen,R2a
+met:437728,Baroque,Baroque,0.6372,0.6372,0.0547,0.2525,0.0106,0.0233,0.0217,unseen,R7
+met:437729,Baroque,Mannerism (Late Renaissance),0.6991,0.1559,0.6991,0.1131,0.001,0.0057,0.0252,unseen,R2a
+met:437745,Baroque,Mannerism (Late Renaissance),0.861,0.0819,0.861,0.0227,0.0021,0.025,0.0074,unseen,R7
+met:437747,Baroque,Baroque,0.8542,0.8542,0.0525,0.0407,0.0026,0.0318,0.0182,seen,R2a
+met:437748,Baroque,Baroque,0.9646,0.9646,0.013,0.0142,0.0015,0.0056,0.0012,seen,R2a
+met:437754,Realism,Romanticism,0.3405,0.0856,0.0954,0.0986,0.1622,0.2177,0.3405,seen,R2a
+met:437755,Realism,Northern Renaissance,0.4981,0.1085,0.0736,0.4981,0.1413,0.0304,0.1481,seen,R2a
+met:437756,Realism,Rococo,0.4618,0.0418,0.065,0.0737,0.0591,0.4618,0.2986,seen,R2a
+met:437757,Baroque,Northern Renaissance,0.8056,0.1072,0.0422,0.8056,0.0163,0.0168,0.0119,seen,R7
+met:437759,Northern Renaissance,Northern Renaissance,0.9735,0.0094,0.0054,0.9735,0.0023,0.0075,0.0019,seen,R7
+met:437763,Baroque,Baroque,0.7081,0.7081,0.2099,0.0337,0.0082,0.0297,0.0104,seen,R7
+met:437764,Romanticism,Baroque,0.5157,0.5157,0.038,0.045,0.0034,0.2374,0.1605,seen,R2a
+met:437768,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.4385,0.0481,0.4385,0.144,0.1832,0.0629,0.1233,unseen,R2a
+met:437769,Baroque,Baroque,0.7177,0.7177,0.0944,0.1122,0.0073,0.0572,0.0112,unseen,R2a
+met:437770,Northern Renaissance,Northern Renaissance,0.8521,0.0368,0.0131,0.8521,0.0088,0.0351,0.0541,unseen,R7
+met:437771,Northern Renaissance,Northern Renaissance,0.9363,0.0215,0.0172,0.9363,0.0059,0.0133,0.0059,unseen,R7
+met:437772,Northern Renaissance,Northern Renaissance,0.9812,0.0035,0.0081,0.9812,0.0008,0.0048,0.0016,unseen,R7
+met:437776,Baroque,Mannerism (Late Renaissance),0.3528,0.3297,0.3528,0.267,0.0014,0.0316,0.0176,seen,R2a
+met:437777,Baroque,Baroque,0.7447,0.7447,0.0692,0.08,0.0026,0.0906,0.013,seen,R2a
+met:437778,Baroque,Baroque,0.7136,0.7136,0.1345,0.0672,0.0016,0.08,0.0031,seen,R2a
+met:437779,Baroque,Baroque,0.8667,0.8667,0.0281,0.0075,0.0003,0.0961,0.0013,seen,R2a
+met:437780,Baroque,Mannerism (Late Renaissance),0.4809,0.3834,0.4809,0.0306,0.0006,0.0888,0.0157,seen,R2a
+met:437784,Baroque,Romanticism,0.4338,0.3532,0.0891,0.058,0.0191,0.0468,0.4338,unseen,R2a
+met:437788,Rococo,Mannerism (Late Renaissance),0.3692,0.0887,0.3692,0.2922,0.0021,0.1967,0.051,unseen,R1
+met:437789,Rococo,Mannerism (Late Renaissance),0.735,0.2056,0.735,0.0227,0.001,0.0192,0.0166,unseen,R1
+met:437791,Rococo,Mannerism (Late Renaissance),0.4424,0.0215,0.4424,0.0584,0.0431,0.1821,0.2524,unseen,R1
+met:437792,Rococo,Mannerism (Late Renaissance),0.4746,0.3258,0.4746,0.0491,0.005,0.105,0.0405,unseen,R1
+met:437793,Rococo,Romanticism,0.6173,0.0297,0.1437,0.1458,0.0192,0.0443,0.6173,unseen,R1
+met:437795,Rococo,Romanticism,0.6701,0.1495,0.0569,0.0586,0.0402,0.0247,0.6701,unseen,R1
+met:437796,Rococo,Mannerism (Late Renaissance),0.8814,0.0316,0.8814,0.0442,0.0075,0.0114,0.024,unseen,R1
+met:437797,Rococo,Baroque,0.3297,0.3297,0.1469,0.1329,0.0323,0.039,0.3192,unseen,R1
+met:437798,Rococo,Rococo,0.5041,0.014,0.3608,0.0534,0.0114,0.5041,0.0564,unseen,R1
+met:437799,Rococo,Northern Renaissance,0.6482,0.0654,0.1205,0.6482,0.0104,0.0289,0.1266,unseen,R1
+met:437800,Rococo,Mannerism (Late Renaissance),0.5342,0.3636,0.5342,0.0194,0.0003,0.0771,0.0054,unseen,R1
+met:437801,Rococo,Rococo,0.4227,0.1199,0.0733,0.2527,0.0198,0.4227,0.1116,unseen,R1
+met:437802,Rococo,Romanticism,0.67,0.0128,0.0762,0.0808,0.104,0.0562,0.67,unseen,R1
+met:437804,Rococo,Mannerism (Late Renaissance),0.8554,0.0064,0.8554,0.0253,0.0072,0.0542,0.0515,unseen,R1
+met:437805,Rococo,Mannerism (Late Renaissance),0.6122,0.0561,0.6122,0.1027,0.0045,0.1309,0.0935,unseen,R2c
+met:437806,Rococo,Mannerism (Late Renaissance),0.9504,0.0023,0.9504,0.0101,0.0033,0.0255,0.0084,unseen,R2c
+met:437808,Rococo,Mannerism (Late Renaissance),0.9272,0.0222,0.9272,0.0217,0.0008,0.0172,0.0109,unseen,R2c
+met:437809,Rococo,Romanticism,0.4845,0.0605,0.3467,0.0445,0.007,0.0569,0.4845,unseen,R7
+met:437810,Rococo,Northern Renaissance,0.5923,0.0124,0.0924,0.5923,0.0095,0.0632,0.2302,unseen,R7
+met:437811,Rococo,Romanticism,0.6144,0.0416,0.0641,0.0297,0.0097,0.2404,0.6144,unseen,R7
+met:437813,Rococo,Rococo,0.6509,0.0314,0.1628,0.0403,0.002,0.6509,0.1125,unseen,R7
+met:437815,Rococo,Baroque,0.6681,0.6681,0.1485,0.0359,0.0158,0.0467,0.085,unseen,R7
+met:437817,Baroque,Romanticism,0.4581,0.139,0.0657,0.1817,0.0229,0.1326,0.4581,unseen,R7
+met:437819,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9081,0.0344,0.9081,0.0416,0.0024,0.0068,0.0066,seen,R2a
+met:437821,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.952,0.0012,0.952,0.0394,0.0006,0.0054,0.0014,seen,R2a
+met:437826,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.8268,0.1066,0.8268,0.0234,0.0057,0.0123,0.0253,unseen,R1
+met:437841,Rococo,Baroque,0.5872,0.5872,0.0509,0.0977,0.0454,0.053,0.1659,unseen,R7
+met:437842,Rococo,Baroque,0.7876,0.7876,0.0976,0.0373,0.0126,0.0274,0.0377,unseen,R7
+met:437843,Rococo,Rococo,0.7789,0.0605,0.0659,0.0709,0.0175,0.7789,0.0063,unseen,R7
+met:437844,Rococo,Rococo,0.6796,0.0579,0.1378,0.0464,0.0145,0.6796,0.0638,unseen,R7
+met:437845,Rococo,Romanticism,0.4571,0.1282,0.162,0.0527,0.0039,0.1963,0.4571,unseen,R7
+met:437847,Realism,Realism,0.7928,0.0353,0.049,0.0438,0.7928,0.036,0.0432,seen,R2a
+met:437852,Romanticism,Romanticism,0.4902,0.0329,0.0794,0.062,0.2644,0.0711,0.4902,seen,R2a
+met:437861,Baroque,Rococo,0.6201,0.1899,0.0362,0.1301,0.0042,0.6201,0.0196,unseen,R7
+met:437865,Rococo,Baroque,0.4754,0.4754,0.1066,0.042,0.0009,0.3471,0.028,unseen,R2a
+met:437867,Baroque,Baroque,0.4446,0.4446,0.3635,0.0344,0.1132,0.0126,0.0318,unseen,R7
+met:437868,Baroque,Mannerism (Late Renaissance),0.9277,0.0144,0.9277,0.0078,0.0007,0.0152,0.0342,unseen,R2a
+met:437872,Baroque,Rococo,0.5227,0.3529,0.0436,0.0689,0.0044,0.5227,0.0075,seen,R2c
+met:437875,Baroque,Baroque,0.9407,0.9407,0.0192,0.0129,0.0033,0.0083,0.0156,seen,R2a
+met:437876,Baroque,Baroque,0.9216,0.9216,0.024,0.0141,0.0032,0.0234,0.0137,unseen,R7
+met:437883,Northern Renaissance,Mannerism (Late Renaissance),0.5084,0.0135,0.5084,0.4598,0.0029,0.0142,0.0012,unseen,R7
+met:437884,Northern Renaissance,Northern Renaissance,0.9086,0.0057,0.0634,0.9086,0.0053,0.0143,0.0027,unseen,R1
+met:437887,Romanticism,Romanticism,0.3915,0.0183,0.1187,0.1078,0.2195,0.1441,0.3915,unseen,R2a
+met:437897,Baroque,Mannerism (Late Renaissance),0.9439,0.0105,0.9439,0.0378,0.0004,0.0056,0.0018,unseen,R7
+met:437902,Realism,Baroque,0.9529,0.9529,0.0106,0.0093,0.0028,0.0142,0.0103,unseen,R2a
+met:437914,Baroque,Baroque,0.2818,0.2818,0.1637,0.0664,0.1445,0.0741,0.2695,unseen,R7
+met:437915,Baroque,Romanticism,0.4754,0.0215,0.1348,0.2966,0.0252,0.0465,0.4754,unseen,R7
+met:437917,Baroque,Baroque,0.5694,0.5694,0.2332,0.1333,0.0046,0.033,0.0266,seen,R2a
+met:437919,Baroque,Baroque,0.473,0.473,0.0889,0.05,0.0088,0.1719,0.2075,unseen,R2c
+met:437920,Baroque,Baroque,0.3018,0.3018,0.2946,0.0348,0.288,0.0333,0.0475,unseen,R7
+met:437922,Baroque,Baroque,0.86,0.86,0.0249,0.0218,0.0018,0.0738,0.0177,unseen,R7
+met:437927,Baroque,Mannerism (Late Renaissance),0.6299,0.015,0.6299,0.0209,0.0007,0.3301,0.0034,seen,R7
+met:437928,Baroque,Rococo,0.9298,0.0113,0.0306,0.0107,0.0052,0.9298,0.0124,seen,R7
+met:437937,Baroque,Mannerism (Late Renaissance),0.6967,0.0044,0.6967,0.2516,0.0002,0.0392,0.008,unseen,R7
+met:437941,Rococo,Rococo,0.5879,0.0828,0.1055,0.0708,0.0131,0.5879,0.1399,unseen,R7
+met:437945,Baroque,Baroque,0.4481,0.4481,0.3098,0.02,0.0015,0.212,0.0087,unseen,R7
+met:437946,Rococo,Rococo,0.4683,0.0829,0.2172,0.043,0.0356,0.4683,0.1528,unseen,R7
+met:437947,Rococo,Romanticism,0.2814,0.0989,0.1501,0.1142,0.1004,0.2549,0.2814,unseen,R7
+met:437948,Rococo,Rococo,0.3892,0.1173,0.2456,0.0497,0.0125,0.3892,0.1857,unseen,R7
+met:437949,Rococo,Romanticism,0.529,0.0706,0.2654,0.0588,0.0328,0.0434,0.529,unseen,R7
+met:437953,Baroque,Romanticism,0.5258,0.3028,0.0595,0.0331,0.0174,0.0614,0.5258,unseen,R7
+met:437956,Baroque,Baroque,0.7006,0.7006,0.1217,0.1344,0.0035,0.0262,0.0136,unseen,R7
+met:437968,Rococo,Romanticism,0.4093,0.089,0.1029,0.0522,0.0356,0.3109,0.4093,unseen,R2a
+met:437969,Baroque,Mannerism (Late Renaissance),0.7844,0.0667,0.7844,0.0976,0.0012,0.0478,0.0021,seen,R1
+met:437970,Baroque,Mannerism (Late Renaissance),0.5855,0.0845,0.5855,0.2375,0.021,0.0348,0.0367,seen,R2a
+met:437971,Baroque,Northern Renaissance,0.4767,0.3446,0.0405,0.4767,0.0018,0.1321,0.0043,seen,R2a
+met:437974,Romanticism,Romanticism,0.5078,0.1944,0.079,0.0547,0.03,0.1341,0.5078,seen,R2a
+met:437975,Romanticism,Romanticism,0.3821,0.0951,0.0908,0.1026,0.0629,0.2665,0.3821,unseen,R2a
+met:437977,Baroque,Mannerism (Late Renaissance),0.4664,0.2937,0.4664,0.0856,0.0048,0.0947,0.0548,unseen,R2a
+met:437978,Mannerism (Late Renaissance),Northern Renaissance,0.6847,0.0252,0.2729,0.6847,0.0014,0.0107,0.0051,unseen,R2a
+met:437979,Romanticism,Romanticism,0.7697,0.0071,0.0891,0.0846,0.0219,0.0277,0.7697,seen,R2a
+met:437983,Baroque,Rococo,0.7491,0.057,0.0626,0.0998,0.0031,0.7491,0.0284,unseen,R7
+met:438023,Rococo,Romanticism,0.7517,0.0437,0.0939,0.0464,0.0274,0.0368,0.7517,seen,R2a
+met:438024,Rococo,Romanticism,0.4053,0.1546,0.088,0.1249,0.02,0.2072,0.4053,seen,R2a
+met:438025,Baroque,Mannerism (Late Renaissance),0.6007,0.288,0.6007,0.0393,0.0027,0.0596,0.0096,unseen,R2a
+met:438026,Rococo,Rococo,0.4345,0.1211,0.1251,0.1122,0.1156,0.4345,0.0914,unseen,R1
+met:438027,Rococo,Mannerism (Late Renaissance),0.8337,0.0147,0.8337,0.0902,0.0027,0.0396,0.0192,unseen,R1
+met:438030,Realism,Realism,0.5621,0.1373,0.0913,0.0861,0.5621,0.0642,0.059,seen,R2a
+met:438100,Rococo,Rococo,0.8186,0.0336,0.027,0.1166,0.0033,0.8186,0.0009,unseen,R2a
+met:438102,Rococo,Rococo,0.6882,0.1098,0.0513,0.1354,0.0107,0.6882,0.0046,unseen,R2a
+met:438105,Rococo,Realism,0.7852,0.0133,0.0628,0.0421,0.7852,0.0505,0.0461,unseen,R2a
+met:438106,Rococo,Romanticism,0.345,0.0706,0.1054,0.1054,0.2033,0.1702,0.345,unseen,R2a
+met:438107,Romanticism,Rococo,0.4667,0.0346,0.1827,0.088,0.0182,0.4667,0.2099,seen,R2a
+met:438110,Romanticism,Baroque,0.899,0.899,0.0366,0.0245,0.0024,0.0304,0.0072,seen,R2a
+met:438113,Romanticism,Baroque,0.8232,0.8232,0.0565,0.0284,0.0044,0.0324,0.0551,unseen,R2a
+met:438116,Rococo,Romanticism,0.2373,0.1013,0.1966,0.0867,0.1779,0.2002,0.2373,seen,R2a
+met:438117,Rococo,Baroque,0.6503,0.6503,0.0689,0.1777,0.0305,0.0277,0.045,seen,R2a
+met:438126,Rococo,Rococo,0.3791,0.1427,0.2385,0.0844,0.0067,0.3791,0.1486,unseen,R7
+met:438127,Rococo,Rococo,0.9194,0.0121,0.0412,0.0227,0.0008,0.9194,0.0039,unseen,R7
+met:438128,Rococo,Romanticism,0.8455,0.0178,0.0529,0.0501,0.0103,0.0234,0.8455,unseen,R2a
+met:438129,Rococo,Northern Renaissance,0.5482,0.2007,0.0408,0.5482,0.0086,0.0761,0.1255,unseen,R2a
+met:438130,Rococo,Romanticism,0.7287,0.0078,0.0984,0.0253,0.0463,0.0935,0.7287,unseen,R7
+met:438134,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9636,0.0038,0.9636,0.013,0.0008,0.01,0.0088,seen,R2a
+met:438139,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9152,0.0364,0.9152,0.0231,0.0003,0.0244,0.0007,unseen,R7
+met:438169,Baroque,Baroque,0.7454,0.7454,0.1092,0.0251,0.0068,0.0782,0.0353,unseen,R7
+met:438338,Baroque,Baroque,0.8483,0.8483,0.0861,0.0216,0.0136,0.0152,0.0152,unseen,R2a
+met:438373,Baroque,Baroque,0.8641,0.8641,0.032,0.0394,0.0051,0.0199,0.0395,unseen,R7
+met:438374,Baroque,Baroque,0.7927,0.7927,0.0561,0.0305,0.0274,0.0471,0.0462,unseen,R2a
+met:438375,Baroque,Baroque,0.915,0.915,0.0257,0.0086,0.0062,0.0399,0.0046,unseen,R2a
+met:438376,Baroque,Baroque,0.7651,0.7651,0.0664,0.0296,0.0911,0.0258,0.0221,unseen,R1
+met:438377,Baroque,Baroque,0.8506,0.8506,0.0743,0.0466,0.01,0.0105,0.0079,unseen,R7
+met:438378,Baroque,Baroque,0.8813,0.8813,0.0449,0.0477,0.0026,0.0136,0.0099,unseen,R7
+met:438379,Baroque,Rococo,0.7212,0.1943,0.0358,0.0412,0.003,0.7212,0.0045,seen,R7
+met:438380,Baroque,Baroque,0.5938,0.5938,0.1061,0.0602,0.0495,0.0489,0.1414,unseen,R7
+met:438385,Northern Renaissance,Northern Renaissance,0.9592,0.0073,0.0127,0.9592,0.0017,0.0155,0.0037,unseen,R1
+met:438387,Baroque,Baroque,0.5335,0.5335,0.1084,0.0569,0.0025,0.2416,0.0571,unseen,R7
+met:438407,Baroque,Mannerism (Late Renaissance),0.342,0.3002,0.342,0.0506,0.1109,0.0997,0.0966,unseen,R2a
+met:438427,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9421,0.022,0.9421,0.02,0.001,0.0078,0.0071,unseen,R1
+met:438465,Baroque,Baroque,0.4218,0.4218,0.0764,0.0747,0.0475,0.3437,0.0358,unseen,R2a
+met:438466,Northern Renaissance,Northern Renaissance,0.9383,0.0049,0.0417,0.9383,0.0019,0.0102,0.003,unseen,R7
+met:438467,Northern Renaissance,Northern Renaissance,0.9436,0.017,0.0349,0.9436,0.0004,0.0029,0.0011,unseen,R7
+met:438490,Baroque,Romanticism,0.4001,0.085,0.1897,0.1501,0.0136,0.1615,0.4001,unseen,R7
+met:438541,Romanticism,Mannerism (Late Renaissance),0.9117,0.0374,0.9117,0.0063,0.0033,0.0075,0.0339,seen,R2a
+met:438543,Baroque,Baroque,0.5849,0.5849,0.0877,0.0841,0.1571,0.0653,0.0208,unseen,R7
+met:438561,Baroque,Baroque,0.8127,0.8127,0.0796,0.0653,0.0067,0.0184,0.0174,unseen,R2a
+met:438616,Realism,Baroque,0.4653,0.4653,0.051,0.1321,0.1944,0.0242,0.133,seen,R2a
+met:438688,Mannerism (Late Renaissance),Baroque,0.8437,0.8437,0.0714,0.0228,0.0027,0.0519,0.0075,unseen,R2a
+met:438690,Baroque,Baroque,0.8264,0.8264,0.1128,0.0497,0.0017,0.0074,0.002,unseen,R7
+met:438724,Baroque,Mannerism (Late Renaissance),0.8444,0.078,0.8444,0.0466,0.0014,0.023,0.0066,unseen,R2a
+met:438726,Rococo,Rococo,0.7743,0.0076,0.0681,0.0756,0.0011,0.7743,0.0733,unseen,R7
+met:438727,Rococo,Rococo,0.8711,0.0216,0.0414,0.0496,0.0016,0.8711,0.0147,unseen,R7
+met:438761,Northern Renaissance,Northern Renaissance,0.9033,0.0376,0.0125,0.9033,0.0063,0.0178,0.0226,unseen,R7
+met:438776,Baroque,Baroque,0.8169,0.8169,0.1243,0.0355,0.0041,0.0132,0.006,unseen,R2a
+met:438779,Baroque,Baroque,0.9239,0.9239,0.039,0.0228,0.0035,0.0092,0.0017,unseen,R7
+met:438813,Baroque,Mannerism (Late Renaissance),0.6841,0.0871,0.6841,0.0282,0.001,0.1814,0.0182,unseen,R2a
+met:438849,Realism,Realism,0.6494,0.0668,0.086,0.0891,0.6494,0.0606,0.0481,unseen,R2c
+met:438850,Rococo,Baroque,0.8083,0.8083,0.111,0.0501,0.0029,0.0225,0.0052,unseen,R7
+met:438887,Realism,Romanticism,0.5275,0.0122,0.0444,0.0555,0.2934,0.0669,0.5275,seen,R2a
+met:438951,Realism,Realism,0.5314,0.0231,0.098,0.0716,0.5314,0.0374,0.2385,unseen,R2a
+met:438953,Realism,Realism,0.4649,0.0775,0.0638,0.0608,0.4649,0.0724,0.2606,unseen,R2a
+met:439081,Northern Renaissance,Mannerism (Late Renaissance),0.513,0.0165,0.513,0.1668,0.0128,0.0359,0.2551,seen,R2a
+met:439117,Rococo,Romanticism,0.3075,0.0181,0.078,0.2616,0.0572,0.2776,0.3075,unseen,R7
+met:439120,Rococo,Mannerism (Late Renaissance),0.5412,0.347,0.5412,0.0476,0.002,0.0332,0.029,unseen,R7
+met:439327,Northern Renaissance,Mannerism (Late Renaissance),0.5929,0.0436,0.5929,0.3243,0.0012,0.0288,0.0091,unseen,R1
+met:439337,Romanticism,Rococo,0.5797,0.0499,0.0853,0.2364,0.01,0.5797,0.0386,unseen,R2a
+met:439553,Baroque,Mannerism (Late Renaissance),0.7937,0.0054,0.7937,0.1822,0.0014,0.0142,0.0031,unseen,R7
+met:439933,Baroque,Baroque,0.9096,0.9096,0.0376,0.0338,0.0045,0.0105,0.004,unseen,R2a
+met:439977,Northern Renaissance,Northern Renaissance,0.8232,0.0398,0.0538,0.8232,0.0041,0.0273,0.0518,unseen,R7
+met:440209,Northern Renaissance,Northern Renaissance,0.9666,0.0051,0.0179,0.9666,0.0013,0.0074,0.0017,unseen,R7
+met:440464,Baroque,Rococo,0.4428,0.4152,0.0505,0.0785,0.0038,0.4428,0.0091,unseen,R1
+met:440726,Realism,Realism,0.5094,0.1667,0.08,0.0834,0.5094,0.0607,0.0998,unseen,R2a
+met:440729,Realism,Romanticism,0.5084,0.0164,0.1148,0.1024,0.2183,0.0397,0.5084,seen,R2a
+met:440840,Northern Renaissance,Northern Renaissance,0.4958,0.1661,0.2968,0.4958,0.0047,0.0328,0.0038,seen,R2a
+met:440847,Rococo,Realism,0.6168,0.0311,0.05,0.0436,0.6168,0.1575,0.101,unseen,R7
+met:440900,Baroque,Baroque,0.8695,0.8695,0.0505,0.0337,0.016,0.0238,0.0064,unseen,R7
+met:441024,Baroque,Baroque,0.5933,0.5933,0.1139,0.0655,0.0585,0.1171,0.0516,unseen,R7
+met:441115,Rococo,Rococo,0.6651,0.0267,0.067,0.0367,0.0172,0.6651,0.1874,unseen,R7
+met:441229,Baroque,Baroque,0.7226,0.7226,0.0865,0.0308,0.019,0.0461,0.0951,unseen,R7
+met:441230,Baroque,Rococo,0.6379,0.1571,0.0993,0.0717,0.0069,0.6379,0.0272,unseen,R7
+met:441233,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.4519,0.1199,0.4519,0.1462,0.0021,0.1485,0.1313,unseen,R7
+met:441234,Rococo,Baroque,0.9105,0.9105,0.0566,0.0101,0.0017,0.0141,0.0069,unseen,R7
+met:441672,Northern Renaissance,Northern Renaissance,0.8412,0.0126,0.1128,0.8412,0.003,0.0222,0.0082,unseen,R7
+met:441965,Baroque,Baroque,0.9103,0.9103,0.035,0.0335,0.0024,0.016,0.0029,unseen,R7
+met:441971,Baroque,Baroque,0.649,0.649,0.2457,0.0346,0.0182,0.0275,0.025,unseen,R2a
+met:442183,Baroque,Rococo,0.7054,0.1317,0.0934,0.0615,0.0013,0.7054,0.0067,unseen,R7
+met:442356,Baroque,Baroque,0.4159,0.4159,0.2226,0.041,0.0274,0.2069,0.0861,unseen,R7
+met:442488,Baroque,Baroque,0.6567,0.6567,0.058,0.0298,0.0114,0.1216,0.1224,unseen,R2a
+met:442491,Baroque,Baroque,0.7294,0.7294,0.0929,0.0559,0.0179,0.0748,0.0291,unseen,R7
+met:442761,Baroque,Baroque,0.4031,0.4031,0.1473,0.0537,0.0019,0.3741,0.0198,unseen,R2a
+met:459029,Baroque,Rococo,0.3053,0.181,0.1263,0.1035,0.096,0.3053,0.1879,unseen,R7
+met:459030,Baroque,Romanticism,0.6386,0.0408,0.1025,0.0728,0.0836,0.0616,0.6386,unseen,R7
+met:459031,Baroque,Rococo,0.2807,0.1653,0.124,0.096,0.0583,0.2807,0.2757,unseen,R7
+met:459032,Baroque,Rococo,0.3772,0.174,0.118,0.0795,0.0388,0.3772,0.2126,unseen,R7
+met:459034,Rococo,Baroque,0.3602,0.3602,0.0643,0.087,0.2137,0.1142,0.1606,seen,R2c
+met:459035,Rococo,Realism,0.7786,0.0309,0.0354,0.0349,0.7786,0.0361,0.0841,seen,R2c
+met:459036,Rococo,Rococo,0.3695,0.1258,0.0763,0.0476,0.1055,0.3695,0.2753,seen,R2c
+met:459054,Northern Renaissance,Northern Renaissance,0.8053,0.0122,0.0863,0.8053,0.0434,0.0253,0.0275,unseen,R1
+met:459056,Northern Renaissance,Northern Renaissance,0.9523,0.0053,0.028,0.9523,0.0013,0.0095,0.0036,unseen,R7
+met:459057,Northern Renaissance,Northern Renaissance,0.9461,0.0016,0.0258,0.9461,0.0008,0.0203,0.0054,unseen,R1
+met:459058,Northern Renaissance,Northern Renaissance,0.9704,0.0037,0.0155,0.9704,0.0009,0.008,0.0015,unseen,R7
+met:459059,Northern Renaissance,Northern Renaissance,0.9139,0.0101,0.04,0.9139,0.0044,0.0241,0.0075,unseen,R7
+met:459060,Northern Renaissance,Northern Renaissance,0.9721,0.0082,0.0143,0.9721,0.0009,0.0041,0.0004,unseen,R2c
+met:459061,Northern Renaissance,Northern Renaissance,0.9521,0.0126,0.0177,0.9521,0.0018,0.0101,0.0058,unseen,R2a
+met:459063,Northern Renaissance,Northern Renaissance,0.9419,0.0053,0.0404,0.9419,0.001,0.0108,0.0006,unseen,R7
+met:459064,Baroque,Northern Renaissance,0.9181,0.0123,0.0456,0.9181,0.0063,0.0076,0.01,unseen,R7
+met:459065,Northern Renaissance,Northern Renaissance,0.9553,0.0039,0.0313,0.9553,0.0007,0.0075,0.0012,unseen,R7
+met:459066,Northern Renaissance,Northern Renaissance,0.5275,0.0314,0.3312,0.5275,0.0067,0.0298,0.0736,unseen,R7
+met:459067,Baroque,Baroque,0.7789,0.7789,0.0512,0.0644,0.0104,0.0799,0.0151,unseen,R7
+met:459068,Baroque,Baroque,0.9116,0.9116,0.0435,0.0153,0.002,0.0114,0.0162,seen,R2a
+met:459069,Baroque,Romanticism,0.4944,0.2527,0.0493,0.0657,0.0025,0.1355,0.4944,seen,R2a
+met:459070,Northern Renaissance,Northern Renaissance,0.8409,0.0033,0.1276,0.8409,0.0027,0.0216,0.0039,unseen,R2a
+met:459071,Northern Renaissance,Northern Renaissance,0.9689,0.0075,0.0135,0.9689,0.0008,0.0083,0.0011,unseen,R1
+met:459072,Northern Renaissance,Northern Renaissance,0.8743,0.0102,0.0421,0.8743,0.0035,0.0627,0.0072,seen,R7
+met:459073,Northern Renaissance,Northern Renaissance,0.9657,0.0062,0.0203,0.9657,0.0003,0.0065,0.001,unseen,R7
+met:459074,Northern Renaissance,Northern Renaissance,0.875,0.0336,0.0719,0.875,0.0025,0.0145,0.0026,unseen,R7
+met:459075,Northern Renaissance,Northern Renaissance,0.9124,0.0272,0.0412,0.9124,0.0017,0.0122,0.0053,unseen,R7
+met:459077,Baroque,Northern Renaissance,0.9536,0.0036,0.0259,0.9536,0.0007,0.0127,0.0035,seen,R7
+met:459079,Northern Renaissance,Northern Renaissance,0.9402,0.0143,0.0183,0.9402,0.0055,0.0163,0.0055,unseen,R7
+met:459081,Baroque,Baroque,0.8461,0.8461,0.0777,0.0353,0.0048,0.0157,0.0204,unseen,R7
+met:459082,Baroque,Baroque,0.882,0.882,0.0312,0.0354,0.0261,0.016,0.0093,seen,R2a
+met:459083,Baroque,Baroque,0.6309,0.6309,0.064,0.0602,0.1116,0.0582,0.075,unseen,R2a
+met:459084,Baroque,Baroque,0.8268,0.8268,0.0302,0.0362,0.0128,0.0883,0.0057,unseen,R2a
+met:459085,Baroque,Baroque,0.7796,0.7796,0.0601,0.0461,0.0176,0.0633,0.0334,unseen,R2a
+met:459088,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9612,0.0063,0.9612,0.009,0.0048,0.0134,0.0054,seen,R2a
+met:459090,Rococo,Rococo,0.9274,0.0083,0.0267,0.0314,0.0029,0.9274,0.0033,unseen,R2a
+met:459096,Realism,Realism,0.7459,0.0264,0.0816,0.0631,0.7459,0.0514,0.0316,seen,R2a
+met:459105,Romanticism,Baroque,0.8885,0.8885,0.068,0.0146,0.0062,0.0098,0.0129,unseen,R2a
+met:459114,Realism,Realism,0.7097,0.0429,0.0872,0.0702,0.7097,0.0649,0.0251,seen,R2a
+met:459115,Realism,Realism,0.7671,0.071,0.0691,0.0365,0.7671,0.0423,0.0141,seen,R2a
+met:459122,Realism,Realism,0.8159,0.0145,0.0638,0.0492,0.8159,0.0248,0.0319,unseen,R2a
+met:459124,Realism,Romanticism,0.3049,0.0598,0.1042,0.2774,0.1741,0.0796,0.3049,unseen,R2a
+met:459125,Northern Renaissance,Northern Renaissance,0.5134,0.1942,0.2004,0.5134,0.0021,0.0599,0.03,unseen,R7
+met:459127,Rococo,Rococo,0.9276,0.0064,0.0267,0.0292,0.0042,0.9276,0.0059,seen,R2a
+met:459128,Realism,Romanticism,0.4196,0.2296,0.1875,0.0301,0.0433,0.0898,0.4196,unseen,R2a
+met:626692,Baroque,Baroque,0.4497,0.4497,0.4232,0.0405,0.0013,0.078,0.0073,unseen,R2a
+met:643540,Baroque,Baroque,0.6475,0.6475,0.0474,0.0621,0.0117,0.1137,0.1177,unseen,R7
+met:647338,Baroque,Baroque,0.6607,0.6607,0.1822,0.0214,0.0051,0.0428,0.0877,unseen,R2a
+met:652416,Baroque,Mannerism (Late Renaissance),0.8826,0.0844,0.8826,0.009,0.0019,0.019,0.0031,unseen,R7
+met:659875,Rococo,Baroque,0.9285,0.9285,0.0256,0.0147,0.0038,0.0101,0.0174,unseen,R7
+met:670765,Baroque,Rococo,0.3837,0.2372,0.1422,0.0745,0.0465,0.3837,0.1159,unseen,R7
+met:679844,Northern Renaissance,Mannerism (Late Renaissance),0.8652,0.0389,0.8652,0.0881,0.0015,0.0055,0.0008,unseen,R7
+met:687513,Mannerism (Late Renaissance),Northern Renaissance,0.7526,0.0064,0.2207,0.7526,0.0007,0.0118,0.0079,unseen,R2a
+met:695496,Baroque,Baroque,0.6848,0.6848,0.0808,0.0661,0.0948,0.0207,0.0527,unseen,R7
+met:702752,Baroque,Baroque,0.4722,0.4722,0.2275,0.0566,0.0029,0.1058,0.1349,unseen,R2a
+met:712013,Baroque,Northern Renaissance,0.8639,0.0258,0.0905,0.8639,0.0016,0.0093,0.0089,unseen,R7
+met:712539,Baroque,Mannerism (Late Renaissance),0.6438,0.1395,0.6438,0.0921,0.0363,0.0221,0.0662,unseen,R2a
+met:712946,Baroque,Baroque,0.8514,0.8514,0.0828,0.0207,0.0238,0.0106,0.0107,unseen,R7
+met:724811,Rococo,Baroque,0.7928,0.7928,0.1631,0.0157,0.002,0.0205,0.0059,unseen,R7
+met:743039,Romanticism,Northern Renaissance,0.7799,0.0256,0.1747,0.7799,0.0013,0.0116,0.007,unseen,R1
+met:747559,Romanticism,Baroque,0.4921,0.4921,0.1077,0.0387,0.1818,0.0272,0.1526,seen,R2a
+met:747607,Baroque,Baroque,0.9017,0.9017,0.0497,0.0181,0.0041,0.0148,0.0116,unseen,R2a
+met:748947,Mannerism (Late Renaissance),Rococo,0.8084,0.0141,0.1068,0.0469,0.0064,0.8084,0.0173,unseen,R7
+met:761570,Mannerism (Late Renaissance),Realism,0.5239,0.0441,0.2648,0.0867,0.5239,0.0337,0.0467,unseen,R2a
+met:769294,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.6661,0.1698,0.6661,0.1065,0.0135,0.0262,0.0179,unseen,R7
+met:769297,Baroque,Mannerism (Late Renaissance),0.8335,0.0819,0.8335,0.0307,0.0368,0.0105,0.0065,unseen,R1
+met:782303,Rococo,Realism,0.3411,0.1765,0.1279,0.072,0.3411,0.1058,0.1767,unseen,R2a
+met:782306,Romanticism,Romanticism,0.4896,0.0615,0.1175,0.1165,0.1661,0.0489,0.4896,unseen,R2a
+met:782307,Romanticism,Romanticism,0.4611,0.0526,0.0763,0.1777,0.2016,0.0306,0.4611,unseen,R2a
+met:816514,Baroque,Mannerism (Late Renaissance),0.9018,0.036,0.9018,0.0356,0.0004,0.0248,0.0014,unseen,R2a
+met:816515,Baroque,Baroque,0.4731,0.4731,0.1864,0.1367,0.0039,0.1104,0.0895,unseen,R7
+met:816519,Baroque,Mannerism (Late Renaissance),0.677,0.0577,0.677,0.0254,0.1945,0.0279,0.0175,unseen,R7
+met:816520,Baroque,Mannerism (Late Renaissance),0.704,0.114,0.704,0.0133,0.0086,0.1557,0.0044,unseen,R7
+met:816522,Baroque,Mannerism (Late Renaissance),0.5602,0.1036,0.5602,0.2019,0.0229,0.0755,0.036,unseen,R2a
+met:816523,Baroque,Mannerism (Late Renaissance),0.8684,0.0257,0.8684,0.0385,0.0478,0.0125,0.0071,unseen,R2a
+met:816618,Baroque,Baroque,0.5482,0.5482,0.2306,0.1426,0.0119,0.0257,0.041,unseen,R2a
+met:816621,Baroque,Baroque,0.4742,0.4742,0.2143,0.0455,0.0142,0.1504,0.1014,unseen,R2a
+met:816624,Baroque,Mannerism (Late Renaissance),0.8719,0.0738,0.8719,0.0175,0.0163,0.0133,0.0071,unseen,R7
+met:816629,Baroque,Mannerism (Late Renaissance),0.5352,0.1443,0.5352,0.0275,0.0012,0.2741,0.0178,unseen,R7
+met:816630,Baroque,Baroque,0.6951,0.6951,0.1518,0.0318,0.0056,0.0765,0.0393,unseen,R2a
+met:817124,Baroque,Baroque,0.643,0.643,0.093,0.0765,0.0086,0.1082,0.0708,unseen,R2a
+met:822083,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.6383,0.298,0.6383,0.0309,0.0078,0.0175,0.0075,unseen,R2a
+met:827660,Baroque,Baroque,0.3475,0.3475,0.1719,0.0731,0.3239,0.0452,0.0384,unseen,R2a
+met:828241,Baroque,Baroque,0.6842,0.6842,0.1082,0.0341,0.0232,0.1004,0.0499,unseen,R7
+met:828497,Baroque,Rococo,0.4362,0.1707,0.1328,0.0737,0.0181,0.4362,0.1685,unseen,R2a
+met:834308,Baroque,Baroque,0.8873,0.8873,0.0425,0.0315,0.0173,0.0085,0.013,unseen,R2a
+met:839045,Realism,Realism,0.6122,0.0841,0.0998,0.0819,0.6122,0.0416,0.0804,unseen,R2a
+met:848137,Realism,Baroque,0.695,0.695,0.0715,0.0847,0.0639,0.0326,0.0523,unseen,R2c
+met:854370,Romanticism,Mannerism (Late Renaissance),0.678,0.2398,0.678,0.0239,0.0083,0.0256,0.0245,unseen,R2a
+met:875634,Rococo,Baroque,0.8509,0.8509,0.0518,0.0261,0.0023,0.0668,0.0022,unseen,R2a
+met:890822,Baroque,Baroque,0.4611,0.4611,0.082,0.0623,0.0028,0.2988,0.0931,unseen,R2a
+met:904343,Northern Renaissance,Northern Renaissance,0.6956,0.0379,0.194,0.6956,0.0016,0.0581,0.0127,unseen,R7
+met:906341,Mannerism (Late Renaissance),Mannerism (Late Renaissance),0.9681,0.0089,0.9681,0.0117,0.004,0.005,0.0022,unseen,R7
+met:910384,Baroque,Baroque,0.8559,0.8559,0.0452,0.0296,0.0087,0.0535,0.0071,unseen,R7
+met:910391,Baroque,Mannerism (Late Renaissance),0.429,0.0418,0.429,0.2188,0.0548,0.0518,0.2038,seen,R7
+met:912940,Baroque,Romanticism,0.7297,0.0139,0.1739,0.0351,0.0308,0.0166,0.7297,unseen,R2a
+met:922227,Baroque,Realism,0.2589,0.0691,0.2285,0.239,0.2589,0.0853,0.1192,unseen,R7
+met:925118,Rococo,Rococo,0.6804,0.0777,0.0822,0.083,0.005,0.6804,0.0716,unseen,R7
+met:925165,Rococo,Rococo,0.9756,0.0012,0.0115,0.0074,0.0004,0.9756,0.004,seen,R7
+met:925168,Rococo,Rococo,0.9087,0.006,0.0538,0.027,0.0009,0.9087,0.0036,seen,R7
+met:928091,Mannerism (Late Renaissance),Baroque,0.7934,0.7934,0.1427,0.0362,0.0047,0.0131,0.0098,unseen,R2a
+met:928532,Baroque,Romanticism,0.4906,0.0259,0.131,0.1507,0.1388,0.063,0.4906,unseen,R7

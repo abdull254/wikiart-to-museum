@@ -1,0 +1,3205 @@
+source,seed,k,id,style,artist
+met,1,5,437403,Baroque,Rembrandt
+met,1,5,910384,Baroque,Master of the Canesso Peddler
+met,1,5,816621,Baroque,Giovanni Benedetto Castiglione (Il Grechetto)
+met,1,5,922227,Baroque,Ambrosius Bosschaert the Elder
+met,1,5,442356,Baroque,Meiffren Conte
+met,1,5,437342,Mannerism (Late Renaissance),Scipione Pulzone (Il Gaetano)
+met,1,5,437250,Mannerism (Late Renaissance),Girolamo Mazzola Bedoli
+met,1,5,436310,Mannerism (Late Renaissance),Lavinia Fontana
+met,1,5,436741,Mannerism (Late Renaissance),Italian (Lombard) Painter
+met,1,5,436494,Mannerism (Late Renaissance),Ridolfo Ghirlandaio
+met,1,5,440209,Northern Renaissance,Bernard van Orley
+met,1,5,435838,Northern Renaissance,Robert Campin
+met,1,5,459058,Northern Renaissance,Master of Frankfurt
+met,1,5,435651,Northern Renaissance,Ambrosius Benson
+met,1,5,436044,Northern Renaissance,Lucas Cranach the Elder
+met,1,5,436292,Realism,Henri Fantin-Latour
+met,1,5,436867,Realism,Wilhelm Leibl
+met,1,5,436928,Realism,Raimundo de Madrazo y Garreta
+met,1,5,459096,Realism,Charles-François Daubigny
+met,1,5,437269,Realism,Léon-Germain Pelouse
+met,1,5,437806,Rococo,Giovanni Battista Tiepolo
+met,1,5,440847,Rococo,Gaetano Gandolfi
+met,1,5,439117,Rococo,Franz Anton Maulbertsch
+met,1,5,436186,Rococo,Alexandre François Desportes
+met,1,5,436217,Rococo,François Hubert Drouais
+met,1,5,437359,Romanticism,Sir Henry Raeburn
+met,1,5,436551,Romanticism,Goya
+met,1,5,435671,Romanticism,William Blake
+met,1,5,436177,Romanticism,Eugène Delacroix
+met,1,5,782306,Romanticism,Sir Edwin Henry Landseer
+met,1,10,437403,Baroque,Rembrandt
+met,1,10,910384,Baroque,Master of the Canesso Peddler
+met,1,10,816621,Baroque,Giovanni Benedetto Castiglione (Il Grechetto)
+met,1,10,922227,Baroque,Ambrosius Bosschaert the Elder
+met,1,10,442356,Baroque,Meiffren Conte
+met,1,10,435689,Baroque,Ferdinand Bol
+met,1,10,437331,Baroque,Nicolas Poussin
+met,1,10,437875,Baroque,Velázquez
+met,1,10,436891,Baroque,Andrea di Lione
+met,1,10,436679,Baroque,Pieter de Hooch
+met,1,10,437342,Mannerism (Late Renaissance),Scipione Pulzone (Il Gaetano)
+met,1,10,437250,Mannerism (Late Renaissance),Girolamo Mazzola Bedoli
+met,1,10,436310,Mannerism (Late Renaissance),Lavinia Fontana
+met,1,10,436741,Mannerism (Late Renaissance),Italian (Lombard) Painter
+met,1,10,436494,Mannerism (Late Renaissance),Ridolfo Ghirlandaio
+met,1,10,437821,Mannerism (Late Renaissance),Jacopo Tintoretto (Jacopo Robusti)
+met,1,10,435594,Mannerism (Late Renaissance),Bachiacca (Francesco d'Ubertino Verdi)
+met,1,10,438134,Mannerism (Late Renaissance),Paolo Veronese (Paolo Caliari)
+met,1,10,761570,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,1,10,459088,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,1,10,440209,Northern Renaissance,Bernard van Orley
+met,1,10,435838,Northern Renaissance,Robert Campin
+met,1,10,459058,Northern Renaissance,Master of Frankfurt
+met,1,10,435651,Northern Renaissance,Ambrosius Benson
+met,1,10,436044,Northern Renaissance,Lucas Cranach the Elder
+met,1,10,437229,Northern Renaissance,Bernard van Orley
+met,1,10,437212,Northern Renaissance,Netherlandish (Antwerp Mannerist) Painter
+met,1,10,459125,Northern Renaissance,Netherlandish
+met,1,10,435945,Northern Renaissance,Corneille de Lyon
+met,1,10,436795,Northern Renaissance,Joos van Cleve
+met,1,10,436292,Realism,Henri Fantin-Latour
+met,1,10,436867,Realism,Wilhelm Leibl
+met,1,10,436928,Realism,Raimundo de Madrazo y Garreta
+met,1,10,459096,Realism,Charles-François Daubigny
+met,1,10,437269,Realism,Léon-Germain Pelouse
+met,1,10,436011,Realism,Gustave Courbet
+met,1,10,436971,Realism,Emile van Marcke
+met,1,10,436827,Realism,Barend Cornelis Koekkoek
+met,1,10,436826,Realism,Barend Cornelis Koekkoek
+met,1,10,436092,Realism,Honoré Daumier
+met,1,10,437806,Rococo,Giovanni Battista Tiepolo
+met,1,10,440847,Rococo,Gaetano Gandolfi
+met,1,10,439117,Rococo,Franz Anton Maulbertsch
+met,1,10,436186,Rococo,Alexandre François Desportes
+met,1,10,436217,Rococo,François Hubert Drouais
+met,1,10,436404,Rococo,French Painter
+met,1,10,437636,Rococo,German Painter
+met,1,10,436595,Rococo,Francesco Guardi
+met,1,10,436582,Rococo,Jean-Baptiste Greuze
+met,1,10,436214,Rococo,François Hubert Drouais
+met,1,10,437359,Romanticism,Sir Henry Raeburn
+met,1,10,436551,Romanticism,Goya
+met,1,10,435671,Romanticism,William Blake
+met,1,10,436177,Romanticism,Eugène Delacroix
+met,1,10,782306,Romanticism,Sir Edwin Henry Landseer
+met,1,10,436318,Romanticism,Mariano Fortuny Marsal
+met,1,10,438541,Romanticism,Théodore Chassériau
+met,1,10,436178,Romanticism,Eugène Delacroix
+met,1,10,437360,Romanticism,Sir Henry Raeburn
+met,1,10,437974,Romanticism,Théodore Chassériau
+met,1,25,437403,Baroque,Rembrandt
+met,1,25,910384,Baroque,Master of the Canesso Peddler
+met,1,25,816621,Baroque,Giovanni Benedetto Castiglione (Il Grechetto)
+met,1,25,922227,Baroque,Ambrosius Bosschaert the Elder
+met,1,25,442356,Baroque,Meiffren Conte
+met,1,25,435689,Baroque,Ferdinand Bol
+met,1,25,437331,Baroque,Nicolas Poussin
+met,1,25,437875,Baroque,Velázquez
+met,1,25,436891,Baroque,Andrea di Lione
+met,1,25,436679,Baroque,Pieter de Hooch
+met,1,25,436823,Baroque,Sir Godfrey Kneller
+met,1,25,437328,Baroque,Nicolas Poussin
+met,1,25,437745,Baroque,Massimo Stanzione
+met,1,25,437411,Baroque,Rembrandt
+met,1,25,436836,Baroque,Laurent de La Hyre
+met,1,25,437100,Baroque,Ioannes Mokos
+met,1,25,437396,Baroque,Rembrandt (Rembrandt van Rijn)
+met,1,25,437178,Baroque,Matthijs Naiveu
+met,1,25,436627,Baroque,Frans Hals
+met,1,25,435779,Baroque,British Painter
+met,1,25,437191,Baroque,Aert van der Neer
+met,1,25,437465,Baroque,Hyacinthe Rigaud
+met,1,25,647338,Baroque,Giovanni Benedetto Castiglione (Il Grechetto)
+met,1,25,437928,Baroque,Antoine Watteau
+met,1,25,437327,Baroque,Nicolas Poussin
+met,1,25,437342,Mannerism (Late Renaissance),Scipione Pulzone (Il Gaetano)
+met,1,25,437250,Mannerism (Late Renaissance),Girolamo Mazzola Bedoli
+met,1,25,436310,Mannerism (Late Renaissance),Lavinia Fontana
+met,1,25,436741,Mannerism (Late Renaissance),Italian (Lombard) Painter
+met,1,25,436494,Mannerism (Late Renaissance),Ridolfo Ghirlandaio
+met,1,25,437821,Mannerism (Late Renaissance),Jacopo Tintoretto (Jacopo Robusti)
+met,1,25,435594,Mannerism (Late Renaissance),Bachiacca (Francesco d'Ubertino Verdi)
+met,1,25,438134,Mannerism (Late Renaissance),Paolo Veronese (Paolo Caliari)
+met,1,25,761570,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,1,25,459088,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,1,25,435705,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,1,25,748947,Mannerism (Late Renaissance),Marcus Gheeraerts the Younger
+met,1,25,436499,Mannerism (Late Renaissance),Giampietrino (Giovanni Pietro Rizzoli)
+met,1,25,687513,Mannerism (Late Renaissance),Luis de Morales
+met,1,25,928091,Mannerism (Late Renaissance),Rosso Fiorentino
+met,1,25,436922,Mannerism (Late Renaissance),Lucas van Leyden
+met,1,25,436739,Mannerism (Late Renaissance),"Italian (Florentine) Painter (possibly Jacopo Zucchi, Florence 1541–1590 Rome)"
+met,1,25,436902,Mannerism (Late Renaissance),Aurelio Lomi
+met,1,25,436577,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,1,25,822083,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,1,25,435722,Mannerism (Late Renaissance),Paris Bordon
+met,1,25,769294,Mannerism (Late Renaissance),Girolamo da Carpi (Girolamo Sellari)
+met,1,25,438688,Mannerism (Late Renaissance),Federico Barocci
+met,1,25,436572,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,1,25,436573,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,1,25,440209,Northern Renaissance,Bernard van Orley
+met,1,25,435838,Northern Renaissance,Robert Campin
+met,1,25,459058,Northern Renaissance,Master of Frankfurt
+met,1,25,435651,Northern Renaissance,Ambrosius Benson
+met,1,25,436044,Northern Renaissance,Lucas Cranach the Elder
+met,1,25,437229,Northern Renaissance,Bernard van Orley
+met,1,25,437212,Northern Renaissance,Netherlandish (Antwerp Mannerist) Painter
+met,1,25,459125,Northern Renaissance,Netherlandish
+met,1,25,435945,Northern Renaissance,Corneille de Lyon
+met,1,25,436795,Northern Renaissance,Joos van Cleve
+met,1,25,437216,Northern Renaissance,Netherlandish (Brussels) Painter
+met,1,25,435763,Northern Renaissance,Dieric Bouts
+met,1,25,435820,Northern Renaissance,Barthel Bruyn the Younger
+met,1,25,437030,Northern Renaissance,Master of the View of Saint Gudula
+met,1,25,436245,Northern Renaissance,Albrecht Dürer
+met,1,25,435953,Northern Renaissance,Corneille de Lyon
+met,1,25,436793,Northern Renaissance,Joos van Cleve
+met,1,25,436942,Northern Renaissance,Hans Maler
+met,1,25,436097,Northern Renaissance,Gerard David
+met,1,25,435917,Northern Renaissance,Marcellus Coffermans
+met,1,25,437202,Northern Renaissance,North Netherlandish (Bruges) Painter
+met,1,25,436271,Northern Renaissance,Cornelis Engebrechtsz
+met,1,25,436984,Northern Renaissance,Quinten Massys
+met,1,25,436246,Northern Renaissance,German Painter
+met,1,25,436477,Northern Renaissance,South Netherlandish Painter
+met,1,25,436292,Realism,Henri Fantin-Latour
+met,1,25,436867,Realism,Wilhelm Leibl
+met,1,25,436928,Realism,Raimundo de Madrazo y Garreta
+met,1,25,459096,Realism,Charles-François Daubigny
+met,1,25,437269,Realism,Léon-Germain Pelouse
+met,1,25,436011,Realism,Gustave Courbet
+met,1,25,436971,Realism,Emile van Marcke
+met,1,25,436827,Realism,Barend Cornelis Koekkoek
+met,1,25,436826,Realism,Barend Cornelis Koekkoek
+met,1,25,436092,Realism,Honoré Daumier
+met,1,25,436975,Realism,Matthys Maris
+met,1,25,436093,Realism,Honoré Daumier
+met,1,25,437515,Realism,Théodore Rousseau
+met,1,25,436090,Realism,Charles-François Daubigny
+met,1,25,459122,Realism,Paul-Désiré Trouillebert
+met,1,25,435975,Realism,Camille Corot
+met,1,25,436000,Realism,Gustave Courbet
+met,1,25,435980,Realism,Camille Corot
+met,1,25,436195,Realism,Narcisse-Virgile Diaz de la Peña
+met,1,25,435978,Realism,Camille Corot
+met,1,25,436008,Realism,Gustave Courbet
+met,1,25,435981,Realism,Camille Corot
+met,1,25,436020,Realism,Gustave Courbet
+met,1,25,436329,Realism,François-Louis Français
+met,1,25,437519,Realism,Théodore Rousseau
+met,1,25,437806,Rococo,Giovanni Battista Tiepolo
+met,1,25,440847,Rococo,Gaetano Gandolfi
+met,1,25,439117,Rococo,Franz Anton Maulbertsch
+met,1,25,436186,Rococo,Alexandre François Desportes
+met,1,25,436217,Rococo,François Hubert Drouais
+met,1,25,436404,Rococo,French Painter
+met,1,25,437636,Rococo,German Painter
+met,1,25,436595,Rococo,Francesco Guardi
+met,1,25,436582,Rococo,Jean-Baptiste Greuze
+met,1,25,436214,Rococo,François Hubert Drouais
+met,1,25,437258,Rococo,Jean-Baptiste Joseph Pater
+met,1,25,436597,Rococo,Francesco Guardi
+met,1,25,437660,Rococo,James Seymour
+met,1,25,438106,Rococo,Canaletto (Giovanni Antonio Canal)
+met,1,25,438129,Rococo,Giovanni Battista Tiepolo
+met,1,25,435747,Rococo,François Boucher
+met,1,25,435743,Rococo,François Boucher
+met,1,25,437865,Rococo,Carle (Charles André) Vanloo
+met,1,25,436782,Rococo,Antonio Joli
+met,1,25,438026,Rococo,Giovanni Battista Tiepolo
+met,1,25,437815,Rococo,Giovanni Domenico Tiepolo
+met,1,25,437502,Rococo,George Romney
+met,1,25,436590,Rococo,Georg Christoph Grooth
+met,1,25,436599,Rococo,Francesco Guardi
+met,1,25,437843,Rococo,Italian Painter
+met,1,25,437359,Romanticism,Sir Henry Raeburn
+met,1,25,436551,Romanticism,Goya
+met,1,25,435671,Romanticism,William Blake
+met,1,25,436177,Romanticism,Eugène Delacroix
+met,1,25,782306,Romanticism,Sir Edwin Henry Landseer
+met,1,25,436318,Romanticism,Mariano Fortuny Marsal
+met,1,25,438541,Romanticism,Théodore Chassériau
+met,1,25,436178,Romanticism,Eugène Delacroix
+met,1,25,437360,Romanticism,Sir Henry Raeburn
+met,1,25,437974,Romanticism,Théodore Chassériau
+met,1,25,439337,Romanticism,Horace Vernet
+met,1,25,438110,Romanticism,Eugène Delacroix
+met,1,25,437475,Romanticism,Hubert Robert
+met,1,25,437358,Romanticism,Sir Henry Raeburn
+met,1,25,437473,Romanticism,Hubert Robert
+met,1,25,436115,Romanticism,Alexandre-Gabriel Decamps
+met,1,25,459105,Romanticism,Jean Auguste Dominique Ingres
+met,1,25,437357,Romanticism,Sir Henry Raeburn
+met,1,25,743039,Romanticism,Johann Friedrich Overbeck
+met,1,25,437477,Romanticism,Hubert Robert
+met,1,25,437764,Romanticism,George Stubbs
+met,1,25,854370,Romanticism,Théodore Géricault
+met,1,25,437975,Romanticism,Andreas Achenbach
+met,1,25,436176,Romanticism,Eugène Delacroix
+met,1,25,437355,Romanticism,Sir Henry Raeburn
+met,1,50,437403,Baroque,Rembrandt
+met,1,50,910384,Baroque,Master of the Canesso Peddler
+met,1,50,816621,Baroque,Giovanni Benedetto Castiglione (Il Grechetto)
+met,1,50,922227,Baroque,Ambrosius Bosschaert the Elder
+met,1,50,442356,Baroque,Meiffren Conte
+met,1,50,435689,Baroque,Ferdinand Bol
+met,1,50,437331,Baroque,Nicolas Poussin
+met,1,50,437875,Baroque,Velázquez
+met,1,50,436891,Baroque,Andrea di Lione
+met,1,50,436679,Baroque,Pieter de Hooch
+met,1,50,436823,Baroque,Sir Godfrey Kneller
+met,1,50,437328,Baroque,Nicolas Poussin
+met,1,50,437745,Baroque,Massimo Stanzione
+met,1,50,437411,Baroque,Rembrandt
+met,1,50,436836,Baroque,Laurent de La Hyre
+met,1,50,437100,Baroque,Ioannes Mokos
+met,1,50,437396,Baroque,Rembrandt (Rembrandt van Rijn)
+met,1,50,437178,Baroque,Matthijs Naiveu
+met,1,50,436627,Baroque,Frans Hals
+met,1,50,435779,Baroque,British Painter
+met,1,50,437191,Baroque,Aert van der Neer
+met,1,50,437465,Baroque,Hyacinthe Rigaud
+met,1,50,647338,Baroque,Giovanni Benedetto Castiglione (Il Grechetto)
+met,1,50,437928,Baroque,Antoine Watteau
+met,1,50,437327,Baroque,Nicolas Poussin
+met,1,50,437524,Baroque,Peter Paul Rubens
+met,1,50,435596,Baroque,Jacob Backer
+met,1,50,436628,Baroque,Frans Hals
+met,1,50,436345,Baroque,French Painter
+met,1,50,437757,Baroque,Matthias Stom
+met,1,50,436931,Baroque,Nicolaes Maes
+met,1,50,437591,Baroque,David Ryckaert III
+met,1,50,702752,Baroque,Benedetto Luti
+met,1,50,441229,Baroque,Francesco Maffei
+met,1,50,435909,Baroque,Claude Lorrain (Claude Gellée)
+met,1,50,712013,Baroque,Bartolomeo Cavarozzi
+met,1,50,437413,Baroque,Rembrandt
+met,1,50,438376,Baroque,Willem Claesz Heda
+met,1,50,816618,Baroque,Alessandro Turchi
+met,1,50,437769,Baroque,Michiel Sweerts
+met,1,50,437567,Baroque,Russian Painter
+met,1,50,437540,Baroque,Peter Paul Rubens
+met,1,50,436872,Baroque,Sir Peter Lely (Pieter van der Faes)
+met,1,50,437174,Baroque,Bartolomé Estebán Murillo
+met,1,50,437780,Baroque,David Teniers the Younger
+met,1,50,436485,Baroque,Jacques de Gheyn II
+met,1,50,437463,Baroque,Hyacinthe Rigaud
+met,1,50,438490,Baroque,Emanuel de Witte
+met,1,50,437101,Baroque,Pier Francesco Mola
+met,1,50,437090,Baroque,Daniël Mijtens
+met,1,50,437342,Mannerism (Late Renaissance),Scipione Pulzone (Il Gaetano)
+met,1,50,437250,Mannerism (Late Renaissance),Girolamo Mazzola Bedoli
+met,1,50,436310,Mannerism (Late Renaissance),Lavinia Fontana
+met,1,50,436741,Mannerism (Late Renaissance),Italian (Lombard) Painter
+met,1,50,436494,Mannerism (Late Renaissance),Ridolfo Ghirlandaio
+met,1,50,437821,Mannerism (Late Renaissance),Jacopo Tintoretto (Jacopo Robusti)
+met,1,50,435594,Mannerism (Late Renaissance),Bachiacca (Francesco d'Ubertino Verdi)
+met,1,50,438134,Mannerism (Late Renaissance),Paolo Veronese (Paolo Caliari)
+met,1,50,761570,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,1,50,459088,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,1,50,435705,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,1,50,748947,Mannerism (Late Renaissance),Marcus Gheeraerts the Younger
+met,1,50,436499,Mannerism (Late Renaissance),Giampietrino (Giovanni Pietro Rizzoli)
+met,1,50,687513,Mannerism (Late Renaissance),Luis de Morales
+met,1,50,928091,Mannerism (Late Renaissance),Rosso Fiorentino
+met,1,50,436922,Mannerism (Late Renaissance),Lucas van Leyden
+met,1,50,436739,Mannerism (Late Renaissance),"Italian (Florentine) Painter (possibly Jacopo Zucchi, Florence 1541–1590 Rome)"
+met,1,50,436902,Mannerism (Late Renaissance),Aurelio Lomi
+met,1,50,436577,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,1,50,822083,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,1,50,435722,Mannerism (Late Renaissance),Paris Bordon
+met,1,50,769294,Mannerism (Late Renaissance),Girolamo da Carpi (Girolamo Sellari)
+met,1,50,438688,Mannerism (Late Renaissance),Federico Barocci
+met,1,50,436572,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,1,50,436573,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,1,50,437165,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,1,50,437146,Mannerism (Late Renaissance),Francesco Montemezzano
+met,1,50,436443,Mannerism (Late Renaissance),Garofalo (Benvenuto Tisi da Garofalo)
+met,1,50,437826,Mannerism (Late Renaissance),Titian (Tiziano Vecellio)
+met,1,50,437607,Mannerism (Late Renaissance),Carlo Saraceni
+met,1,50,437598,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,1,50,437768,Mannerism (Late Renaissance),Lambert Sustris
+met,1,50,436182,Mannerism (Late Renaissance),Claude Déruet
+met,1,50,437638,Mannerism (Late Renaissance),Andrea Schiavone (Andrea Meldola)
+met,1,50,438427,Mannerism (Late Renaissance),Ludovico Carracci
+met,1,50,436571,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos) and Workshop
+met,1,50,437373,Mannerism (Late Renaissance),Raphael
+met,1,50,437255,Mannerism (Late Renaissance),Mirabello Cavalori
+met,1,50,437231,Mannerism (Late Renaissance),L'Ortolano (Giovanni Battista Benvenuti)
+met,1,50,438139,Mannerism (Late Renaissance),Santi di Tito
+met,1,50,436888,Mannerism (Late Renaissance),Jacopo Ligozzi
+met,1,50,435706,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,1,50,436183,Mannerism (Late Renaissance),Claude Déruet
+met,1,50,437630,Mannerism (Late Renaissance),Giovanni Gerolamo Savoldo
+met,1,50,441233,Mannerism (Late Renaissance),"Peter Candid (Pieter de Witte, Pietro Candido)"
+met,1,50,435835,Mannerism (Late Renaissance),Bernardino Campi
+met,1,50,435680,Mannerism (Late Renaissance),Abraham Bloemaert
+met,1,50,435900,Mannerism (Late Renaissance),Cigoli (Ludovico Cardi)
+met,1,50,437819,Mannerism (Late Renaissance),Jacopo Tintoretto (Jacopo Robusti)
+met,1,50,906341,Mannerism (Late Renaissance),Antonio Campi
+met,1,50,440209,Northern Renaissance,Bernard van Orley
+met,1,50,435838,Northern Renaissance,Robert Campin
+met,1,50,459058,Northern Renaissance,Master of Frankfurt
+met,1,50,435651,Northern Renaissance,Ambrosius Benson
+met,1,50,436044,Northern Renaissance,Lucas Cranach the Elder
+met,1,50,437229,Northern Renaissance,Bernard van Orley
+met,1,50,437212,Northern Renaissance,Netherlandish (Antwerp Mannerist) Painter
+met,1,50,459125,Northern Renaissance,Netherlandish
+met,1,50,435945,Northern Renaissance,Corneille de Lyon
+met,1,50,436795,Northern Renaissance,Joos van Cleve
+met,1,50,437216,Northern Renaissance,Netherlandish (Brussels) Painter
+met,1,50,435763,Northern Renaissance,Dieric Bouts
+met,1,50,435820,Northern Renaissance,Barthel Bruyn the Younger
+met,1,50,437030,Northern Renaissance,Master of the View of Saint Gudula
+met,1,50,436245,Northern Renaissance,Albrecht Dürer
+met,1,50,435953,Northern Renaissance,Corneille de Lyon
+met,1,50,436793,Northern Renaissance,Joos van Cleve
+met,1,50,436942,Northern Renaissance,Hans Maler
+met,1,50,436097,Northern Renaissance,Gerard David
+met,1,50,435917,Northern Renaissance,Marcellus Coffermans
+met,1,50,437202,Northern Renaissance,North Netherlandish (Bruges) Painter
+met,1,50,436271,Northern Renaissance,Cornelis Engebrechtsz
+met,1,50,436984,Northern Renaissance,Quinten Massys
+met,1,50,436246,Northern Renaissance,German Painter
+met,1,50,436477,Northern Renaissance,South Netherlandish Painter
+met,1,50,459059,Northern Renaissance,Joos van Cleve
+met,1,50,437143,Northern Renaissance,Monogrammist LAM
+met,1,50,459057,Northern Renaissance,Dieric Bouts
+met,1,50,440840,Northern Renaissance,Hugo van der Goes
+met,1,50,437759,Northern Renaissance,Bernhard Strigel
+met,1,50,437057,Northern Renaissance,Hans Memling
+met,1,50,436283,Northern Renaissance,Jan van Eyck
+met,1,50,437639,Northern Renaissance,Ludwig Schongauer
+met,1,50,437487,Northern Renaissance,Rogier van der Weyden
+met,1,50,435912,Northern Renaissance,François Clouet
+met,1,50,435766,Northern Renaissance,Dieric Bouts
+met,1,50,437466,Northern Renaissance,German Painter
+met,1,50,437772,Northern Renaissance,French Painter
+met,1,50,436035,Northern Renaissance,Lucas Cranach the Younger and Workshop
+met,1,50,435765,Northern Renaissance,Dieric Bouts
+met,1,50,437013,Northern Renaissance,Netherlandish (Antwerp) Painter
+met,1,50,459060,Northern Renaissance,Gerard David
+met,1,50,439977,Northern Renaissance,Jan Gossart (called Mabuse)
+met,1,50,437324,Northern Renaissance,Pieter Jansz. Pourbus
+met,1,50,437338,Northern Renaissance,Jan Provoost
+met,1,50,437217,Northern Renaissance,Master of the Dinteville Allegory
+met,1,50,436414,Northern Renaissance,Northern French Painter
+met,1,50,436721,Northern Renaissance,Adriaen Isenbrant
+met,1,50,437060,Northern Renaissance,Hans Memling
+met,1,50,436723,Northern Renaissance,Adriaen Isenbrant
+met,1,50,436292,Realism,Henri Fantin-Latour
+met,1,50,436867,Realism,Wilhelm Leibl
+met,1,50,436928,Realism,Raimundo de Madrazo y Garreta
+met,1,50,459096,Realism,Charles-François Daubigny
+met,1,50,437269,Realism,Léon-Germain Pelouse
+met,1,50,436011,Realism,Gustave Courbet
+met,1,50,436971,Realism,Emile van Marcke
+met,1,50,436827,Realism,Barend Cornelis Koekkoek
+met,1,50,436826,Realism,Barend Cornelis Koekkoek
+met,1,50,436092,Realism,Honoré Daumier
+met,1,50,436975,Realism,Matthys Maris
+met,1,50,436093,Realism,Honoré Daumier
+met,1,50,437515,Realism,Théodore Rousseau
+met,1,50,436090,Realism,Charles-François Daubigny
+met,1,50,459122,Realism,Paul-Désiré Trouillebert
+met,1,50,435975,Realism,Camille Corot
+met,1,50,436000,Realism,Gustave Courbet
+met,1,50,435980,Realism,Camille Corot
+met,1,50,436195,Realism,Narcisse-Virgile Diaz de la Peña
+met,1,50,435978,Realism,Camille Corot
+met,1,50,436008,Realism,Gustave Courbet
+met,1,50,435981,Realism,Camille Corot
+met,1,50,436020,Realism,Gustave Courbet
+met,1,50,436329,Realism,François-Louis Français
+met,1,50,437519,Realism,Théodore Rousseau
+met,1,50,436724,Realism,Jozef Israëls
+met,1,50,437518,Realism,Théodore Rousseau
+met,1,50,436772,Realism,Charles Jacque
+met,1,50,459124,Realism,Raimundo de Madrazo y Garreta
+met,1,50,436010,Realism,Gustave Courbet
+met,1,50,437179,Realism,Patrick Nasmyth
+met,1,50,436927,Realism,Raimundo de Madrazo y Garreta
+met,1,50,435966,Realism,Camille Corot
+met,1,50,436086,Realism,Charles-François Daubigny
+met,1,50,435965,Realism,Camille Corot
+met,1,50,436091,Realism,Honoré Daumier
+met,1,50,437099,Realism,Jean-François Millet
+met,1,50,437754,Realism,Alfred Stevens
+met,1,50,437517,Realism,Théodore Rousseau
+met,1,50,436006,Realism,Gustave Courbet
+met,1,50,438849,Realism,Carl Rottmann
+met,1,50,437041,Realism,Anton Mauve
+met,1,50,440726,Realism,Adolph Menzel
+met,1,50,436024,Realism,Gustave Courbet
+met,1,50,438887,Realism,James Tissot
+met,1,50,436018,Realism,Gustave Courbet
+met,1,50,436192,Realism,Narcisse-Virgile Diaz de la Peña
+met,1,50,437631,Realism,Alexei Kondratievich Savrasov
+met,1,50,436083,Realism,Charles-François Daubigny
+met,1,50,438953,Realism,Carl Rottmann
+met,1,50,437806,Rococo,Giovanni Battista Tiepolo
+met,1,50,440847,Rococo,Gaetano Gandolfi
+met,1,50,439117,Rococo,Franz Anton Maulbertsch
+met,1,50,436186,Rococo,Alexandre François Desportes
+met,1,50,436217,Rococo,François Hubert Drouais
+met,1,50,436404,Rococo,French Painter
+met,1,50,437636,Rococo,German Painter
+met,1,50,436595,Rococo,Francesco Guardi
+met,1,50,436582,Rococo,Jean-Baptiste Greuze
+met,1,50,436214,Rococo,François Hubert Drouais
+met,1,50,437258,Rococo,Jean-Baptiste Joseph Pater
+met,1,50,436597,Rococo,Francesco Guardi
+met,1,50,437660,Rococo,James Seymour
+met,1,50,438106,Rococo,Canaletto (Giovanni Antonio Canal)
+met,1,50,438129,Rococo,Giovanni Battista Tiepolo
+met,1,50,435747,Rococo,François Boucher
+met,1,50,435743,Rococo,François Boucher
+met,1,50,437865,Rococo,Carle (Charles André) Vanloo
+met,1,50,436782,Rococo,Antonio Joli
+met,1,50,438026,Rococo,Giovanni Battista Tiepolo
+met,1,50,437815,Rococo,Giovanni Domenico Tiepolo
+met,1,50,437502,Rococo,George Romney
+met,1,50,436590,Rococo,Georg Christoph Grooth
+met,1,50,436599,Rococo,Francesco Guardi
+met,1,50,437843,Rococo,Italian Painter
+met,1,50,459035,Rococo,Francesco Guardi
+met,1,50,437180,Rococo,Charles Joseph Natoire
+met,1,50,438023,Rococo,Francesco Guardi
+met,1,50,437183,Rococo,Jean Marc Nattier
+met,1,50,436213,Rococo,François Hubert Drouais
+met,1,50,436324,Rococo,Jean Honoré Fragonard
+met,1,50,437185,Rococo,Jean Marc Nattier
+met,1,50,438128,Rococo,Giovanni Battista Tiepolo
+met,1,50,435858,Rococo,Francesco Casanova
+met,1,50,437286,Rococo,Jean-Baptiste Marie Pierre
+met,1,50,189656,Rococo,Joseph Marie Vien
+met,1,50,437805,Rococo,Giovanni Battista Tiepolo
+met,1,50,436821,Rococo,Thomas Frye
+met,1,50,459034,Rococo,Francesco Guardi
+met,1,50,436861,Rococo,Andreas Altomonte
+met,1,50,436434,Rococo,Thomas Gainsborough
+met,1,50,437811,Rococo,Giovanni Domenico Tiepolo
+met,1,50,437800,Rococo,Giovanni Battista Tiepolo
+met,1,50,436327,Rococo,Jean Honoré Fragonard
+met,1,50,436594,Rococo,Francesco Guardi
+met,1,50,925118,Rococo,Johann Georg Platzer
+met,1,50,438117,Rococo,Francesco Guardi
+met,1,50,437268,Rococo,Giovanni Antonio Pellegrini
+met,1,50,436319,Rococo,Jean Honoré Fragonard
+met,1,50,435727,Rococo,Giuseppe Bottani
+met,1,50,437359,Romanticism,Sir Henry Raeburn
+met,1,50,436551,Romanticism,Goya
+met,1,50,435671,Romanticism,William Blake
+met,1,50,436177,Romanticism,Eugène Delacroix
+met,1,50,782306,Romanticism,Sir Edwin Henry Landseer
+met,1,50,436318,Romanticism,Mariano Fortuny Marsal
+met,1,50,438541,Romanticism,Théodore Chassériau
+met,1,50,436178,Romanticism,Eugène Delacroix
+met,1,50,437360,Romanticism,Sir Henry Raeburn
+met,1,50,437974,Romanticism,Théodore Chassériau
+met,1,50,439337,Romanticism,Horace Vernet
+met,1,50,438110,Romanticism,Eugène Delacroix
+met,1,50,437475,Romanticism,Hubert Robert
+met,1,50,437358,Romanticism,Sir Henry Raeburn
+met,1,50,437473,Romanticism,Hubert Robert
+met,1,50,436115,Romanticism,Alexandre-Gabriel Decamps
+met,1,50,459105,Romanticism,Jean Auguste Dominique Ingres
+met,1,50,437357,Romanticism,Sir Henry Raeburn
+met,1,50,743039,Romanticism,Johann Friedrich Overbeck
+met,1,50,437477,Romanticism,Hubert Robert
+met,1,50,437764,Romanticism,George Stubbs
+met,1,50,854370,Romanticism,Théodore Géricault
+met,1,50,437975,Romanticism,Andreas Achenbach
+met,1,50,436176,Romanticism,Eugène Delacroix
+met,1,50,437355,Romanticism,Sir Henry Raeburn
+met,1,50,437887,Romanticism,Horace Vernet
+met,1,50,747559,Romanticism,Eugène Delacroix
+met,1,50,436554,Romanticism,Goya (Francisco de Goya y Lucientes)
+met,1,50,436114,Romanticism,Alexandre-Gabriel Decamps
+met,1,50,436179,Romanticism,Eugène Delacroix
+met,1,50,437474,Romanticism,Hubert Robert
+met,1,50,436845,Romanticism,Sir Edwin Henry Landseer
+met,1,50,437361,Romanticism,Sir Henry Raeburn
+met,1,50,437471,Romanticism,Hubert Robert
+met,1,50,436853,Romanticism,Sir Thomas Lawrence
+met,1,50,437979,Romanticism,Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)
+met,1,50,436455,Romanticism,Théodore Géricault
+met,1,50,436705,Romanticism,Jean Auguste Dominique Ingres
+met,1,50,438113,Romanticism,Théodore Géricault
+met,1,50,437470,Romanticism,Hubert Robert
+met,1,50,437480,Romanticism,Hubert Robert
+met,1,50,437481,Romanticism,Hubert Robert
+met,1,50,437472,Romanticism,Hubert Robert
+met,1,50,437852,Romanticism,Joseph Mallord William Turner
+met,1,50,437365,Romanticism,Sir Henry Raeburn
+met,1,50,436850,Romanticism,Sir Thomas Lawrence
+met,1,50,437476,Romanticism,Hubert Robert
+met,1,50,437468,Romanticism,Hubert Robert
+met,1,50,782307,Romanticism,Sir Edwin Henry Landseer
+met,1,50,436175,Romanticism,Eugène Delacroix
+met,2,5,436558,Baroque,Jan van Goyen
+met,2,5,437336,Baroque,Giulio Cesare Procaccini
+met,2,5,437326,Baroque,Nicolas Poussin
+met,2,5,437777,Baroque,David Teniers the Younger
+met,2,5,435894,Baroque,Giuseppe Bartolomeo Chiari
+met,2,5,435680,Mannerism (Late Renaissance),Abraham Bloemaert
+met,2,5,437255,Mannerism (Late Renaissance),Mirabello Cavalori
+met,2,5,436572,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,5,436494,Mannerism (Late Renaissance),Ridolfo Ghirlandaio
+met,2,5,437826,Mannerism (Late Renaissance),Titian (Tiziano Vecellio)
+met,2,5,435766,Northern Renaissance,Dieric Bouts
+met,2,5,436097,Northern Renaissance,Gerard David
+met,2,5,437005,Northern Renaissance,Master of Eggenburg
+met,2,5,437033,Northern Renaissance,"Follower of Rogier van der Weyden (Master of the Saint Ursula Legend Group, Netherlandish, active late 15th century)"
+met,2,5,435951,Northern Renaissance,Corneille de Lyon
+met,2,5,438953,Realism,Carl Rottmann
+met,2,5,436867,Realism,Wilhelm Leibl
+met,2,5,435966,Realism,Camille Corot
+met,2,5,437040,Realism,Anton Mauve
+met,2,5,435981,Realism,Camille Corot
+met,2,5,437643,Rococo,Samuel Scott
+met,2,5,437808,Rococo,Giovanni Battista Tiepolo
+met,2,5,437280,Rococo,Charles Philips
+met,2,5,925168,Rococo,Luis Paret y Alcázar
+met,2,5,437089,Rococo,Arnold Boonen
+met,2,5,436179,Romanticism,Eugène Delacroix
+met,2,5,459105,Romanticism,Jean Auguste Dominique Ingres
+met,2,5,782306,Romanticism,Sir Edwin Henry Landseer
+met,2,5,437472,Romanticism,Hubert Robert
+met,2,5,437979,Romanticism,Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)
+met,2,10,436558,Baroque,Jan van Goyen
+met,2,10,437336,Baroque,Giulio Cesare Procaccini
+met,2,10,437326,Baroque,Nicolas Poussin
+met,2,10,437777,Baroque,David Teniers the Younger
+met,2,10,435894,Baroque,Giuseppe Bartolomeo Chiari
+met,2,10,437524,Baroque,Peter Paul Rubens
+met,2,10,436060,Baroque,Abraham van Cuylenborch
+met,2,10,816621,Baroque,Giovanni Benedetto Castiglione (Il Grechetto)
+met,2,10,438378,Baroque,Thomas de Keyser
+met,2,10,436064,Baroque,Aelbert Cuyp
+met,2,10,435680,Mannerism (Late Renaissance),Abraham Bloemaert
+met,2,10,437255,Mannerism (Late Renaissance),Mirabello Cavalori
+met,2,10,436572,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,10,436494,Mannerism (Late Renaissance),Ridolfo Ghirlandaio
+met,2,10,437826,Mannerism (Late Renaissance),Titian (Tiziano Vecellio)
+met,2,10,437250,Mannerism (Late Renaissance),Girolamo Mazzola Bedoli
+met,2,10,822083,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,2,10,436574,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,10,441233,Mannerism (Late Renaissance),"Peter Candid (Pieter de Witte, Pietro Candido)"
+met,2,10,437163,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,2,10,435766,Northern Renaissance,Dieric Bouts
+met,2,10,436097,Northern Renaissance,Gerard David
+met,2,10,437005,Northern Renaissance,Master of Eggenburg
+met,2,10,437033,Northern Renaissance,"Follower of Rogier van der Weyden (Master of the Saint Ursula Legend Group, Netherlandish, active late 15th century)"
+met,2,10,435951,Northern Renaissance,Corneille de Lyon
+met,2,10,435917,Northern Renaissance,Marcellus Coffermans
+met,2,10,437759,Northern Renaissance,Bernhard Strigel
+met,2,10,436538,Northern Renaissance,Jan Gossart (called Mabuse)
+met,2,10,437029,Northern Renaissance,Master of the Saint Godelieve Legend
+met,2,10,437057,Northern Renaissance,Hans Memling
+met,2,10,438953,Realism,Carl Rottmann
+met,2,10,436867,Realism,Wilhelm Leibl
+met,2,10,435966,Realism,Camille Corot
+met,2,10,437040,Realism,Anton Mauve
+met,2,10,435981,Realism,Camille Corot
+met,2,10,437095,Realism,Jean-François Millet
+met,2,10,435978,Realism,Camille Corot
+met,2,10,436191,Realism,Narcisse-Virgile Diaz de la Peña
+met,2,10,437515,Realism,Théodore Rousseau
+met,2,10,436018,Realism,Gustave Courbet
+met,2,10,437643,Rococo,Samuel Scott
+met,2,10,437808,Rococo,Giovanni Battista Tiepolo
+met,2,10,437280,Rococo,Charles Philips
+met,2,10,925168,Rococo,Luis Paret y Alcázar
+met,2,10,437089,Rococo,Arnold Boonen
+met,2,10,436594,Rococo,Francesco Guardi
+met,2,10,437795,Rococo,Giovanni Battista Tiepolo
+met,2,10,437256,Rococo,Jean-Baptiste Joseph Pater
+met,2,10,437793,Rococo,Giovanni Battista Tiepolo
+met,2,10,435737,Rococo,François Boucher
+met,2,10,436179,Romanticism,Eugène Delacroix
+met,2,10,459105,Romanticism,Jean Auguste Dominique Ingres
+met,2,10,782306,Romanticism,Sir Edwin Henry Landseer
+met,2,10,437472,Romanticism,Hubert Robert
+met,2,10,437979,Romanticism,Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)
+met,2,10,436114,Romanticism,Alexandre-Gabriel Decamps
+met,2,10,436178,Romanticism,Eugène Delacroix
+met,2,10,437468,Romanticism,Hubert Robert
+met,2,10,436115,Romanticism,Alexandre-Gabriel Decamps
+met,2,10,437361,Romanticism,Sir Henry Raeburn
+met,2,25,436558,Baroque,Jan van Goyen
+met,2,25,437336,Baroque,Giulio Cesare Procaccini
+met,2,25,437326,Baroque,Nicolas Poussin
+met,2,25,437777,Baroque,David Teniers the Younger
+met,2,25,435894,Baroque,Giuseppe Bartolomeo Chiari
+met,2,25,437524,Baroque,Peter Paul Rubens
+met,2,25,436060,Baroque,Abraham van Cuylenborch
+met,2,25,816621,Baroque,Giovanni Benedetto Castiglione (Il Grechetto)
+met,2,25,438378,Baroque,Thomas de Keyser
+met,2,25,436064,Baroque,Aelbert Cuyp
+met,2,25,435690,Baroque,Ferdinand Bol
+met,2,25,436257,Baroque,Anthony van Dyck
+met,2,25,437542,Baroque,Peter Paul Rubens
+met,2,25,436346,Baroque,Claude Guy Hallé
+met,2,25,437919,Baroque,Anthony van Dyck
+met,2,25,834308,Baroque,Hendrick ter Brugghen
+met,2,25,436934,Baroque,Nicolaes Maes
+met,2,25,436995,Baroque,"Master of the Béguins, French or Flemish, active 1650–60 (possibly Abraham Willemsens, Flemish, active by 1627, died 1672)"
+met,2,25,436262,Baroque,Anthony van Dyck
+met,2,25,436267,Baroque,Gerbrand van den Eeckhout
+met,2,25,816629,Baroque,Carlo Maratti
+met,2,25,437508,Baroque,Salvator Rosa
+met,2,25,437547,Baroque,Jacob van Ruisdael
+met,2,25,437747,Baroque,Jan Steen
+met,2,25,437778,Baroque,David Teniers the Younger
+met,2,25,435680,Mannerism (Late Renaissance),Abraham Bloemaert
+met,2,25,437255,Mannerism (Late Renaissance),Mirabello Cavalori
+met,2,25,436572,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,25,436494,Mannerism (Late Renaissance),Ridolfo Ghirlandaio
+met,2,25,437826,Mannerism (Late Renaissance),Titian (Tiziano Vecellio)
+met,2,25,437250,Mannerism (Late Renaissance),Girolamo Mazzola Bedoli
+met,2,25,822083,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,2,25,436574,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,25,441233,Mannerism (Late Renaissance),"Peter Candid (Pieter de Witte, Pietro Candido)"
+met,2,25,437163,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,2,25,436310,Mannerism (Late Renaissance),Lavinia Fontana
+met,2,25,436888,Mannerism (Late Renaissance),Jacopo Ligozzi
+met,2,25,436182,Mannerism (Late Renaissance),Claude Déruet
+met,2,25,437146,Mannerism (Late Renaissance),Francesco Montemezzano
+met,2,25,437630,Mannerism (Late Renaissance),Giovanni Gerolamo Savoldo
+met,2,25,436571,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos) and Workshop
+met,2,25,436183,Mannerism (Late Renaissance),Claude Déruet
+met,2,25,438427,Mannerism (Late Renaissance),Ludovico Carracci
+met,2,25,435594,Mannerism (Late Renaissance),Bachiacca (Francesco d'Ubertino Verdi)
+met,2,25,435835,Mannerism (Late Renaissance),Bernardino Campi
+met,2,25,436741,Mannerism (Late Renaissance),Italian (Lombard) Painter
+met,2,25,438139,Mannerism (Late Renaissance),Santi di Tito
+met,2,25,436902,Mannerism (Late Renaissance),Aurelio Lomi
+met,2,25,748947,Mannerism (Late Renaissance),Marcus Gheeraerts the Younger
+met,2,25,437497,Mannerism (Late Renaissance),Girolamo Romanino
+met,2,25,435766,Northern Renaissance,Dieric Bouts
+met,2,25,436097,Northern Renaissance,Gerard David
+met,2,25,437005,Northern Renaissance,Master of Eggenburg
+met,2,25,437033,Northern Renaissance,"Follower of Rogier van der Weyden (Master of the Saint Ursula Legend Group, Netherlandish, active late 15th century)"
+met,2,25,435951,Northern Renaissance,Corneille de Lyon
+met,2,25,435917,Northern Renaissance,Marcellus Coffermans
+met,2,25,437759,Northern Renaissance,Bernhard Strigel
+met,2,25,436538,Northern Renaissance,Jan Gossart (called Mabuse)
+met,2,25,437029,Northern Renaissance,Master of the Saint Godelieve Legend
+met,2,25,437057,Northern Renaissance,Hans Memling
+met,2,25,437211,Northern Renaissance,Netherlandish (Antwerp) Painters
+met,2,25,437017,Northern Renaissance,Master of the Mansi Magdalen
+met,2,25,436103,Northern Renaissance,Gerard David
+met,2,25,436795,Northern Renaissance,Joos van Cleve
+met,2,25,437884,Northern Renaissance,Jan Cornelisz Vermeyen
+met,2,25,436722,Northern Renaissance,Adriaen Isenbrant
+met,2,25,436984,Northern Renaissance,Quinten Massys
+met,2,25,435898,Northern Renaissance,Petrus Christus
+met,2,25,436991,Northern Renaissance,North Netherlandish Painter
+met,2,25,437217,Northern Renaissance,Master of the Dinteville Allegory
+met,2,25,436409,Northern Renaissance,French (Burgundian?) Painter
+met,2,25,435954,Northern Renaissance,Corneille de Lyon
+met,2,25,435820,Northern Renaissance,Barthel Bruyn the Younger
+met,2,25,459054,Northern Renaissance,Hans Memling
+met,2,25,437032,Northern Renaissance,Master of the Saint Ursula Legend
+met,2,25,438953,Realism,Carl Rottmann
+met,2,25,436867,Realism,Wilhelm Leibl
+met,2,25,435966,Realism,Camille Corot
+met,2,25,437040,Realism,Anton Mauve
+met,2,25,435981,Realism,Camille Corot
+met,2,25,437095,Realism,Jean-François Millet
+met,2,25,435978,Realism,Camille Corot
+met,2,25,436191,Realism,Narcisse-Virgile Diaz de la Peña
+met,2,25,437515,Realism,Théodore Rousseau
+met,2,25,436018,Realism,Gustave Courbet
+met,2,25,436006,Realism,Gustave Courbet
+met,2,25,436927,Realism,Raimundo de Madrazo y Garreta
+met,2,25,435774,Realism,Jules Breton
+met,2,25,437755,Realism,Alfred Stevens
+met,2,25,438030,Realism,Jules Dupré
+met,2,25,437043,Realism,Anton Mauve
+met,2,25,436928,Realism,Raimundo de Madrazo y Garreta
+met,2,25,437518,Realism,Théodore Rousseau
+met,2,25,435968,Realism,Camille Corot
+met,2,25,435985,Realism,Camille Corot
+met,2,25,435986,Realism,Camille Corot
+met,2,25,435989,Realism,Camille Corot
+met,2,25,437099,Realism,Jean-François Millet
+met,2,25,440726,Realism,Adolph Menzel
+met,2,25,436329,Realism,François-Louis Français
+met,2,25,437643,Rococo,Samuel Scott
+met,2,25,437808,Rococo,Giovanni Battista Tiepolo
+met,2,25,437280,Rococo,Charles Philips
+met,2,25,925168,Rococo,Luis Paret y Alcázar
+met,2,25,437089,Rococo,Arnold Boonen
+met,2,25,436594,Rococo,Francesco Guardi
+met,2,25,437795,Rococo,Giovanni Battista Tiepolo
+met,2,25,437256,Rococo,Jean-Baptiste Joseph Pater
+met,2,25,437793,Rococo,Giovanni Battista Tiepolo
+met,2,25,435737,Rococo,François Boucher
+met,2,25,436599,Rococo,Francesco Guardi
+met,2,25,436597,Rococo,Francesco Guardi
+met,2,25,437797,Rococo,Giovanni Battista Tiepolo
+met,2,25,435746,Rococo,François Boucher
+met,2,25,437418,Rococo,Rembrandt
+met,2,25,436821,Rococo,Thomas Frye
+met,2,25,436584,Rococo,Jean-Baptiste Greuze
+met,2,25,437801,Rococo,Giovanni Battista Tiepolo
+met,2,25,436323,Rococo,Jean Honoré Fragonard
+met,2,25,436433,Rococo,Thomas Gainsborough
+met,2,25,438130,Rococo,Giovanni Domenico Tiepolo
+met,2,25,437185,Rococo,Jean Marc Nattier
+met,2,25,437844,Rococo,Pierre Charles Trémolières
+met,2,25,436216,Rococo,François Hubert Drouais
+met,2,25,782303,Rococo,Canaletto (Giovanni Antonio Canal)
+met,2,25,436179,Romanticism,Eugène Delacroix
+met,2,25,459105,Romanticism,Jean Auguste Dominique Ingres
+met,2,25,782306,Romanticism,Sir Edwin Henry Landseer
+met,2,25,437472,Romanticism,Hubert Robert
+met,2,25,437979,Romanticism,Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)
+met,2,25,436114,Romanticism,Alexandre-Gabriel Decamps
+met,2,25,436178,Romanticism,Eugène Delacroix
+met,2,25,437468,Romanticism,Hubert Robert
+met,2,25,436115,Romanticism,Alexandre-Gabriel Decamps
+met,2,25,437361,Romanticism,Sir Henry Raeburn
+met,2,25,437471,Romanticism,Hubert Robert
+met,2,25,437479,Romanticism,Hubert Robert
+met,2,25,437355,Romanticism,Sir Henry Raeburn
+met,2,25,437481,Romanticism,Hubert Robert
+met,2,25,438110,Romanticism,Eugène Delacroix
+met,2,25,436554,Romanticism,Goya (Francisco de Goya y Lucientes)
+met,2,25,437357,Romanticism,Sir Henry Raeburn
+met,2,25,437480,Romanticism,Hubert Robert
+met,2,25,436175,Romanticism,Eugène Delacroix
+met,2,25,437852,Romanticism,Joseph Mallord William Turner
+met,2,25,438107,Romanticism,Théodore Chassériau
+met,2,25,437476,Romanticism,Hubert Robert
+met,2,25,743039,Romanticism,Johann Friedrich Overbeck
+met,2,25,437365,Romanticism,Sir Henry Raeburn
+met,2,25,436850,Romanticism,Sir Thomas Lawrence
+met,2,50,436558,Baroque,Jan van Goyen
+met,2,50,437336,Baroque,Giulio Cesare Procaccini
+met,2,50,437326,Baroque,Nicolas Poussin
+met,2,50,437777,Baroque,David Teniers the Younger
+met,2,50,435894,Baroque,Giuseppe Bartolomeo Chiari
+met,2,50,437524,Baroque,Peter Paul Rubens
+met,2,50,436060,Baroque,Abraham van Cuylenborch
+met,2,50,816621,Baroque,Giovanni Benedetto Castiglione (Il Grechetto)
+met,2,50,438378,Baroque,Thomas de Keyser
+met,2,50,436064,Baroque,Aelbert Cuyp
+met,2,50,435690,Baroque,Ferdinand Bol
+met,2,50,436257,Baroque,Anthony van Dyck
+met,2,50,437542,Baroque,Peter Paul Rubens
+met,2,50,436346,Baroque,Claude Guy Hallé
+met,2,50,437919,Baroque,Anthony van Dyck
+met,2,50,834308,Baroque,Hendrick ter Brugghen
+met,2,50,436934,Baroque,Nicolaes Maes
+met,2,50,436995,Baroque,"Master of the Béguins, French or Flemish, active 1650–60 (possibly Abraham Willemsens, Flemish, active by 1627, died 1672)"
+met,2,50,436262,Baroque,Anthony van Dyck
+met,2,50,436267,Baroque,Gerbrand van den Eeckhout
+met,2,50,816629,Baroque,Carlo Maratti
+met,2,50,437508,Baroque,Salvator Rosa
+met,2,50,437547,Baroque,Jacob van Ruisdael
+met,2,50,437747,Baroque,Jan Steen
+met,2,50,437778,Baroque,David Teniers the Younger
+met,2,50,436049,Baroque,Gaspar de Crayer
+met,2,50,436344,Baroque,French Painter
+met,2,50,437953,Baroque,Philips Wouwerman
+met,2,50,435813,Baroque,Jan Brueghel the Younger
+met,2,50,910384,Baroque,Master of the Canesso Peddler
+met,2,50,438407,Baroque,Michiel Sweerts
+met,2,50,436221,Baroque,Jacob Duck
+met,2,50,436847,Baroque,Nicolas de Largillierre (or Largillière)
+met,2,50,440464,Baroque,Pierre Hubert Subleyras
+met,2,50,712013,Baroque,Bartolomeo Cavarozzi
+met,2,50,437074,Baroque,Adam Frans van der Meulen
+met,2,50,437329,Baroque,Nicolas Poussin
+met,2,50,436680,Baroque,Samuel van Hoogstraten
+met,2,50,437977,Baroque,Marcantonio Franceschini
+met,2,50,437192,Baroque,Aert van der Neer
+met,2,50,436063,Baroque,Aelbert Cuyp
+met,2,50,437227,Baroque,Jacob Ochtervelt
+met,2,50,437757,Baroque,Matthias Stom
+met,2,50,436677,Baroque,Pieter de Hooch
+met,2,50,437817,Baroque,Gillis van Tilborgh
+met,2,50,436397,Baroque,French Painter
+met,2,50,435918,Baroque,Edwaert Collier
+met,2,50,437244,Baroque,Giovanni Paolo Panini
+met,2,50,435655,Baroque,Nicolaes Berchem
+met,2,50,436229,Baroque,Gaspard Dughet
+met,2,50,435680,Mannerism (Late Renaissance),Abraham Bloemaert
+met,2,50,437255,Mannerism (Late Renaissance),Mirabello Cavalori
+met,2,50,436572,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,50,436494,Mannerism (Late Renaissance),Ridolfo Ghirlandaio
+met,2,50,437826,Mannerism (Late Renaissance),Titian (Tiziano Vecellio)
+met,2,50,437250,Mannerism (Late Renaissance),Girolamo Mazzola Bedoli
+met,2,50,822083,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,2,50,436574,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,50,441233,Mannerism (Late Renaissance),"Peter Candid (Pieter de Witte, Pietro Candido)"
+met,2,50,437163,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,2,50,436310,Mannerism (Late Renaissance),Lavinia Fontana
+met,2,50,436888,Mannerism (Late Renaissance),Jacopo Ligozzi
+met,2,50,436182,Mannerism (Late Renaissance),Claude Déruet
+met,2,50,437146,Mannerism (Late Renaissance),Francesco Montemezzano
+met,2,50,437630,Mannerism (Late Renaissance),Giovanni Gerolamo Savoldo
+met,2,50,436571,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos) and Workshop
+met,2,50,436183,Mannerism (Late Renaissance),Claude Déruet
+met,2,50,438427,Mannerism (Late Renaissance),Ludovico Carracci
+met,2,50,435594,Mannerism (Late Renaissance),Bachiacca (Francesco d'Ubertino Verdi)
+met,2,50,435835,Mannerism (Late Renaissance),Bernardino Campi
+met,2,50,436741,Mannerism (Late Renaissance),Italian (Lombard) Painter
+met,2,50,438139,Mannerism (Late Renaissance),Santi di Tito
+met,2,50,436902,Mannerism (Late Renaissance),Aurelio Lomi
+met,2,50,748947,Mannerism (Late Renaissance),Marcus Gheeraerts the Younger
+met,2,50,437497,Mannerism (Late Renaissance),Girolamo Romanino
+met,2,50,435705,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,2,50,436499,Mannerism (Late Renaissance),Giampietrino (Giovanni Pietro Rizzoli)
+met,2,50,438688,Mannerism (Late Renaissance),Federico Barocci
+met,2,50,436922,Mannerism (Late Renaissance),Lucas van Leyden
+met,2,50,437821,Mannerism (Late Renaissance),Jacopo Tintoretto (Jacopo Robusti)
+met,2,50,435900,Mannerism (Late Renaissance),Cigoli (Ludovico Cardi)
+met,2,50,437607,Mannerism (Late Renaissance),Carlo Saraceni
+met,2,50,436573,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,50,438134,Mannerism (Late Renaissance),Paolo Veronese (Paolo Caliari)
+met,2,50,437598,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,2,50,437231,Mannerism (Late Renaissance),L'Ortolano (Giovanni Battista Benvenuti)
+met,2,50,928091,Mannerism (Late Renaissance),Rosso Fiorentino
+met,2,50,437006,Mannerism (Late Renaissance),Master of Flora
+met,2,50,761570,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,2,50,436410,Mannerism (Late Renaissance),French (Fontainebleau) Painter
+met,2,50,437164,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,2,50,436577,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,50,435778,Mannerism (Late Renaissance),British Painter
+met,2,50,687513,Mannerism (Late Renaissance),Luis de Morales
+met,2,50,436749,Mannerism (Late Renaissance),Lucia Anguissola
+met,2,50,437165,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,2,50,437819,Mannerism (Late Renaissance),Jacopo Tintoretto (Jacopo Robusti)
+met,2,50,459088,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,2,50,437373,Mannerism (Late Renaissance),Raphael
+met,2,50,435706,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,2,50,435766,Northern Renaissance,Dieric Bouts
+met,2,50,436097,Northern Renaissance,Gerard David
+met,2,50,437005,Northern Renaissance,Master of Eggenburg
+met,2,50,437033,Northern Renaissance,"Follower of Rogier van der Weyden (Master of the Saint Ursula Legend Group, Netherlandish, active late 15th century)"
+met,2,50,435951,Northern Renaissance,Corneille de Lyon
+met,2,50,435917,Northern Renaissance,Marcellus Coffermans
+met,2,50,437759,Northern Renaissance,Bernhard Strigel
+met,2,50,436538,Northern Renaissance,Jan Gossart (called Mabuse)
+met,2,50,437029,Northern Renaissance,Master of the Saint Godelieve Legend
+met,2,50,437057,Northern Renaissance,Hans Memling
+met,2,50,437211,Northern Renaissance,Netherlandish (Antwerp) Painters
+met,2,50,437017,Northern Renaissance,Master of the Mansi Magdalen
+met,2,50,436103,Northern Renaissance,Gerard David
+met,2,50,436795,Northern Renaissance,Joos van Cleve
+met,2,50,437884,Northern Renaissance,Jan Cornelisz Vermeyen
+met,2,50,436722,Northern Renaissance,Adriaen Isenbrant
+met,2,50,436984,Northern Renaissance,Quinten Massys
+met,2,50,435898,Northern Renaissance,Petrus Christus
+met,2,50,436991,Northern Renaissance,North Netherlandish Painter
+met,2,50,437217,Northern Renaissance,Master of the Dinteville Allegory
+met,2,50,436409,Northern Renaissance,French (Burgundian?) Painter
+met,2,50,435954,Northern Renaissance,Corneille de Lyon
+met,2,50,435820,Northern Renaissance,Barthel Bruyn the Younger
+met,2,50,459054,Northern Renaissance,Hans Memling
+met,2,50,437032,Northern Renaissance,Master of the Saint Ursula Legend
+met,2,50,437013,Northern Renaissance,Netherlandish (Antwerp) Painter
+met,2,50,435637,Northern Renaissance,Jean Bellegambe
+met,2,50,437338,Northern Renaissance,Jan Provoost
+met,2,50,436414,Northern Renaissance,Northern French Painter
+met,2,50,459074,Northern Renaissance,Corneille de Lyon
+met,2,50,437168,Northern Renaissance,Jan Mostaert
+met,2,50,435916,Northern Renaissance,François Clouet
+met,2,50,437061,Northern Renaissance,Hans Memling
+met,2,50,436781,Northern Renaissance,Jan Joest of Kalkar
+met,2,50,435819,Northern Renaissance,Barthel Bruyn the Elder
+met,2,50,437487,Northern Renaissance,Rogier van der Weyden
+met,2,50,436990,Northern Renaissance,Master of the Acts of Mercy
+met,2,50,436539,Northern Renaissance,Jan Gossart (called Mabuse)
+met,2,50,437035,Northern Renaissance,Master of the Virgin among Virgins
+met,2,50,436286,Northern Renaissance,Conrad Faber von Creuznach
+met,2,50,459070,Northern Renaissance,Simon Marmion
+met,2,50,435837,Northern Renaissance,Rogier van der Weyden
+met,2,50,459072,Northern Renaissance,Jean Hey (called Master of Moulins)
+met,2,50,436803,Northern Renaissance,Joos van Wassenhove
+met,2,50,435635,Northern Renaissance,Barthel Beham
+met,2,50,435651,Northern Renaissance,Ambrosius Benson
+met,2,50,435838,Northern Renaissance,Robert Campin
+met,2,50,437214,Northern Renaissance,Netherlandish (Antwerp Mannerist) Painter
+met,2,50,436283,Northern Renaissance,Jan van Eyck
+met,2,50,437204,Northern Renaissance,Netherlandish Painter
+met,2,50,438953,Realism,Carl Rottmann
+met,2,50,436867,Realism,Wilhelm Leibl
+met,2,50,435966,Realism,Camille Corot
+met,2,50,437040,Realism,Anton Mauve
+met,2,50,435981,Realism,Camille Corot
+met,2,50,437095,Realism,Jean-François Millet
+met,2,50,435978,Realism,Camille Corot
+met,2,50,436191,Realism,Narcisse-Virgile Diaz de la Peña
+met,2,50,437515,Realism,Théodore Rousseau
+met,2,50,436018,Realism,Gustave Courbet
+met,2,50,436006,Realism,Gustave Courbet
+met,2,50,436927,Realism,Raimundo de Madrazo y Garreta
+met,2,50,435774,Realism,Jules Breton
+met,2,50,437755,Realism,Alfred Stevens
+met,2,50,438030,Realism,Jules Dupré
+met,2,50,437043,Realism,Anton Mauve
+met,2,50,436928,Realism,Raimundo de Madrazo y Garreta
+met,2,50,437518,Realism,Théodore Rousseau
+met,2,50,435968,Realism,Camille Corot
+met,2,50,435985,Realism,Camille Corot
+met,2,50,435986,Realism,Camille Corot
+met,2,50,435989,Realism,Camille Corot
+met,2,50,437099,Realism,Jean-François Millet
+met,2,50,440726,Realism,Adolph Menzel
+met,2,50,436329,Realism,François-Louis Français
+met,2,50,435965,Realism,Camille Corot
+met,2,50,438616,Realism,Jean-François Millet
+met,2,50,436826,Realism,Barend Cornelis Koekkoek
+met,2,50,437631,Realism,Alexei Kondratievich Savrasov
+met,2,50,438887,Realism,James Tissot
+met,2,50,435975,Realism,Camille Corot
+met,2,50,459096,Realism,Charles-François Daubigny
+met,2,50,436015,Realism,Gustave Courbet
+met,2,50,436091,Realism,Honoré Daumier
+met,2,50,436193,Realism,Narcisse-Virgile Diaz de la Peña
+met,2,50,459115,Realism,Théodore Rousseau
+met,2,50,436081,Realism,Charles-François Daubigny
+met,2,50,435964,Realism,Camille Corot
+met,2,50,437847,Realism,Constant Troyon
+met,2,50,848137,Realism,Gustave Courbet
+met,2,50,438849,Realism,Carl Rottmann
+met,2,50,839045,Realism,Christian Krohg
+met,2,50,436020,Realism,Gustave Courbet
+met,2,50,436195,Realism,Narcisse-Virgile Diaz de la Peña
+met,2,50,436297,Realism,Henri Fantin-Latour
+met,2,50,438951,Realism,Johan Thomas Lundbye
+met,2,50,437754,Realism,Alfred Stevens
+met,2,50,436926,Realism,Raimundo de Madrazo y Garreta
+met,2,50,436003,Realism,Gustave Courbet
+met,2,50,459128,Realism,Narcisse-Virgile Diaz de la Peña
+met,2,50,437643,Rococo,Samuel Scott
+met,2,50,437808,Rococo,Giovanni Battista Tiepolo
+met,2,50,437280,Rococo,Charles Philips
+met,2,50,925168,Rococo,Luis Paret y Alcázar
+met,2,50,437089,Rococo,Arnold Boonen
+met,2,50,436594,Rococo,Francesco Guardi
+met,2,50,437795,Rococo,Giovanni Battista Tiepolo
+met,2,50,437256,Rococo,Jean-Baptiste Joseph Pater
+met,2,50,437793,Rococo,Giovanni Battista Tiepolo
+met,2,50,435737,Rococo,François Boucher
+met,2,50,436599,Rococo,Francesco Guardi
+met,2,50,436597,Rococo,Francesco Guardi
+met,2,50,437797,Rococo,Giovanni Battista Tiepolo
+met,2,50,435746,Rococo,François Boucher
+met,2,50,437418,Rococo,Rembrandt
+met,2,50,436821,Rococo,Thomas Frye
+met,2,50,436584,Rococo,Jean-Baptiste Greuze
+met,2,50,437801,Rococo,Giovanni Battista Tiepolo
+met,2,50,436323,Rococo,Jean Honoré Fragonard
+met,2,50,436433,Rococo,Thomas Gainsborough
+met,2,50,438130,Rococo,Giovanni Domenico Tiepolo
+met,2,50,437185,Rococo,Jean Marc Nattier
+met,2,50,437844,Rococo,Pierre Charles Trémolières
+met,2,50,436216,Rococo,François Hubert Drouais
+met,2,50,782303,Rococo,Canaletto (Giovanni Antonio Canal)
+met,2,50,436327,Rococo,Jean Honoré Fragonard
+met,2,50,436235,Rococo,Joseph Siffred Duplessis
+met,2,50,437941,Rococo,Richard Wilson
+met,2,50,437843,Rococo,Italian Painter
+met,2,50,436593,Rococo,Francesco Guardi
+met,2,50,435743,Rococo,François Boucher
+met,2,50,437806,Rococo,Giovanni Battista Tiepolo
+met,2,50,438726,Rococo,Nicolas Lancret
+met,2,50,438106,Rococo,Canaletto (Giovanni Antonio Canal)
+met,2,50,437182,Rococo,Jean Marc Nattier
+met,2,50,436325,Rococo,Jean Honoré Fragonard
+met,2,50,437648,Rococo,Enoch Seeman the Younger
+met,2,50,438129,Rococo,Giovanni Battista Tiepolo
+met,2,50,437813,Rococo,Giovanni Domenico Tiepolo
+met,2,50,436203,Rococo,Gaspare Diziani
+met,2,50,437502,Rococo,George Romney
+met,2,50,724811,Rococo,Placido Costanzi
+met,2,50,459035,Rococo,Francesco Guardi
+met,2,50,437177,Rococo,Martin van Meytens the Younger
+met,2,50,437257,Rococo,Jean-Baptiste Joseph Pater
+met,2,50,189656,Rococo,Joseph Marie Vien
+met,2,50,437865,Rococo,Carle (Charles André) Vanloo
+met,2,50,436201,Rococo,Christian Wilhelm Ernst Dietrich
+met,2,50,437500,Rococo,George Romney
+met,2,50,437183,Rococo,Jean Marc Nattier
+met,2,50,436179,Romanticism,Eugène Delacroix
+met,2,50,459105,Romanticism,Jean Auguste Dominique Ingres
+met,2,50,782306,Romanticism,Sir Edwin Henry Landseer
+met,2,50,437472,Romanticism,Hubert Robert
+met,2,50,437979,Romanticism,Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)
+met,2,50,436114,Romanticism,Alexandre-Gabriel Decamps
+met,2,50,436178,Romanticism,Eugène Delacroix
+met,2,50,437468,Romanticism,Hubert Robert
+met,2,50,436115,Romanticism,Alexandre-Gabriel Decamps
+met,2,50,437361,Romanticism,Sir Henry Raeburn
+met,2,50,437471,Romanticism,Hubert Robert
+met,2,50,437479,Romanticism,Hubert Robert
+met,2,50,437355,Romanticism,Sir Henry Raeburn
+met,2,50,437481,Romanticism,Hubert Robert
+met,2,50,438110,Romanticism,Eugène Delacroix
+met,2,50,436554,Romanticism,Goya (Francisco de Goya y Lucientes)
+met,2,50,437357,Romanticism,Sir Henry Raeburn
+met,2,50,437480,Romanticism,Hubert Robert
+met,2,50,436175,Romanticism,Eugène Delacroix
+met,2,50,437852,Romanticism,Joseph Mallord William Turner
+met,2,50,438107,Romanticism,Théodore Chassériau
+met,2,50,437476,Romanticism,Hubert Robert
+met,2,50,743039,Romanticism,Johann Friedrich Overbeck
+met,2,50,437365,Romanticism,Sir Henry Raeburn
+met,2,50,436850,Romanticism,Sir Thomas Lawrence
+met,2,50,437975,Romanticism,Andreas Achenbach
+met,2,50,436853,Romanticism,Sir Thomas Lawrence
+met,2,50,438113,Romanticism,Théodore Géricault
+met,2,50,438541,Romanticism,Théodore Chassériau
+met,2,50,437470,Romanticism,Hubert Robert
+met,2,50,436318,Romanticism,Mariano Fortuny Marsal
+met,2,50,747559,Romanticism,Eugène Delacroix
+met,2,50,437974,Romanticism,Théodore Chassériau
+met,2,50,782307,Romanticism,Sir Edwin Henry Landseer
+met,2,50,436455,Romanticism,Théodore Géricault
+met,2,50,437477,Romanticism,Hubert Robert
+met,2,50,437474,Romanticism,Hubert Robert
+met,2,50,437887,Romanticism,Horace Vernet
+met,2,50,435671,Romanticism,William Blake
+met,2,50,437475,Romanticism,Hubert Robert
+met,2,50,437360,Romanticism,Sir Henry Raeburn
+met,2,50,436845,Romanticism,Sir Edwin Henry Landseer
+met,2,50,436705,Romanticism,Jean Auguste Dominique Ingres
+met,2,50,437764,Romanticism,George Stubbs
+met,2,50,436551,Romanticism,Goya
+met,2,50,854370,Romanticism,Théodore Géricault
+met,2,50,437359,Romanticism,Sir Henry Raeburn
+met,2,50,437473,Romanticism,Hubert Robert
+met,2,50,437358,Romanticism,Sir Henry Raeburn
+met,2,50,435923,Romanticism,John Constable
+met,3,5,441229,Baroque,Francesco Maffei
+met,3,5,436346,Baroque,Claude Guy Hallé
+met,3,5,437763,Baroque,Bernardo Strozzi
+met,3,5,436648,Baroque,Jan van der Heyden
+met,3,5,438543,Baroque,Sebastian Stoskopff
+met,3,5,687513,Mannerism (Late Renaissance),Luis de Morales
+met,3,5,436183,Mannerism (Late Renaissance),Claude Déruet
+met,3,5,435900,Mannerism (Late Renaissance),Cigoli (Ludovico Cardi)
+met,3,5,438134,Mannerism (Late Renaissance),Paolo Veronese (Paolo Caliari)
+met,3,5,435705,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,3,5,435896,Northern Renaissance,Petrus Christus
+met,3,5,437217,Northern Renaissance,Master of the Dinteville Allegory
+met,3,5,436286,Northern Renaissance,Conrad Faber von Creuznach
+met,3,5,437004,Northern Renaissance,Master of Eggenburg
+met,3,5,436660,Northern Renaissance,Hans Holbein the Younger
+met,3,5,435980,Realism,Camille Corot
+met,3,5,436772,Realism,Charles Jacque
+met,3,5,436971,Realism,Emile van Marcke
+met,3,5,435979,Realism,Camille Corot
+met,3,5,435983,Realism,Camille Corot
+met,3,5,436599,Rococo,Francesco Guardi
+met,3,5,437792,Rococo,Giovanni Battista Tiepolo
+met,3,5,437844,Rococo,Pierre Charles Trémolières
+met,3,5,436323,Rococo,Jean Honoré Fragonard
+met,3,5,435737,Rococo,François Boucher
+met,3,5,436845,Romanticism,Sir Edwin Henry Landseer
+met,3,5,436175,Romanticism,Eugène Delacroix
+met,3,5,437470,Romanticism,Hubert Robert
+met,3,5,436178,Romanticism,Eugène Delacroix
+met,3,5,437852,Romanticism,Joseph Mallord William Turner
+met,3,10,441229,Baroque,Francesco Maffei
+met,3,10,436346,Baroque,Claude Guy Hallé
+met,3,10,437763,Baroque,Bernardo Strozzi
+met,3,10,436648,Baroque,Jan van der Heyden
+met,3,10,438543,Baroque,Sebastian Stoskopff
+met,3,10,459031,Baroque,Luca Carlevaris
+met,3,10,436817,Baroque,Kerstiaen de Keuninck
+met,3,10,459084,Baroque,Gerard ter Borch the Younger
+met,3,10,436680,Baroque,Samuel van Hoogstraten
+met,3,10,459064,Baroque,Imitator of Netherlandish (Antwerp Mannerist) Painter
+met,3,10,687513,Mannerism (Late Renaissance),Luis de Morales
+met,3,10,436183,Mannerism (Late Renaissance),Claude Déruet
+met,3,10,435900,Mannerism (Late Renaissance),Cigoli (Ludovico Cardi)
+met,3,10,438134,Mannerism (Late Renaissance),Paolo Veronese (Paolo Caliari)
+met,3,10,435705,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,3,10,437165,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,3,10,437819,Mannerism (Late Renaissance),Jacopo Tintoretto (Jacopo Robusti)
+met,3,10,435778,Mannerism (Late Renaissance),British Painter
+met,3,10,438688,Mannerism (Late Renaissance),Federico Barocci
+met,3,10,437630,Mannerism (Late Renaissance),Giovanni Gerolamo Savoldo
+met,3,10,435896,Northern Renaissance,Petrus Christus
+met,3,10,437217,Northern Renaissance,Master of the Dinteville Allegory
+met,3,10,436286,Northern Renaissance,Conrad Faber von Creuznach
+met,3,10,437004,Northern Renaissance,Master of Eggenburg
+met,3,10,436660,Northern Renaissance,Hans Holbein the Younger
+met,3,10,437338,Northern Renaissance,Jan Provoost
+met,3,10,459066,Northern Renaissance,Netherlandish (Antwerp?)
+met,3,10,459057,Northern Renaissance,Dieric Bouts
+met,3,10,436098,Northern Renaissance,Gerard David
+met,3,10,437214,Northern Renaissance,Netherlandish (Antwerp Mannerist) Painter
+met,3,10,435980,Realism,Camille Corot
+met,3,10,436772,Realism,Charles Jacque
+met,3,10,436971,Realism,Emile van Marcke
+met,3,10,435979,Realism,Camille Corot
+met,3,10,435983,Realism,Camille Corot
+met,3,10,435981,Realism,Camille Corot
+met,3,10,437269,Realism,Léon-Germain Pelouse
+met,3,10,436015,Realism,Gustave Courbet
+met,3,10,436975,Realism,Matthys Maris
+met,3,10,436085,Realism,Charles-François Daubigny
+met,3,10,436599,Rococo,Francesco Guardi
+met,3,10,437792,Rococo,Giovanni Battista Tiepolo
+met,3,10,437844,Rococo,Pierre Charles Trémolières
+met,3,10,436323,Rococo,Jean Honoré Fragonard
+met,3,10,435737,Rococo,François Boucher
+met,3,10,436235,Rococo,Joseph Siffred Duplessis
+met,3,10,437788,Rococo,Giovanni Battista Tiepolo
+met,3,10,437810,Rococo,Giovanni Domenico Tiepolo
+met,3,10,437256,Rococo,Jean-Baptiste Joseph Pater
+met,3,10,459035,Rococo,Francesco Guardi
+met,3,10,436845,Romanticism,Sir Edwin Henry Landseer
+met,3,10,436175,Romanticism,Eugène Delacroix
+met,3,10,437470,Romanticism,Hubert Robert
+met,3,10,436178,Romanticism,Eugène Delacroix
+met,3,10,437852,Romanticism,Joseph Mallord William Turner
+met,3,10,782307,Romanticism,Sir Edwin Henry Landseer
+met,3,10,437473,Romanticism,Hubert Robert
+met,3,10,437975,Romanticism,Andreas Achenbach
+met,3,10,437979,Romanticism,Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)
+met,3,10,437468,Romanticism,Hubert Robert
+met,3,25,441229,Baroque,Francesco Maffei
+met,3,25,436346,Baroque,Claude Guy Hallé
+met,3,25,437763,Baroque,Bernardo Strozzi
+met,3,25,436648,Baroque,Jan van der Heyden
+met,3,25,438543,Baroque,Sebastian Stoskopff
+met,3,25,459031,Baroque,Luca Carlevaris
+met,3,25,436817,Baroque,Kerstiaen de Keuninck
+met,3,25,459084,Baroque,Gerard ter Borch the Younger
+met,3,25,436680,Baroque,Samuel van Hoogstraten
+met,3,25,459064,Baroque,Imitator of Netherlandish (Antwerp Mannerist) Painter
+met,3,25,436398,Baroque,French Painter
+met,3,25,437411,Baroque,Rembrandt
+met,3,25,437970,Baroque,Francisco de Zurbarán
+met,3,25,435843,Baroque,Jan van de Cappelle
+met,3,25,435771,Baroque,Quirijn van Brekelenkam
+met,3,25,436397,Baroque,French Painter
+met,3,25,712013,Baroque,Bartolomeo Cavarozzi
+met,3,25,436604,Baroque,Guercino (Giovanni Francesco Barbieri)
+met,3,25,436229,Baroque,Gaspard Dughet
+met,3,25,436210,Baroque,Gerrit Dou
+met,3,25,436424,Baroque,Jan Fyt
+met,3,25,437729,Baroque,Ignacio de Ries
+met,3,25,437396,Baroque,Rembrandt (Rembrandt van Rijn)
+met,3,25,437039,Baroque,Henri Mauperché
+met,3,25,459077,Baroque,Lucas Cranach the Elder
+met,3,25,687513,Mannerism (Late Renaissance),Luis de Morales
+met,3,25,436183,Mannerism (Late Renaissance),Claude Déruet
+met,3,25,435900,Mannerism (Late Renaissance),Cigoli (Ludovico Cardi)
+met,3,25,438134,Mannerism (Late Renaissance),Paolo Veronese (Paolo Caliari)
+met,3,25,435705,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,3,25,437165,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,3,25,437819,Mannerism (Late Renaissance),Jacopo Tintoretto (Jacopo Robusti)
+met,3,25,435778,Mannerism (Late Renaissance),British Painter
+met,3,25,438688,Mannerism (Late Renaissance),Federico Barocci
+met,3,25,437630,Mannerism (Late Renaissance),Giovanni Gerolamo Savoldo
+met,3,25,436572,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,3,25,437607,Mannerism (Late Renaissance),Carlo Saraceni
+met,3,25,435722,Mannerism (Late Renaissance),Paris Bordon
+met,3,25,436182,Mannerism (Late Renaissance),Claude Déruet
+met,3,25,437978,Mannerism (Late Renaissance),Sodoma (Giovanni Antonio Bazzi)
+met,3,25,437826,Mannerism (Late Renaissance),Titian (Tiziano Vecellio)
+met,3,25,437164,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,3,25,437373,Mannerism (Late Renaissance),Raphael
+met,3,25,435706,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,3,25,437146,Mannerism (Late Renaissance),Francesco Montemezzano
+met,3,25,436739,Mannerism (Late Renaissance),"Italian (Florentine) Painter (possibly Jacopo Zucchi, Florence 1541–1590 Rome)"
+met,3,25,761570,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,3,25,436499,Mannerism (Late Renaissance),Giampietrino (Giovanni Pietro Rizzoli)
+met,3,25,435594,Mannerism (Late Renaissance),Bachiacca (Francesco d'Ubertino Verdi)
+met,3,25,436443,Mannerism (Late Renaissance),Garofalo (Benvenuto Tisi da Garofalo)
+met,3,25,435896,Northern Renaissance,Petrus Christus
+met,3,25,437217,Northern Renaissance,Master of the Dinteville Allegory
+met,3,25,436286,Northern Renaissance,Conrad Faber von Creuznach
+met,3,25,437004,Northern Renaissance,Master of Eggenburg
+met,3,25,436660,Northern Renaissance,Hans Holbein the Younger
+met,3,25,437338,Northern Renaissance,Jan Provoost
+met,3,25,459066,Northern Renaissance,Netherlandish (Antwerp?)
+met,3,25,459057,Northern Renaissance,Dieric Bouts
+met,3,25,436098,Northern Renaissance,Gerard David
+met,3,25,437214,Northern Renaissance,Netherlandish (Antwerp Mannerist) Painter
+met,3,25,459063,Northern Renaissance,"Netherlandish Painter, second half of 16th century"
+met,3,25,436985,Northern Renaissance,Quinten Massys
+met,3,25,437230,Northern Renaissance,Bernard van Orley
+met,3,25,437033,Northern Renaissance,"Follower of Rogier van der Weyden (Master of the Saint Ursula Legend Group, Netherlandish, active late 15th century)"
+met,3,25,436272,Northern Renaissance,Cornelis Engebrechtsz
+met,3,25,436984,Northern Renaissance,Quinten Massys
+met,3,25,437032,Northern Renaissance,Master of the Saint Ursula Legend
+met,3,25,435948,Northern Renaissance,Corneille de Lyon
+met,3,25,459071,Northern Renaissance,Netherlandish or French
+met,3,25,459059,Northern Renaissance,Joos van Cleve
+met,3,25,436539,Northern Renaissance,Jan Gossart (called Mabuse)
+met,3,25,437324,Northern Renaissance,Pieter Jansz. Pourbus
+met,3,25,440209,Northern Renaissance,Bernard van Orley
+met,3,25,435914,Northern Renaissance,Jean Clouet
+met,3,25,459072,Northern Renaissance,Jean Hey (called Master of Moulins)
+met,3,25,435980,Realism,Camille Corot
+met,3,25,436772,Realism,Charles Jacque
+met,3,25,436971,Realism,Emile van Marcke
+met,3,25,435979,Realism,Camille Corot
+met,3,25,435983,Realism,Camille Corot
+met,3,25,435981,Realism,Camille Corot
+met,3,25,437269,Realism,Léon-Germain Pelouse
+met,3,25,436015,Realism,Gustave Courbet
+met,3,25,436975,Realism,Matthys Maris
+met,3,25,436085,Realism,Charles-François Daubigny
+met,3,25,438616,Realism,Jean-François Millet
+met,3,25,436000,Realism,Gustave Courbet
+met,3,25,436329,Realism,François-Louis Français
+met,3,25,437631,Realism,Alexei Kondratievich Savrasov
+met,3,25,435968,Realism,Camille Corot
+met,3,25,437756,Realism,Alfred Stevens
+met,3,25,459124,Realism,Raimundo de Madrazo y Garreta
+met,3,25,436927,Realism,Raimundo de Madrazo y Garreta
+met,3,25,438953,Realism,Carl Rottmann
+met,3,25,435985,Realism,Camille Corot
+met,3,25,435966,Realism,Camille Corot
+met,3,25,435969,Realism,Camille Corot
+met,3,25,436017,Realism,Gustave Courbet
+met,3,25,436774,Realism,Charles Jacque
+met,3,25,459114,Realism,Théodore Rousseau
+met,3,25,436599,Rococo,Francesco Guardi
+met,3,25,437792,Rococo,Giovanni Battista Tiepolo
+met,3,25,437844,Rococo,Pierre Charles Trémolières
+met,3,25,436323,Rococo,Jean Honoré Fragonard
+met,3,25,435737,Rococo,François Boucher
+met,3,25,436235,Rococo,Joseph Siffred Duplessis
+met,3,25,437788,Rococo,Giovanni Battista Tiepolo
+met,3,25,437810,Rococo,Giovanni Domenico Tiepolo
+met,3,25,437256,Rococo,Jean-Baptiste Joseph Pater
+met,3,25,459035,Rococo,Francesco Guardi
+met,3,25,436582,Rococo,Jean-Baptiste Greuze
+met,3,25,435747,Rococo,François Boucher
+met,3,25,436440,Rococo,Thomas Gainsborough
+met,3,25,436236,Rococo,Joseph Siffred Duplessis
+met,3,25,459036,Rococo,Francesco Guardi
+met,3,25,875634,Rococo,Rachel Ruysch
+met,3,25,437183,Rococo,Jean Marc Nattier
+met,3,25,438130,Rococo,Giovanni Domenico Tiepolo
+met,3,25,437798,Rococo,Giovanni Battista Tiepolo
+met,3,25,438127,Rococo,Jean François de Troy
+met,3,25,437182,Rococo,Jean Marc Nattier
+met,3,25,436319,Rococo,Jean Honoré Fragonard
+met,3,25,438129,Rococo,Giovanni Battista Tiepolo
+met,3,25,436434,Rococo,Thomas Gainsborough
+met,3,25,437811,Rococo,Giovanni Domenico Tiepolo
+met,3,25,436845,Romanticism,Sir Edwin Henry Landseer
+met,3,25,436175,Romanticism,Eugène Delacroix
+met,3,25,437470,Romanticism,Hubert Robert
+met,3,25,436178,Romanticism,Eugène Delacroix
+met,3,25,437852,Romanticism,Joseph Mallord William Turner
+met,3,25,782307,Romanticism,Sir Edwin Henry Landseer
+met,3,25,437473,Romanticism,Hubert Robert
+met,3,25,437975,Romanticism,Andreas Achenbach
+met,3,25,437979,Romanticism,Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)
+met,3,25,437468,Romanticism,Hubert Robert
+met,3,25,437480,Romanticism,Hubert Robert
+met,3,25,437475,Romanticism,Hubert Robert
+met,3,25,437357,Romanticism,Sir Henry Raeburn
+met,3,25,437358,Romanticism,Sir Henry Raeburn
+met,3,25,438541,Romanticism,Théodore Chassériau
+met,3,25,436179,Romanticism,Eugène Delacroix
+met,3,25,437355,Romanticism,Sir Henry Raeburn
+met,3,25,438113,Romanticism,Théodore Géricault
+met,3,25,747559,Romanticism,Eugène Delacroix
+met,3,25,437471,Romanticism,Hubert Robert
+met,3,25,437479,Romanticism,Hubert Robert
+met,3,25,438107,Romanticism,Théodore Chassériau
+met,3,25,437365,Romanticism,Sir Henry Raeburn
+met,3,25,436177,Romanticism,Eugène Delacroix
+met,3,25,437360,Romanticism,Sir Henry Raeburn
+met,3,50,441229,Baroque,Francesco Maffei
+met,3,50,436346,Baroque,Claude Guy Hallé
+met,3,50,437763,Baroque,Bernardo Strozzi
+met,3,50,436648,Baroque,Jan van der Heyden
+met,3,50,438543,Baroque,Sebastian Stoskopff
+met,3,50,459031,Baroque,Luca Carlevaris
+met,3,50,436817,Baroque,Kerstiaen de Keuninck
+met,3,50,459084,Baroque,Gerard ter Borch the Younger
+met,3,50,436680,Baroque,Samuel van Hoogstraten
+met,3,50,459064,Baroque,Imitator of Netherlandish (Antwerp Mannerist) Painter
+met,3,50,436398,Baroque,French Painter
+met,3,50,437411,Baroque,Rembrandt
+met,3,50,437970,Baroque,Francisco de Zurbarán
+met,3,50,435843,Baroque,Jan van de Cappelle
+met,3,50,435771,Baroque,Quirijn van Brekelenkam
+met,3,50,436397,Baroque,French Painter
+met,3,50,712013,Baroque,Bartolomeo Cavarozzi
+met,3,50,436604,Baroque,Guercino (Giovanni Francesco Barbieri)
+met,3,50,436229,Baroque,Gaspard Dughet
+met,3,50,436210,Baroque,Gerrit Dou
+met,3,50,436424,Baroque,Jan Fyt
+met,3,50,437729,Baroque,Ignacio de Ries
+met,3,50,437396,Baroque,Rembrandt (Rembrandt van Rijn)
+met,3,50,437039,Baroque,Henri Mauperché
+met,3,50,459077,Baroque,Lucas Cranach the Elder
+met,3,50,437237,Baroque,Jürgen Ovens
+met,3,50,437817,Baroque,Gillis van Tilborgh
+met,3,50,437542,Baroque,Peter Paul Rubens
+met,3,50,435918,Baroque,Edwaert Collier
+met,3,50,438374,Baroque,Jan van Goyen
+met,3,50,437748,Baroque,Jan Steen
+met,3,50,435842,Baroque,Jan van de Cappelle
+met,3,50,435813,Baroque,Jan Brueghel the Younger
+met,3,50,437419,Baroque,Rembrandt
+met,3,50,438025,Baroque,Nicolas Poussin
+met,3,50,435755,Baroque,Sébastien Bourdon
+met,3,50,437867,Baroque,Nicolaes van Veerendael
+met,3,50,643540,Baroque,Giovanni Battista Gaulli (Il Baciccio)
+met,3,50,437508,Baroque,Salvator Rosa
+met,3,50,436558,Baroque,Jan van Goyen
+met,3,50,459083,Baroque,Gerard ter Borch the Younger
+met,3,50,437928,Baroque,Antoine Watteau
+met,3,50,436634,Baroque,Margareta Haverman
+met,3,50,437046,Baroque,Juan Bautista Martínez del Mazo
+met,3,50,437589,Baroque,Salomon van Ruysdael
+met,3,50,435909,Baroque,Claude Lorrain (Claude Gellée)
+met,3,50,437087,Baroque,Michiel Jansz. van Mierevelt
+met,3,50,436788,Baroque,Cornelis Jonson van Ceulen the Elder
+met,3,50,438561,Baroque,Ludovico Carracci
+met,3,50,437246,Baroque,Giovanni Paolo Panini
+met,3,50,687513,Mannerism (Late Renaissance),Luis de Morales
+met,3,50,436183,Mannerism (Late Renaissance),Claude Déruet
+met,3,50,435900,Mannerism (Late Renaissance),Cigoli (Ludovico Cardi)
+met,3,50,438134,Mannerism (Late Renaissance),Paolo Veronese (Paolo Caliari)
+met,3,50,435705,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,3,50,437165,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,3,50,437819,Mannerism (Late Renaissance),Jacopo Tintoretto (Jacopo Robusti)
+met,3,50,435778,Mannerism (Late Renaissance),British Painter
+met,3,50,438688,Mannerism (Late Renaissance),Federico Barocci
+met,3,50,437630,Mannerism (Late Renaissance),Giovanni Gerolamo Savoldo
+met,3,50,436572,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,3,50,437607,Mannerism (Late Renaissance),Carlo Saraceni
+met,3,50,435722,Mannerism (Late Renaissance),Paris Bordon
+met,3,50,436182,Mannerism (Late Renaissance),Claude Déruet
+met,3,50,437978,Mannerism (Late Renaissance),Sodoma (Giovanni Antonio Bazzi)
+met,3,50,437826,Mannerism (Late Renaissance),Titian (Tiziano Vecellio)
+met,3,50,437164,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,3,50,437373,Mannerism (Late Renaissance),Raphael
+met,3,50,435706,Mannerism (Late Renaissance),Bonifacio de' Pitati (Bonifacio Veronese)
+met,3,50,437146,Mannerism (Late Renaissance),Francesco Montemezzano
+met,3,50,436739,Mannerism (Late Renaissance),"Italian (Florentine) Painter (possibly Jacopo Zucchi, Florence 1541–1590 Rome)"
+met,3,50,761570,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,3,50,436499,Mannerism (Late Renaissance),Giampietrino (Giovanni Pietro Rizzoli)
+met,3,50,435594,Mannerism (Late Renaissance),Bachiacca (Francesco d'Ubertino Verdi)
+met,3,50,436443,Mannerism (Late Renaissance),Garofalo (Benvenuto Tisi da Garofalo)
+met,3,50,437598,Mannerism (Late Renaissance),Francesco Salviati (Francesco de' Rossi)
+met,3,50,436741,Mannerism (Late Renaissance),Italian (Lombard) Painter
+met,3,50,437342,Mannerism (Late Renaissance),Scipione Pulzone (Il Gaetano)
+met,3,50,436922,Mannerism (Late Renaissance),Lucas van Leyden
+met,3,50,437231,Mannerism (Late Renaissance),L'Ortolano (Giovanni Battista Benvenuti)
+met,3,50,459088,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,3,50,441233,Mannerism (Late Renaissance),"Peter Candid (Pieter de Witte, Pietro Candido)"
+met,3,50,437250,Mannerism (Late Renaissance),Girolamo Mazzola Bedoli
+met,3,50,928091,Mannerism (Late Renaissance),Rosso Fiorentino
+met,3,50,436749,Mannerism (Late Renaissance),Lucia Anguissola
+met,3,50,438139,Mannerism (Late Renaissance),Santi di Tito
+met,3,50,769294,Mannerism (Late Renaissance),Girolamo da Carpi (Girolamo Sellari)
+met,3,50,435680,Mannerism (Late Renaissance),Abraham Bloemaert
+met,3,50,436310,Mannerism (Late Renaissance),Lavinia Fontana
+met,3,50,437255,Mannerism (Late Renaissance),Mirabello Cavalori
+met,3,50,436410,Mannerism (Late Renaissance),French (Fontainebleau) Painter
+met,3,50,437006,Mannerism (Late Renaissance),Master of Flora
+met,3,50,436902,Mannerism (Late Renaissance),Aurelio Lomi
+met,3,50,436571,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos) and Workshop
+met,3,50,748947,Mannerism (Late Renaissance),Marcus Gheeraerts the Younger
+met,3,50,436888,Mannerism (Late Renaissance),Jacopo Ligozzi
+met,3,50,435835,Mannerism (Late Renaissance),Bernardino Campi
+met,3,50,437163,Mannerism (Late Renaissance),Giovanni Battista Moroni
+met,3,50,436574,Mannerism (Late Renaissance),El Greco (Domenikos Theotokopoulos)
+met,3,50,437638,Mannerism (Late Renaissance),Andrea Schiavone (Andrea Meldola)
+met,3,50,435896,Northern Renaissance,Petrus Christus
+met,3,50,437217,Northern Renaissance,Master of the Dinteville Allegory
+met,3,50,436286,Northern Renaissance,Conrad Faber von Creuznach
+met,3,50,437004,Northern Renaissance,Master of Eggenburg
+met,3,50,436660,Northern Renaissance,Hans Holbein the Younger
+met,3,50,437338,Northern Renaissance,Jan Provoost
+met,3,50,459066,Northern Renaissance,Netherlandish (Antwerp?)
+met,3,50,459057,Northern Renaissance,Dieric Bouts
+met,3,50,436098,Northern Renaissance,Gerard David
+met,3,50,437214,Northern Renaissance,Netherlandish (Antwerp Mannerist) Painter
+met,3,50,459063,Northern Renaissance,"Netherlandish Painter, second half of 16th century"
+met,3,50,436985,Northern Renaissance,Quinten Massys
+met,3,50,437230,Northern Renaissance,Bernard van Orley
+met,3,50,437033,Northern Renaissance,"Follower of Rogier van der Weyden (Master of the Saint Ursula Legend Group, Netherlandish, active late 15th century)"
+met,3,50,436272,Northern Renaissance,Cornelis Engebrechtsz
+met,3,50,436984,Northern Renaissance,Quinten Massys
+met,3,50,437032,Northern Renaissance,Master of the Saint Ursula Legend
+met,3,50,435948,Northern Renaissance,Corneille de Lyon
+met,3,50,459071,Northern Renaissance,Netherlandish or French
+met,3,50,459059,Northern Renaissance,Joos van Cleve
+met,3,50,436539,Northern Renaissance,Jan Gossart (called Mabuse)
+met,3,50,437324,Northern Renaissance,Pieter Jansz. Pourbus
+met,3,50,440209,Northern Renaissance,Bernard van Orley
+met,3,50,435914,Northern Renaissance,Jean Clouet
+met,3,50,459072,Northern Renaissance,Jean Hey (called Master of Moulins)
+met,3,50,436411,Northern Renaissance,Northern French Painter
+met,3,50,436803,Northern Renaissance,Joos van Wassenhove
+met,3,50,459061,Northern Renaissance,Gerard David
+met,3,50,436941,Northern Renaissance,Hans Maler
+met,3,50,437883,Northern Renaissance,Jan Cornelisz Vermeyen
+met,3,50,437884,Northern Renaissance,Jan Cornelisz Vermeyen
+met,3,50,439977,Northern Renaissance,Jan Gossart (called Mabuse)
+met,3,50,435837,Northern Renaissance,Rogier van der Weyden
+met,3,50,435678,Northern Renaissance,Herri met de Bles
+met,3,50,436702,Northern Renaissance,Pieter Huys
+met,3,50,436721,Northern Renaissance,Adriaen Isenbrant
+met,3,50,437199,Northern Renaissance,Netherlandish (Bruges) Painter
+met,3,50,436802,Northern Renaissance,Juan de Flandes
+met,3,50,435819,Northern Renaissance,Barthel Bruyn the Elder
+met,3,50,437034,Northern Renaissance,Master of the Story of Joseph
+met,3,50,437013,Northern Renaissance,Netherlandish (Antwerp) Painter
+met,3,50,435917,Northern Renaissance,Marcellus Coffermans
+met,3,50,437168,Northern Renaissance,Jan Mostaert
+met,3,50,435956,Northern Renaissance,Corneille de Lyon
+met,3,50,904343,Northern Renaissance,Master of the Female Half-Lengths
+met,3,50,437143,Northern Renaissance,Monogrammist LAM
+met,3,50,435762,Northern Renaissance,Dieric Bouts
+met,3,50,436100,Northern Renaissance,Gerard David
+met,3,50,437204,Northern Renaissance,Netherlandish Painter
+met,3,50,435809,Northern Renaissance,Pieter Bruegel the Elder
+met,3,50,435980,Realism,Camille Corot
+met,3,50,436772,Realism,Charles Jacque
+met,3,50,436971,Realism,Emile van Marcke
+met,3,50,435979,Realism,Camille Corot
+met,3,50,435983,Realism,Camille Corot
+met,3,50,435981,Realism,Camille Corot
+met,3,50,437269,Realism,Léon-Germain Pelouse
+met,3,50,436015,Realism,Gustave Courbet
+met,3,50,436975,Realism,Matthys Maris
+met,3,50,436085,Realism,Charles-François Daubigny
+met,3,50,438616,Realism,Jean-François Millet
+met,3,50,436000,Realism,Gustave Courbet
+met,3,50,436329,Realism,François-Louis Français
+met,3,50,437631,Realism,Alexei Kondratievich Savrasov
+met,3,50,435968,Realism,Camille Corot
+met,3,50,437756,Realism,Alfred Stevens
+met,3,50,459124,Realism,Raimundo de Madrazo y Garreta
+met,3,50,436927,Realism,Raimundo de Madrazo y Garreta
+met,3,50,438953,Realism,Carl Rottmann
+met,3,50,435985,Realism,Camille Corot
+met,3,50,435966,Realism,Camille Corot
+met,3,50,435969,Realism,Camille Corot
+met,3,50,436017,Realism,Gustave Courbet
+met,3,50,436774,Realism,Charles Jacque
+met,3,50,459114,Realism,Théodore Rousseau
+met,3,50,437755,Realism,Alfred Stevens
+met,3,50,436024,Realism,Gustave Courbet
+met,3,50,459128,Realism,Narcisse-Virgile Diaz de la Peña
+met,3,50,436292,Realism,Henri Fantin-Latour
+met,3,50,436092,Realism,Honoré Daumier
+met,3,50,435774,Realism,Jules Breton
+met,3,50,436083,Realism,Charles-François Daubigny
+met,3,50,437456,Realism,Théodule-Augustin Ribot
+met,3,50,436025,Realism,Gustave Courbet
+met,3,50,437040,Realism,Anton Mauve
+met,3,50,437042,Realism,Anton Mauve
+met,3,50,436826,Realism,Barend Cornelis Koekkoek
+met,3,50,436296,Realism,Henri Fantin-Latour
+met,3,50,435963,Realism,Camille Corot
+met,3,50,437519,Realism,Théodore Rousseau
+met,3,50,436088,Realism,Charles-François Daubigny
+met,3,50,437847,Realism,Constant Troyon
+met,3,50,436013,Realism,Gustave Courbet
+met,3,50,435975,Realism,Camille Corot
+met,3,50,839045,Realism,Christian Krohg
+met,3,50,436012,Realism,Gustave Courbet
+met,3,50,438951,Realism,Johan Thomas Lundbye
+met,3,50,437515,Realism,Théodore Rousseau
+met,3,50,437043,Realism,Anton Mauve
+met,3,50,436008,Realism,Gustave Courbet
+met,3,50,436599,Rococo,Francesco Guardi
+met,3,50,437792,Rococo,Giovanni Battista Tiepolo
+met,3,50,437844,Rococo,Pierre Charles Trémolières
+met,3,50,436323,Rococo,Jean Honoré Fragonard
+met,3,50,435737,Rococo,François Boucher
+met,3,50,436235,Rococo,Joseph Siffred Duplessis
+met,3,50,437788,Rococo,Giovanni Battista Tiepolo
+met,3,50,437810,Rococo,Giovanni Domenico Tiepolo
+met,3,50,437256,Rococo,Jean-Baptiste Joseph Pater
+met,3,50,459035,Rococo,Francesco Guardi
+met,3,50,436582,Rococo,Jean-Baptiste Greuze
+met,3,50,435747,Rococo,François Boucher
+met,3,50,436440,Rococo,Thomas Gainsborough
+met,3,50,436236,Rococo,Joseph Siffred Duplessis
+met,3,50,459036,Rococo,Francesco Guardi
+met,3,50,875634,Rococo,Rachel Ruysch
+met,3,50,437183,Rococo,Jean Marc Nattier
+met,3,50,438130,Rococo,Giovanni Domenico Tiepolo
+met,3,50,437798,Rococo,Giovanni Battista Tiepolo
+met,3,50,438127,Rococo,Jean François de Troy
+met,3,50,437182,Rococo,Jean Marc Nattier
+met,3,50,436319,Rococo,Jean Honoré Fragonard
+met,3,50,438129,Rococo,Giovanni Battista Tiepolo
+met,3,50,436434,Rococo,Thomas Gainsborough
+met,3,50,437811,Rococo,Giovanni Domenico Tiepolo
+met,3,50,437968,Rococo,Francesco Zuccarelli
+met,3,50,438126,Rococo,Jean François de Troy
+met,3,50,437643,Rococo,Samuel Scott
+met,3,50,435746,Rococo,François Boucher
+met,3,50,438117,Rococo,Francesco Guardi
+met,3,50,436588,Rococo,Jean-Baptiste Greuze
+met,3,50,437808,Rococo,Giovanni Battista Tiepolo
+met,3,50,436186,Rococo,Alexandre François Desportes
+met,3,50,437281,Rococo,Giovanni Battista Piazzetta
+met,3,50,437257,Rococo,Jean-Baptiste Joseph Pater
+met,3,50,437845,Rococo,Jean François de Troy
+met,3,50,441115,Rococo,Anton Raphael Mengs
+met,3,50,436327,Rococo,Jean Honoré Fragonard
+met,3,50,436216,Rococo,François Hubert Drouais
+met,3,50,436321,Rococo,Jean Honoré Fragonard
+met,3,50,438128,Rococo,Giovanni Battista Tiepolo
+met,3,50,436199,Rococo,Christian Wilhelm Ernst Dietrich
+met,3,50,459090,Rococo,Goya (Francisco de Goya y Lucientes)
+met,3,50,435741,Rococo,François Boucher
+met,3,50,438850,Rococo,Corrado Giaquinto
+met,3,50,925165,Rococo,Luis Paret y Alcázar
+met,3,50,437809,Rococo,Giovanni Domenico Tiepolo
+met,3,50,438116,Rococo,Francesco Guardi
+met,3,50,438106,Rococo,Canaletto (Giovanni Antonio Canal)
+met,3,50,437268,Rococo,Giovanni Antonio Pellegrini
+met,3,50,436845,Romanticism,Sir Edwin Henry Landseer
+met,3,50,436175,Romanticism,Eugène Delacroix
+met,3,50,437470,Romanticism,Hubert Robert
+met,3,50,436178,Romanticism,Eugène Delacroix
+met,3,50,437852,Romanticism,Joseph Mallord William Turner
+met,3,50,782307,Romanticism,Sir Edwin Henry Landseer
+met,3,50,437473,Romanticism,Hubert Robert
+met,3,50,437975,Romanticism,Andreas Achenbach
+met,3,50,437979,Romanticism,Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)
+met,3,50,437468,Romanticism,Hubert Robert
+met,3,50,437480,Romanticism,Hubert Robert
+met,3,50,437475,Romanticism,Hubert Robert
+met,3,50,437357,Romanticism,Sir Henry Raeburn
+met,3,50,437358,Romanticism,Sir Henry Raeburn
+met,3,50,438541,Romanticism,Théodore Chassériau
+met,3,50,436179,Romanticism,Eugène Delacroix
+met,3,50,437355,Romanticism,Sir Henry Raeburn
+met,3,50,438113,Romanticism,Théodore Géricault
+met,3,50,747559,Romanticism,Eugène Delacroix
+met,3,50,437471,Romanticism,Hubert Robert
+met,3,50,437479,Romanticism,Hubert Robert
+met,3,50,438107,Romanticism,Théodore Chassériau
+met,3,50,437365,Romanticism,Sir Henry Raeburn
+met,3,50,436177,Romanticism,Eugène Delacroix
+met,3,50,437360,Romanticism,Sir Henry Raeburn
+met,3,50,436318,Romanticism,Mariano Fortuny Marsal
+met,3,50,437481,Romanticism,Hubert Robert
+met,3,50,436853,Romanticism,Sir Thomas Lawrence
+met,3,50,436455,Romanticism,Théodore Géricault
+met,3,50,436705,Romanticism,Jean Auguste Dominique Ingres
+met,3,50,854370,Romanticism,Théodore Géricault
+met,3,50,437974,Romanticism,Théodore Chassériau
+met,3,50,436115,Romanticism,Alexandre-Gabriel Decamps
+met,3,50,437474,Romanticism,Hubert Robert
+met,3,50,437359,Romanticism,Sir Henry Raeburn
+met,3,50,437476,Romanticism,Hubert Robert
+met,3,50,437477,Romanticism,Hubert Robert
+met,3,50,435923,Romanticism,John Constable
+met,3,50,436176,Romanticism,Eugène Delacroix
+met,3,50,436114,Romanticism,Alexandre-Gabriel Decamps
+met,3,50,437887,Romanticism,Horace Vernet
+met,3,50,436554,Romanticism,Goya (Francisco de Goya y Lucientes)
+met,3,50,436551,Romanticism,Goya
+met,3,50,436850,Romanticism,Sir Thomas Lawrence
+met,3,50,743039,Romanticism,Johann Friedrich Overbeck
+met,3,50,435671,Romanticism,William Blake
+met,3,50,438110,Romanticism,Eugène Delacroix
+met,3,50,437472,Romanticism,Hubert Robert
+met,3,50,437361,Romanticism,Sir Henry Raeburn
+met,3,50,459105,Romanticism,Jean Auguste Dominique Ingres
+rijks,1,5,200108748,Baroque,
+rijks,1,5,20026983,Baroque,
+rijks,1,5,20028158,Baroque,Ludolf de Jongh
+rijks,1,5,20026441,Baroque,Wallerant Vaillant
+rijks,1,5,200108030,Baroque,
+rijks,1,5,200109443,Mannerism (Late Renaissance),Karel van Mander (I)
+rijks,1,5,20027062,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,1,5,20026702,Mannerism (Late Renaissance),Paris Bordone
+rijks,1,5,20026289,Mannerism (Late Renaissance),
+rijks,1,5,20026437,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,1,5,200877149,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,5,200108436,Northern Renaissance,
+rijks,1,5,200108636,Northern Renaissance,
+rijks,1,5,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,5,200109172,Northern Renaissance,Joachim Bueckelaer
+rijks,1,5,200109446,Realism,Matthijs Maris
+rijks,1,5,20028564,Realism,
+rijks,1,5,20026565,Realism,Nicolaas Bastert
+rijks,1,5,200108307,Realism,
+rijks,1,5,20026765,Realism,George Hendrik Breitner
+rijks,1,5,20028736,Rococo,Frans van der Mijn
+rijks,1,5,200108082,Rococo,anonymous
+rijks,1,5,20026621,Rococo,Nicolas Bertin
+rijks,1,5,200107864,Rococo,Jan Maurits Quinkhard
+rijks,1,5,20027975,Rococo,
+rijks,1,5,200107874,Romanticism,Jan Willem Pieneman
+rijks,1,5,20026025,Romanticism,Jan Willem Pieneman
+rijks,1,5,200108823,Romanticism,Jan Adam Kruseman
+rijks,1,5,20088821,Romanticism,
+rijks,1,5,20026031,Romanticism,Jan Willem Pieneman
+rijks,1,10,200108748,Baroque,
+rijks,1,10,20026983,Baroque,
+rijks,1,10,20028158,Baroque,Ludolf de Jongh
+rijks,1,10,20026441,Baroque,Wallerant Vaillant
+rijks,1,10,200108030,Baroque,
+rijks,1,10,20026671,Baroque,Ferdinand Bol
+rijks,1,10,20026929,Baroque,Jan Weenix
+rijks,1,10,200539652,Baroque,Gerard de Lairesse
+rijks,1,10,20028705,Baroque,anonymous
+rijks,1,10,20025945,Baroque,Willem Ormea
+rijks,1,10,200109443,Mannerism (Late Renaissance),Karel van Mander (I)
+rijks,1,10,20027062,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,1,10,20026702,Mannerism (Late Renaissance),Paris Bordone
+rijks,1,10,20026289,Mannerism (Late Renaissance),
+rijks,1,10,20026437,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,1,10,20028544,Mannerism (Late Renaissance),
+rijks,1,10,200109421,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,1,10,200776260,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,1,10,20026039,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,1,10,200109362,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,10,200877149,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,10,200108436,Northern Renaissance,
+rijks,1,10,200108636,Northern Renaissance,
+rijks,1,10,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,10,200109172,Northern Renaissance,Joachim Bueckelaer
+rijks,1,10,200109462,Northern Renaissance,
+rijks,1,10,200108373,Northern Renaissance,Jan Cornelisz Vermeyen
+rijks,1,10,20026904,Northern Renaissance,Maerten de Vos
+rijks,1,10,200110515,Northern Renaissance,Catharina van Hemessen
+rijks,1,10,20028308,Northern Renaissance,
+rijks,1,10,200109446,Realism,Matthijs Maris
+rijks,1,10,20028564,Realism,
+rijks,1,10,20026565,Realism,Nicolaas Bastert
+rijks,1,10,200108307,Realism,
+rijks,1,10,20026765,Realism,George Hendrik Breitner
+rijks,1,10,20027438,Realism,Narcisse Virgile Diaz de la Peña
+rijks,1,10,200109449,Realism,Willem Maris
+rijks,1,10,20028131,Realism,
+rijks,1,10,20027564,Realism,Jacob Maris
+rijks,1,10,20026664,Realism,
+rijks,1,10,20028736,Rococo,Frans van der Mijn
+rijks,1,10,200108082,Rococo,anonymous
+rijks,1,10,20026621,Rococo,Nicolas Bertin
+rijks,1,10,200107864,Rococo,Jan Maurits Quinkhard
+rijks,1,10,20027975,Rococo,
+rijks,1,10,20027949,Rococo,anonymous
+rijks,1,10,20028513,Rococo,Hendrik Keun
+rijks,1,10,20026256,Rococo,Engel Sam
+rijks,1,10,20026167,Rococo,
+rijks,1,10,20015950,Rococo,Frans van der Mijn
+rijks,1,10,200107874,Romanticism,Jan Willem Pieneman
+rijks,1,10,20026025,Romanticism,Jan Willem Pieneman
+rijks,1,10,200108823,Romanticism,Jan Adam Kruseman
+rijks,1,10,20088821,Romanticism,
+rijks,1,10,20026031,Romanticism,Jan Willem Pieneman
+rijks,1,10,20029314,Romanticism,Jan Adam Kruseman
+rijks,1,10,20029035,Romanticism,Cornelis Springer
+rijks,1,10,200108752,Romanticism,Jan Willem Pieneman
+rijks,1,10,20027387,Romanticism,Jan Adam Kruseman
+rijks,1,10,200412737,Romanticism,Jan Adam Kruseman
+rijks,1,25,200108748,Baroque,
+rijks,1,25,20026983,Baroque,
+rijks,1,25,20028158,Baroque,Ludolf de Jongh
+rijks,1,25,20026441,Baroque,Wallerant Vaillant
+rijks,1,25,200108030,Baroque,
+rijks,1,25,20026671,Baroque,Ferdinand Bol
+rijks,1,25,20026929,Baroque,Jan Weenix
+rijks,1,25,200539652,Baroque,Gerard de Lairesse
+rijks,1,25,20028705,Baroque,anonymous
+rijks,1,25,20025945,Baroque,Willem Ormea
+rijks,1,25,20026164,Baroque,
+rijks,1,25,20027940,Baroque,Johannes Glauber
+rijks,1,25,200109795,Baroque,
+rijks,1,25,20026358,Baroque,
+rijks,1,25,20026169,Baroque,Jan Claesz. Rietschoof
+rijks,1,25,20025996,Baroque,Arnoud van Halen
+rijks,1,25,20028207,Baroque,
+rijks,1,25,20026984,Baroque,Emanuel de Witte
+rijks,1,25,20026468,Baroque,Alexander Adriaenssen
+rijks,1,25,20025880,Baroque,anonymous
+rijks,1,25,20028516,Baroque,Jacob Ferdinand Voet
+rijks,1,25,20015869,Baroque,
+rijks,1,25,20029250,Baroque,Jan van Haensbergen
+rijks,1,25,20028113,Baroque,Jan van Huchtenburg
+rijks,1,25,200110550,Baroque,Pieter van der Werff
+rijks,1,25,200109443,Mannerism (Late Renaissance),Karel van Mander (I)
+rijks,1,25,20027062,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,1,25,20026702,Mannerism (Late Renaissance),Paris Bordone
+rijks,1,25,20026289,Mannerism (Late Renaissance),
+rijks,1,25,20026437,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,1,25,20028544,Mannerism (Late Renaissance),
+rijks,1,25,200109421,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,1,25,200776260,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,1,25,20026039,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,1,25,200109362,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,25,200109419,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,1,25,20026416,Mannerism (Late Renaissance),Garofalo
+rijks,1,25,200109357,Mannerism (Late Renaissance),
+rijks,1,25,20028542,Mannerism (Late Renaissance),
+rijks,1,25,20015937,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,25,20028180,Mannerism (Late Renaissance),
+rijks,1,25,20027920,Mannerism (Late Renaissance),
+rijks,1,25,20028696,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,1,25,20027905,Mannerism (Late Renaissance),Garofalo
+rijks,1,25,200109363,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,25,200109361,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,25,20027722,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,1,25,20064842,Mannerism (Late Renaissance),Jan van Hemessen
+rijks,1,25,20026417,Mannerism (Late Renaissance),Garofalo
+rijks,1,25,20029074,Mannerism (Late Renaissance),
+rijks,1,25,200877149,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,25,200108436,Northern Renaissance,
+rijks,1,25,200108636,Northern Renaissance,
+rijks,1,25,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,25,200109172,Northern Renaissance,Joachim Bueckelaer
+rijks,1,25,200109462,Northern Renaissance,
+rijks,1,25,200108373,Northern Renaissance,Jan Cornelisz Vermeyen
+rijks,1,25,20026904,Northern Renaissance,Maerten de Vos
+rijks,1,25,200110515,Northern Renaissance,Catharina van Hemessen
+rijks,1,25,20028308,Northern Renaissance,
+rijks,1,25,20025850,Northern Renaissance,Pieter Willem Sebes
+rijks,1,25,200498849,Northern Renaissance,Jan Cornelisz Vermeyen
+rijks,1,25,200107774,Northern Renaissance,
+rijks,1,25,20026314,Northern Renaissance,
+rijks,1,25,200109197,Northern Renaissance,Jacob Cornelisz van Oostsanen
+rijks,1,25,200109204,Northern Renaissance,Colijn de Coter
+rijks,1,25,200108936,Northern Renaissance,
+rijks,1,25,20089793,Northern Renaissance,Jan van Coninxloo (II)
+rijks,1,25,200109296,Northern Renaissance,Geertgen tot Sint Jans
+rijks,1,25,20026472,Northern Renaissance,Pieter Aertsen
+rijks,1,25,20027675,Northern Renaissance,
+rijks,1,25,200109463,Northern Renaissance,
+rijks,1,25,200108236,Northern Renaissance,Herri met de Bles
+rijks,1,25,20027003,Northern Renaissance,Cornelis de Zeeuw
+rijks,1,25,200108470,Northern Renaissance,
+rijks,1,25,200109446,Realism,Matthijs Maris
+rijks,1,25,20028564,Realism,
+rijks,1,25,20026565,Realism,Nicolaas Bastert
+rijks,1,25,200108307,Realism,
+rijks,1,25,20026765,Realism,George Hendrik Breitner
+rijks,1,25,20027438,Realism,Narcisse Virgile Diaz de la Peña
+rijks,1,25,200109449,Realism,Willem Maris
+rijks,1,25,20028131,Realism,
+rijks,1,25,20027564,Realism,Jacob Maris
+rijks,1,25,20026664,Realism,
+rijks,1,25,200108873,Realism,Gustave Courbet
+rijks,1,25,20026786,Realism,
+rijks,1,25,20027613,Realism,Narcisse Virgile Diaz de la Peña
+rijks,1,25,20028469,Realism,Jozef Israëls
+rijks,1,25,20026284,Realism,
+rijks,1,25,20026186,Realism,Willem Roelofs (I)
+rijks,1,25,20027559,Realism,Jacob Maris
+rijks,1,25,200108141,Realism,
+rijks,1,25,20026187,Realism,Willem Roelofs (I)
+rijks,1,25,20027434,Realism,Gustave Courbet
+rijks,1,25,20028484,Realism,
+rijks,1,25,20026766,Realism,
+rijks,1,25,20028460,Realism,Henri Fantin-Latour
+rijks,1,25,20028246,Realism,Jacob Maris
+rijks,1,25,200109477,Realism,
+rijks,1,25,20028736,Rococo,Frans van der Mijn
+rijks,1,25,200108082,Rococo,anonymous
+rijks,1,25,20026621,Rococo,Nicolas Bertin
+rijks,1,25,200107864,Rococo,Jan Maurits Quinkhard
+rijks,1,25,20027975,Rococo,
+rijks,1,25,20027949,Rococo,anonymous
+rijks,1,25,20028513,Rococo,Hendrik Keun
+rijks,1,25,20026256,Rococo,Engel Sam
+rijks,1,25,20026167,Rococo,
+rijks,1,25,20015950,Rococo,Frans van der Mijn
+rijks,1,25,200108034,Rococo,Jean Baptiste Vanmour
+rijks,1,25,20028918,Rococo,anonymous
+rijks,1,25,200110478,Rococo,
+rijks,1,25,20028775,Rococo,Cornelis Troost
+rijks,1,25,20026451,Rococo,Antoine van der Steen
+rijks,1,25,20027395,Rococo,Jacob Jan Nachenius
+rijks,1,25,2006423,Rococo,Philip van Dijk
+rijks,1,25,200108083,Rococo,Jean Baptiste Vanmour
+rijks,1,25,200109985,Rococo,Theodorus Justinus Rheen
+rijks,1,25,20028710,Rococo,Jacob de Wit
+rijks,1,25,20028883,Rococo,anonymous
+rijks,1,25,20027397,Rococo,B. Monmorency
+rijks,1,25,20028945,Rococo,Jean-Etienne Liotard; anonymous
+rijks,1,25,200108739,Rococo,Jean Fournier
+rijks,1,25,200108031,Rococo,Jean Baptiste Vanmour
+rijks,1,25,200107874,Romanticism,Jan Willem Pieneman
+rijks,1,25,20026025,Romanticism,Jan Willem Pieneman
+rijks,1,25,200108823,Romanticism,Jan Adam Kruseman
+rijks,1,25,20088821,Romanticism,
+rijks,1,25,20026031,Romanticism,Jan Willem Pieneman
+rijks,1,25,20029314,Romanticism,Jan Adam Kruseman
+rijks,1,25,20029035,Romanticism,Cornelis Springer
+rijks,1,25,200108752,Romanticism,Jan Willem Pieneman
+rijks,1,25,20027387,Romanticism,Jan Adam Kruseman
+rijks,1,25,200412737,Romanticism,Jan Adam Kruseman
+rijks,1,25,20015916,Romanticism,Alexandre-Gabriel Decamps
+rijks,1,25,20027253,Romanticism,Charles Leickert
+rijks,1,25,200108751,Romanticism,
+rijks,1,25,20028712,Romanticism,
+rijks,1,25,20078354,Romanticism,
+rijks,1,25,20027380,Romanticism,Jan Willem Pieneman
+rijks,1,25,20088825,Romanticism,Everhardus Koster
+rijks,1,25,20027300,Romanticism,Petrus van Schendel
+rijks,1,25,20027955,Romanticism,
+rijks,1,25,20027383,Romanticism,Jan Willem Pieneman
+rijks,1,25,20029334,Romanticism,
+rijks,1,25,20028796,Romanticism,Jan Willem Pieneman
+rijks,1,25,200110500,Romanticism,Jan Willem Pieneman
+rijks,1,25,20029333,Romanticism,
+rijks,1,25,20015905,Romanticism,Jan Willem Pieneman
+rijks,1,50,200108748,Baroque,
+rijks,1,50,20026983,Baroque,
+rijks,1,50,20028158,Baroque,Ludolf de Jongh
+rijks,1,50,20026441,Baroque,Wallerant Vaillant
+rijks,1,50,200108030,Baroque,
+rijks,1,50,20026671,Baroque,Ferdinand Bol
+rijks,1,50,20026929,Baroque,Jan Weenix
+rijks,1,50,200539652,Baroque,Gerard de Lairesse
+rijks,1,50,20028705,Baroque,anonymous
+rijks,1,50,20025945,Baroque,Willem Ormea
+rijks,1,50,20026164,Baroque,
+rijks,1,50,20027940,Baroque,Johannes Glauber
+rijks,1,50,200109795,Baroque,
+rijks,1,50,20026358,Baroque,
+rijks,1,50,20026169,Baroque,Jan Claesz. Rietschoof
+rijks,1,50,20025996,Baroque,Arnoud van Halen
+rijks,1,50,20028207,Baroque,
+rijks,1,50,20026984,Baroque,Emanuel de Witte
+rijks,1,50,20026468,Baroque,Alexander Adriaenssen
+rijks,1,50,20025880,Baroque,anonymous
+rijks,1,50,20028516,Baroque,Jacob Ferdinand Voet
+rijks,1,50,20015869,Baroque,
+rijks,1,50,20029250,Baroque,Jan van Haensbergen
+rijks,1,50,20028113,Baroque,Jan van Huchtenburg
+rijks,1,50,200110550,Baroque,Pieter van der Werff
+rijks,1,50,20027690,Baroque,Govert Dircksz. Camphuysen
+rijks,1,50,200758798,Baroque,Willem Drost
+rijks,1,50,20065886,Baroque,
+rijks,1,50,200108797,Baroque,Cornelis van der Voort
+rijks,1,50,20027995,Baroque,Joris van der Haagen
+rijks,1,50,20029285,Baroque,Monogrammist DB (schilder)
+rijks,1,50,200109193,Baroque,
+rijks,1,50,200107825,Baroque,
+rijks,1,50,20026537,Baroque,Ludolf Bakhuysen
+rijks,1,50,20026646,Baroque,Daniël de Blieck
+rijks,1,50,200586378,Baroque,Barend Graat
+rijks,1,50,20025792,Baroque,Jan van Neck
+rijks,1,50,200107824,Baroque,Adriaen van Ostade
+rijks,1,50,20028942,Baroque,
+rijks,1,50,20028092,Baroque,
+rijks,1,50,20027141,Baroque,
+rijks,1,50,200108853,Baroque,Wybrand de Geest
+rijks,1,50,20026192,Baroque,Roelant Roghman
+rijks,1,50,20028718,Baroque,Dirck van Delen
+rijks,1,50,20027856,Baroque,
+rijks,1,50,20026393,Baroque,Abraham van den Tempel
+rijks,1,50,20026826,Baroque,Jan van de Velde (II)
+rijks,1,50,200108484,Baroque,Jacob Isaacksz van Ruisdael
+rijks,1,50,20028806,Baroque,
+rijks,1,50,20027178,Baroque,Nicolaes Eliasz Pickenoy
+rijks,1,50,200109443,Mannerism (Late Renaissance),Karel van Mander (I)
+rijks,1,50,20027062,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,1,50,20026702,Mannerism (Late Renaissance),Paris Bordone
+rijks,1,50,20026289,Mannerism (Late Renaissance),
+rijks,1,50,20026437,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,1,50,20028544,Mannerism (Late Renaissance),
+rijks,1,50,200109421,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,1,50,200776260,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,1,50,20026039,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,1,50,200109362,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,50,200109419,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,1,50,20026416,Mannerism (Late Renaissance),Garofalo
+rijks,1,50,200109357,Mannerism (Late Renaissance),
+rijks,1,50,20028542,Mannerism (Late Renaissance),
+rijks,1,50,20015937,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,50,20028180,Mannerism (Late Renaissance),
+rijks,1,50,20027920,Mannerism (Late Renaissance),
+rijks,1,50,20028696,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,1,50,20027905,Mannerism (Late Renaissance),Garofalo
+rijks,1,50,200109363,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,50,200109361,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,50,20027722,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,1,50,20064842,Mannerism (Late Renaissance),Jan van Hemessen
+rijks,1,50,20026417,Mannerism (Late Renaissance),Garofalo
+rijks,1,50,20029074,Mannerism (Late Renaissance),
+rijks,1,50,200109307,Mannerism (Late Renaissance),Hendrick Goltzius
+rijks,1,50,20028543,Mannerism (Late Renaissance),
+rijks,1,50,200108189,Mannerism (Late Renaissance),
+rijks,1,50,20026650,Mannerism (Late Renaissance),Anthonie Blocklandt
+rijks,1,50,20027720,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,1,50,200109821,Mannerism (Late Renaissance),
+rijks,1,50,20026040,Mannerism (Late Renaissance),
+rijks,1,50,20026066,Mannerism (Late Renaissance),
+rijks,1,50,20015935,Mannerism (Late Renaissance),
+rijks,1,50,200107879,Mannerism (Late Renaissance),Aert Pietersz.; Pieter Pietersz. (I)
+rijks,1,50,20026316,Mannerism (Late Renaissance),
+rijks,1,50,20026651,Mannerism (Late Renaissance),
+rijks,1,50,200108842,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,1,50,200749724,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,50,20027765,Mannerism (Late Renaissance),Jacob Willemsz. Delff (I)
+rijks,1,50,20026438,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,1,50,200109196,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,1,50,20027457,Mannerism (Late Renaissance),Jacob Willemsz. Delff (I)
+rijks,1,50,200109306,Mannerism (Late Renaissance),Hendrick Goltzius
+rijks,1,50,20026065,Mannerism (Late Renaissance),
+rijks,1,50,20028697,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,1,50,20027921,Mannerism (Late Renaissance),Gortzius Geldorp
+rijks,1,50,200109359,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,50,200107993,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,1,50,200109360,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,1,50,200877149,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,50,200108436,Northern Renaissance,
+rijks,1,50,200108636,Northern Renaissance,
+rijks,1,50,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,50,200109172,Northern Renaissance,Joachim Bueckelaer
+rijks,1,50,200109462,Northern Renaissance,
+rijks,1,50,200108373,Northern Renaissance,Jan Cornelisz Vermeyen
+rijks,1,50,20026904,Northern Renaissance,Maerten de Vos
+rijks,1,50,200110515,Northern Renaissance,Catharina van Hemessen
+rijks,1,50,20028308,Northern Renaissance,
+rijks,1,50,20025850,Northern Renaissance,Pieter Willem Sebes
+rijks,1,50,200498849,Northern Renaissance,Jan Cornelisz Vermeyen
+rijks,1,50,200107774,Northern Renaissance,
+rijks,1,50,20026314,Northern Renaissance,
+rijks,1,50,200109197,Northern Renaissance,Jacob Cornelisz van Oostsanen
+rijks,1,50,200109204,Northern Renaissance,Colijn de Coter
+rijks,1,50,200108936,Northern Renaissance,
+rijks,1,50,20089793,Northern Renaissance,Jan van Coninxloo (II)
+rijks,1,50,200109296,Northern Renaissance,Geertgen tot Sint Jans
+rijks,1,50,20026472,Northern Renaissance,Pieter Aertsen
+rijks,1,50,20027675,Northern Renaissance,
+rijks,1,50,200109463,Northern Renaissance,
+rijks,1,50,200108236,Northern Renaissance,Herri met de Bles
+rijks,1,50,20027003,Northern Renaissance,Cornelis de Zeeuw
+rijks,1,50,200108470,Northern Renaissance,
+rijks,1,50,200107816,Northern Renaissance,
+rijks,1,50,200108122,Northern Renaissance,Pieter Aertsen
+rijks,1,50,200109427,Northern Renaissance,
+rijks,1,50,200109428,Northern Renaissance,Aertgen Claesz van Leyden
+rijks,1,50,200110517,Northern Renaissance,
+rijks,1,50,20089791,Northern Renaissance,Jan van Coninxloo (II)
+rijks,1,50,2003672,Northern Renaissance,Pieter Pietersz. (I)
+rijks,1,50,200109276,Northern Renaissance,Cornelis Engebrechtsz
+rijks,1,50,20028307,Northern Renaissance,Master of the Saint John Panels
+rijks,1,50,200109728,Northern Renaissance,Gerard David
+rijks,1,50,200109799,Northern Renaissance,
+rijks,1,50,200109203,Northern Renaissance,Jacob Cornelisz van Oostsanen
+rijks,1,50,20028283,Northern Renaissance,Cornelis Massijs
+rijks,1,50,200107983,Northern Renaissance,Jan van Scorel
+rijks,1,50,200109198,Northern Renaissance,
+rijks,1,50,200109200,Northern Renaissance,Jacob Cornelisz van Oostsanen
+rijks,1,50,200108361,Northern Renaissance,Master of the Lille Adoration
+rijks,1,50,200108438,Northern Renaissance,
+rijks,1,50,200109040,Northern Renaissance,Jan Provoost
+rijks,1,50,200111839,Northern Renaissance,
+rijks,1,50,200107984,Northern Renaissance,Jan van Scorel
+rijks,1,50,20028297,Northern Renaissance,Master of the Amsterdam Death of the Virgin
+rijks,1,50,200109458,Northern Renaissance,Master of the Virgo inter Virgines
+rijks,1,50,20015053,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,50,200107772,Northern Renaissance,Jan Jansz Mostaert
+rijks,1,50,200109446,Realism,Matthijs Maris
+rijks,1,50,20028564,Realism,
+rijks,1,50,20026565,Realism,Nicolaas Bastert
+rijks,1,50,200108307,Realism,
+rijks,1,50,20026765,Realism,George Hendrik Breitner
+rijks,1,50,20027438,Realism,Narcisse Virgile Diaz de la Peña
+rijks,1,50,200109449,Realism,Willem Maris
+rijks,1,50,20028131,Realism,
+rijks,1,50,20027564,Realism,Jacob Maris
+rijks,1,50,20026664,Realism,
+rijks,1,50,200108873,Realism,Gustave Courbet
+rijks,1,50,20026786,Realism,
+rijks,1,50,20027613,Realism,Narcisse Virgile Diaz de la Peña
+rijks,1,50,20028469,Realism,Jozef Israëls
+rijks,1,50,20026284,Realism,
+rijks,1,50,20026186,Realism,Willem Roelofs (I)
+rijks,1,50,20027559,Realism,Jacob Maris
+rijks,1,50,200108141,Realism,
+rijks,1,50,20026187,Realism,Willem Roelofs (I)
+rijks,1,50,20027434,Realism,Gustave Courbet
+rijks,1,50,20028484,Realism,
+rijks,1,50,20026766,Realism,
+rijks,1,50,20028460,Realism,Henri Fantin-Latour
+rijks,1,50,20028246,Realism,Jacob Maris
+rijks,1,50,200109477,Realism,
+rijks,1,50,20028459,Realism,Henri Fantin-Latour
+rijks,1,50,20028137,Realism,Jozef Israëls
+rijks,1,50,20026774,Realism,George Hendrik Breitner
+rijks,1,50,2004266,Realism,
+rijks,1,50,20027437,Realism,Narcisse Virgile Diaz de la Peña
+rijks,1,50,20028252,Realism,
+rijks,1,50,20028273,Realism,Matthijs Maris
+rijks,1,50,20026757,Realism,
+rijks,1,50,20026709,Realism,Johannes Bosboom
+rijks,1,50,20028258,Realism,Jacob Maris
+rijks,1,50,200108302,Realism,George Hendrik Breitner
+rijks,1,50,20028563,Realism,
+rijks,1,50,20026771,Realism,
+rijks,1,50,20028278,Realism,Willem Maris
+rijks,1,50,20028503,Realism,
+rijks,1,50,20026779,Realism,
+rijks,1,50,20026708,Realism,
+rijks,1,50,20026633,Realism,Johannes Warnardus Bilders
+rijks,1,50,200111820,Realism,Barend Cornelis Koekkoek
+rijks,1,50,20026768,Realism,
+rijks,1,50,20027448,Realism,Hendrik Willem Mesdag
+rijks,1,50,20028253,Realism,Jacob Maris
+rijks,1,50,200108227,Realism,
+rijks,1,50,20028451,Realism,Camille Corot
+rijks,1,50,20028261,Realism,Jacob Maris
+rijks,1,50,20028736,Rococo,Frans van der Mijn
+rijks,1,50,200108082,Rococo,anonymous
+rijks,1,50,20026621,Rococo,Nicolas Bertin
+rijks,1,50,200107864,Rococo,Jan Maurits Quinkhard
+rijks,1,50,20027975,Rococo,
+rijks,1,50,20027949,Rococo,anonymous
+rijks,1,50,20028513,Rococo,Hendrik Keun
+rijks,1,50,20026256,Rococo,Engel Sam
+rijks,1,50,20026167,Rococo,
+rijks,1,50,20015950,Rococo,Frans van der Mijn
+rijks,1,50,200108034,Rococo,Jean Baptiste Vanmour
+rijks,1,50,20028918,Rococo,anonymous
+rijks,1,50,200110478,Rococo,
+rijks,1,50,20028775,Rococo,Cornelis Troost
+rijks,1,50,20026451,Rococo,Antoine van der Steen
+rijks,1,50,20027395,Rococo,Jacob Jan Nachenius
+rijks,1,50,2006423,Rococo,Philip van Dijk
+rijks,1,50,200108083,Rococo,Jean Baptiste Vanmour
+rijks,1,50,200109985,Rococo,Theodorus Justinus Rheen
+rijks,1,50,20028710,Rococo,Jacob de Wit
+rijks,1,50,20028883,Rococo,anonymous
+rijks,1,50,20027397,Rococo,B. Monmorency
+rijks,1,50,20028945,Rococo,Jean-Etienne Liotard; anonymous
+rijks,1,50,200108739,Rococo,Jean Fournier
+rijks,1,50,200108031,Rococo,Jean Baptiste Vanmour
+rijks,1,50,200108089,Rococo,
+rijks,1,50,20027976,Rococo,anonymous
+rijks,1,50,200412674,Rococo,Nicolaas Verkolje
+rijks,1,50,200111818,Rococo,Hendrik Kobell
+rijks,1,50,20028514,Rococo,Jacob de Wit
+rijks,1,50,200109340,Rococo,Jean-Baptiste Greuze
+rijks,1,50,20028919,Rococo,anonymous
+rijks,1,50,20026012,Rococo,Jan Maurits Quinkhard
+rijks,1,50,200108049,Rococo,Jean Baptiste Vanmour
+rijks,1,50,20027369,Rococo,anonymous
+rijks,1,50,20027549,Rococo,Henriëtte Wolters-van Pee
+rijks,1,50,200108442,Rococo,Jan van Huysum
+rijks,1,50,20028765,Rococo,
+rijks,1,50,20063203,Rococo,Cornelis van Cuylenburgh (II)
+rijks,1,50,20028959,Rococo,anonymous
+rijks,1,50,200108735,Rococo,Hendrik Pothoven
+rijks,1,50,20027009,Rococo,
+rijks,1,50,20028984,Rococo,
+rijks,1,50,200682945,Rococo,Nicolaas Verkolje
+rijks,1,50,20015918,Rococo,
+rijks,1,50,20026620,Rococo,Nicolas Bertin
+rijks,1,50,200107859,Rococo,Jan Maurits Quinkhard
+rijks,1,50,20025909,Rococo,anonymous
+rijks,1,50,20028848,Rococo,Robert Mussard
+rijks,1,50,200110465,Rococo,
+rijks,1,50,200107874,Romanticism,Jan Willem Pieneman
+rijks,1,50,20026025,Romanticism,Jan Willem Pieneman
+rijks,1,50,200108823,Romanticism,Jan Adam Kruseman
+rijks,1,50,20088821,Romanticism,
+rijks,1,50,20026031,Romanticism,Jan Willem Pieneman
+rijks,1,50,20029314,Romanticism,Jan Adam Kruseman
+rijks,1,50,20029035,Romanticism,Cornelis Springer
+rijks,1,50,200108752,Romanticism,Jan Willem Pieneman
+rijks,1,50,20027387,Romanticism,Jan Adam Kruseman
+rijks,1,50,200412737,Romanticism,Jan Adam Kruseman
+rijks,1,50,20015916,Romanticism,Alexandre-Gabriel Decamps
+rijks,1,50,20027253,Romanticism,Charles Leickert
+rijks,1,50,200108751,Romanticism,
+rijks,1,50,20028712,Romanticism,
+rijks,1,50,20078354,Romanticism,
+rijks,1,50,20027380,Romanticism,Jan Willem Pieneman
+rijks,1,50,20088825,Romanticism,Everhardus Koster
+rijks,1,50,20027300,Romanticism,Petrus van Schendel
+rijks,1,50,20027955,Romanticism,
+rijks,1,50,20027383,Romanticism,Jan Willem Pieneman
+rijks,1,50,20029334,Romanticism,
+rijks,1,50,20028796,Romanticism,Jan Willem Pieneman
+rijks,1,50,200110500,Romanticism,Jan Willem Pieneman
+rijks,1,50,20029333,Romanticism,
+rijks,1,50,20015905,Romanticism,Jan Willem Pieneman
+rijks,1,50,20029032,Romanticism,Cornelis Springer; Kasparus Karsen
+rijks,1,50,20026027,Romanticism,Jan Willem Pieneman
+rijks,1,50,20026028,Romanticism,Jan Willem Pieneman
+rijks,1,50,20028485,Romanticism,
+rijks,1,50,20091113,Romanticism,Raden Sarief Bastaman Saleh
+rijks,1,50,20027275,Romanticism,Gustave Wappers
+rijks,1,50,200110734,Romanticism,Jan Adam Kruseman
+rijks,1,50,20029312,Romanticism,Jan Adam Kruseman
+rijks,1,50,20027427,Romanticism,Adolph Tidemand
+rijks,1,50,20026030,Romanticism,Jan Willem Pieneman
+rijks,1,50,20026029,Romanticism,Jan Willem Pieneman
+rijks,1,50,20027376,Romanticism,Jan Willem Pieneman
+rijks,1,50,200108876,Romanticism,Eugène Delacroix
+rijks,2,5,20028123,Baroque,
+rijks,2,5,20027461,Baroque,Johannes Leemans
+rijks,2,5,20026832,Baroque,
+rijks,2,5,20027777,Baroque,Anthony van Dyck
+rijks,2,5,200109267,Baroque,Karel du Jardin
+rijks,2,5,200107993,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,2,5,20028505,Mannerism (Late Renaissance),
+rijks,2,5,200108638,Mannerism (Late Renaissance),Gillis Mostaert (I)
+rijks,2,5,20026626,Mannerism (Late Renaissance),Christiaen Jansz. van Bieselingen
+rijks,2,5,20026438,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,2,5,200109277,Northern Renaissance,Cornelis Engebrechtsz
+rijks,2,5,200107986,Northern Renaissance,Jan van Scorel
+rijks,2,5,200109463,Northern Renaissance,
+rijks,2,5,200108437,Northern Renaissance,
+rijks,2,5,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,2,5,20026759,Realism,
+rijks,2,5,20026707,Realism,Johannes Bosboom
+rijks,2,5,20027564,Realism,Jacob Maris
+rijks,2,5,20026925,Realism,Antonie Waldorp
+rijks,2,5,20028528,Realism,
+rijks,2,5,20015931,Rococo,Vigilius Erichsen
+rijks,2,5,200110572,Rococo,Dionys van Nijmegen
+rijks,2,5,20028702,Rococo,
+rijks,2,5,20027695,Rococo,
+rijks,2,5,200107865,Rococo,Jan Maurits Quinkhard
+rijks,2,5,20028485,Romanticism,
+rijks,2,5,20027380,Romanticism,Jan Willem Pieneman
+rijks,2,5,20026031,Romanticism,Jan Willem Pieneman
+rijks,2,5,20026027,Romanticism,Jan Willem Pieneman
+rijks,2,5,20029314,Romanticism,Jan Adam Kruseman
+rijks,2,10,20028123,Baroque,
+rijks,2,10,20027461,Baroque,Johannes Leemans
+rijks,2,10,20026832,Baroque,
+rijks,2,10,20027777,Baroque,Anthony van Dyck
+rijks,2,10,200109267,Baroque,Karel du Jardin
+rijks,2,10,20025983,Baroque,Arnoud van Halen
+rijks,2,10,200108635,Baroque,Jan Verkolje (I)
+rijks,2,10,20028001,Baroque,Adriaen Hanneman
+rijks,2,10,20027190,Baroque,
+rijks,2,10,20026527,Baroque,
+rijks,2,10,200107993,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,2,10,20028505,Mannerism (Late Renaissance),
+rijks,2,10,200108638,Mannerism (Late Renaissance),Gillis Mostaert (I)
+rijks,2,10,20026626,Mannerism (Late Renaissance),Christiaen Jansz. van Bieselingen
+rijks,2,10,20026438,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,2,10,20026702,Mannerism (Late Renaissance),Paris Bordone
+rijks,2,10,20028696,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,2,10,20026289,Mannerism (Late Renaissance),
+rijks,2,10,20027765,Mannerism (Late Renaissance),Jacob Willemsz. Delff (I)
+rijks,2,10,20026040,Mannerism (Late Renaissance),
+rijks,2,10,200109277,Northern Renaissance,Cornelis Engebrechtsz
+rijks,2,10,200107986,Northern Renaissance,Jan van Scorel
+rijks,2,10,200109463,Northern Renaissance,
+rijks,2,10,200108437,Northern Renaissance,
+rijks,2,10,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,2,10,20028056,Northern Renaissance,
+rijks,2,10,20028297,Northern Renaissance,Master of the Amsterdam Death of the Virgin
+rijks,2,10,200111840,Northern Renaissance,
+rijks,2,10,20054666,Northern Renaissance,Pieter Aertsen
+rijks,2,10,200108636,Northern Renaissance,
+rijks,2,10,20026759,Realism,
+rijks,2,10,20026707,Realism,Johannes Bosboom
+rijks,2,10,20027564,Realism,Jacob Maris
+rijks,2,10,20026925,Realism,Antonie Waldorp
+rijks,2,10,20028528,Realism,
+rijks,2,10,200107948,Realism,
+rijks,2,10,20026757,Realism,
+rijks,2,10,20026629,Realism,
+rijks,2,10,20028268,Realism,Jacob Maris
+rijks,2,10,20026710,Realism,Johannes Bosboom
+rijks,2,10,20015931,Rococo,Vigilius Erichsen
+rijks,2,10,200110572,Rococo,Dionys van Nijmegen
+rijks,2,10,20028702,Rococo,
+rijks,2,10,20027695,Rococo,
+rijks,2,10,200107865,Rococo,Jan Maurits Quinkhard
+rijks,2,10,20026453,Rococo,anonymous
+rijks,2,10,200109797,Rococo,Anton Raphael Mengs
+rijks,2,10,200108393,Rococo,Isaac Walraven
+rijks,2,10,20060662,Rococo,John Greenwood
+rijks,2,10,200108482,Rococo,Tibout Regters
+rijks,2,10,20028485,Romanticism,
+rijks,2,10,20027380,Romanticism,Jan Willem Pieneman
+rijks,2,10,20026031,Romanticism,Jan Willem Pieneman
+rijks,2,10,20026027,Romanticism,Jan Willem Pieneman
+rijks,2,10,20029314,Romanticism,Jan Adam Kruseman
+rijks,2,10,20029334,Romanticism,
+rijks,2,10,20015905,Romanticism,Jan Willem Pieneman
+rijks,2,10,20091113,Romanticism,Raden Sarief Bastaman Saleh
+rijks,2,10,200108823,Romanticism,Jan Adam Kruseman
+rijks,2,10,20029035,Romanticism,Cornelis Springer
+rijks,2,25,20028123,Baroque,
+rijks,2,25,20027461,Baroque,Johannes Leemans
+rijks,2,25,20026832,Baroque,
+rijks,2,25,20027777,Baroque,Anthony van Dyck
+rijks,2,25,200109267,Baroque,Karel du Jardin
+rijks,2,25,20025983,Baroque,Arnoud van Halen
+rijks,2,25,200108635,Baroque,Jan Verkolje (I)
+rijks,2,25,20028001,Baroque,Adriaen Hanneman
+rijks,2,25,20027190,Baroque,
+rijks,2,25,20026527,Baroque,
+rijks,2,25,20025773,Baroque,Frederik de Moucheron
+rijks,2,25,200107891,Baroque,
+rijks,2,25,20026728,Baroque,Pieter Bout
+rijks,2,25,200110508,Baroque,anonymous
+rijks,2,25,20027152,Baroque,Wybrand de Geest
+rijks,2,25,20028811,Baroque,Samuel Cooper
+rijks,2,25,20025780,Baroque,
+rijks,2,25,20029242,Baroque,anonymous
+rijks,2,25,20025776,Baroque,
+rijks,2,25,20026646,Baroque,Daniël de Blieck
+rijks,2,25,200107975,Baroque,
+rijks,2,25,20026192,Baroque,Roelant Roghman
+rijks,2,25,20027992,Baroque,Jan van Haensbergen
+rijks,2,25,20026141,Baroque,
+rijks,2,25,20028778,Baroque,
+rijks,2,25,200107993,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,2,25,20028505,Mannerism (Late Renaissance),
+rijks,2,25,200108638,Mannerism (Late Renaissance),Gillis Mostaert (I)
+rijks,2,25,20026626,Mannerism (Late Renaissance),Christiaen Jansz. van Bieselingen
+rijks,2,25,20026438,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,2,25,20026702,Mannerism (Late Renaissance),Paris Bordone
+rijks,2,25,20028696,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,2,25,20026289,Mannerism (Late Renaissance),
+rijks,2,25,20027765,Mannerism (Late Renaissance),Jacob Willemsz. Delff (I)
+rijks,2,25,20026040,Mannerism (Late Renaissance),
+rijks,2,25,20027920,Mannerism (Late Renaissance),
+rijks,2,25,20015935,Mannerism (Late Renaissance),
+rijks,2,25,20028021,Mannerism (Late Renaissance),
+rijks,2,25,200108842,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,2,25,20027712,Mannerism (Late Renaissance),
+rijks,2,25,200749724,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,2,25,200109357,Mannerism (Late Renaissance),
+rijks,2,25,20027062,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,2,25,20027045,Mannerism (Late Renaissance),
+rijks,2,25,20027000,Mannerism (Late Renaissance),Francesco Traballesi
+rijks,2,25,200776260,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,2,25,200108189,Mannerism (Late Renaissance),
+rijks,2,25,200843790,Mannerism (Late Renaissance),Jan van Hemessen
+rijks,2,25,200109306,Mannerism (Late Renaissance),Hendrick Goltzius
+rijks,2,25,20027921,Mannerism (Late Renaissance),Gortzius Geldorp
+rijks,2,25,200109277,Northern Renaissance,Cornelis Engebrechtsz
+rijks,2,25,200107986,Northern Renaissance,Jan van Scorel
+rijks,2,25,200109463,Northern Renaissance,
+rijks,2,25,200108437,Northern Renaissance,
+rijks,2,25,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,2,25,20028056,Northern Renaissance,
+rijks,2,25,20028297,Northern Renaissance,Master of the Amsterdam Death of the Virgin
+rijks,2,25,200111840,Northern Renaissance,
+rijks,2,25,20054666,Northern Renaissance,Pieter Aertsen
+rijks,2,25,200108636,Northern Renaissance,
+rijks,2,25,20027675,Northern Renaissance,
+rijks,2,25,20026317,Northern Renaissance,
+rijks,2,25,20026315,Northern Renaissance,
+rijks,2,25,200108236,Northern Renaissance,Herri met de Bles
+rijks,2,25,20015876,Northern Renaissance,Jan van Scorel
+rijks,2,25,200109728,Northern Renaissance,Gerard David
+rijks,2,25,200107767,Northern Renaissance,Anthonis Mor
+rijks,2,25,200109197,Northern Renaissance,Jacob Cornelisz van Oostsanen
+rijks,2,25,20028301,Northern Renaissance,
+rijks,2,25,200107985,Northern Renaissance,Jan van Scorel
+rijks,2,25,200109428,Northern Renaissance,Aertgen Claesz van Leyden
+rijks,2,25,200109172,Northern Renaissance,Joachim Bueckelaer
+rijks,2,25,200110492,Northern Renaissance,
+rijks,2,25,20027676,Northern Renaissance,
+rijks,2,25,200111788,Northern Renaissance,
+rijks,2,25,20026759,Realism,
+rijks,2,25,20026707,Realism,Johannes Bosboom
+rijks,2,25,20027564,Realism,Jacob Maris
+rijks,2,25,20026925,Realism,Antonie Waldorp
+rijks,2,25,20028528,Realism,
+rijks,2,25,200107948,Realism,
+rijks,2,25,20026757,Realism,
+rijks,2,25,20026629,Realism,
+rijks,2,25,20028268,Realism,Jacob Maris
+rijks,2,25,20026710,Realism,Johannes Bosboom
+rijks,2,25,20026282,Realism,Andreas Schelfhout
+rijks,2,25,20028451,Realism,Camille Corot
+rijks,2,25,20026776,Realism,
+rijks,2,25,20026781,Realism,George Hendrik Breitner
+rijks,2,25,200111819,Realism,Barend Cornelis Koekkoek
+rijks,2,25,20028272,Realism,Matthijs Maris
+rijks,2,25,20026763,Realism,George Hendrik Breitner
+rijks,2,25,20028259,Realism,Jacob Maris
+rijks,2,25,20026055,Realism,
+rijks,2,25,20028262,Realism,Jacob Maris
+rijks,2,25,20026777,Realism,
+rijks,2,25,20027565,Realism,Jacob Maris
+rijks,2,25,20026258,Realism,Hendrikus van de Sande Bakhuyzen
+rijks,2,25,200108228,Realism,Gerard Bilders
+rijks,2,25,200108309,Realism,
+rijks,2,25,20015931,Rococo,Vigilius Erichsen
+rijks,2,25,200110572,Rococo,Dionys van Nijmegen
+rijks,2,25,20028702,Rococo,
+rijks,2,25,20027695,Rococo,
+rijks,2,25,200107865,Rococo,Jan Maurits Quinkhard
+rijks,2,25,20026453,Rococo,anonymous
+rijks,2,25,200109797,Rococo,Anton Raphael Mengs
+rijks,2,25,200108393,Rococo,Isaac Walraven
+rijks,2,25,20060662,Rococo,John Greenwood
+rijks,2,25,200108482,Rococo,Tibout Regters
+rijks,2,25,20027301,Rococo,anonymous
+rijks,2,25,20015845,Rococo,Isaac de Moucheron
+rijks,2,25,20028909,Rococo,anonymous
+rijks,2,25,20028775,Rococo,Cornelis Troost
+rijks,2,25,20027011,Rococo,Francesco Zugno
+rijks,2,25,200107869,Rococo,Nicolaas Reyers
+rijks,2,25,20028991,Rococo,anonymous
+rijks,2,25,20027489,Rococo,Cornelis Troost
+rijks,2,25,20026082,Rococo,Cornelis Pronk
+rijks,2,25,200108739,Rococo,Jean Fournier
+rijks,2,25,20028884,Rococo,anonymous
+rijks,2,25,20026341,Rococo,Guillaume de Spinny
+rijks,2,25,20028840,Rococo,Pieter le Sage
+rijks,2,25,20025712,Rococo,Joseph Marinkel
+rijks,2,25,20028800,Rococo,Cornelis Troost
+rijks,2,25,20028485,Romanticism,
+rijks,2,25,20027380,Romanticism,Jan Willem Pieneman
+rijks,2,25,20026031,Romanticism,Jan Willem Pieneman
+rijks,2,25,20026027,Romanticism,Jan Willem Pieneman
+rijks,2,25,20029314,Romanticism,Jan Adam Kruseman
+rijks,2,25,20029334,Romanticism,
+rijks,2,25,20015905,Romanticism,Jan Willem Pieneman
+rijks,2,25,20091113,Romanticism,Raden Sarief Bastaman Saleh
+rijks,2,25,200108823,Romanticism,Jan Adam Kruseman
+rijks,2,25,20029035,Romanticism,Cornelis Springer
+rijks,2,25,20026029,Romanticism,Jan Willem Pieneman
+rijks,2,25,20028796,Romanticism,Jan Willem Pieneman
+rijks,2,25,200107874,Romanticism,Jan Willem Pieneman
+rijks,2,25,20027300,Romanticism,Petrus van Schendel
+rijks,2,25,20026030,Romanticism,Jan Willem Pieneman
+rijks,2,25,200412737,Romanticism,Jan Adam Kruseman
+rijks,2,25,20029312,Romanticism,Jan Adam Kruseman
+rijks,2,25,20088821,Romanticism,
+rijks,2,25,200108751,Romanticism,
+rijks,2,25,20026025,Romanticism,Jan Willem Pieneman
+rijks,2,25,20029333,Romanticism,
+rijks,2,25,20027376,Romanticism,Jan Willem Pieneman
+rijks,2,25,20027253,Romanticism,Charles Leickert
+rijks,2,25,20027275,Romanticism,Gustave Wappers
+rijks,2,25,20027387,Romanticism,Jan Adam Kruseman
+rijks,2,50,20028123,Baroque,
+rijks,2,50,20027461,Baroque,Johannes Leemans
+rijks,2,50,20026832,Baroque,
+rijks,2,50,20027777,Baroque,Anthony van Dyck
+rijks,2,50,200109267,Baroque,Karel du Jardin
+rijks,2,50,20025983,Baroque,Arnoud van Halen
+rijks,2,50,200108635,Baroque,Jan Verkolje (I)
+rijks,2,50,20028001,Baroque,Adriaen Hanneman
+rijks,2,50,20027190,Baroque,
+rijks,2,50,20026527,Baroque,
+rijks,2,50,20025773,Baroque,Frederik de Moucheron
+rijks,2,50,200107891,Baroque,
+rijks,2,50,20026728,Baroque,Pieter Bout
+rijks,2,50,200110508,Baroque,anonymous
+rijks,2,50,20027152,Baroque,Wybrand de Geest
+rijks,2,50,20028811,Baroque,Samuel Cooper
+rijks,2,50,20025780,Baroque,
+rijks,2,50,20029242,Baroque,anonymous
+rijks,2,50,20025776,Baroque,
+rijks,2,50,20026646,Baroque,Daniël de Blieck
+rijks,2,50,200107975,Baroque,
+rijks,2,50,20026192,Baroque,Roelant Roghman
+rijks,2,50,20027992,Baroque,Jan van Haensbergen
+rijks,2,50,20026141,Baroque,
+rijks,2,50,20028778,Baroque,
+rijks,2,50,20027926,Baroque,Jacques de Gheyn (II)
+rijks,2,50,20026090,Baroque,anonymous
+rijks,2,50,20028217,Baroque,Christoffel Lubienitzki
+rijks,2,50,20027826,Baroque,Guilliam du Gardijn
+rijks,2,50,20029251,Baroque,Jan van Haensbergen
+rijks,2,50,20029327,Baroque,Gerard de Lairesse
+rijks,2,50,20025937,Baroque,
+rijks,2,50,20025901,Baroque,anonymous
+rijks,2,50,200110554,Baroque,Pieter van der Werff
+rijks,2,50,20026982,Baroque,Emanuel de Witte
+rijks,2,50,20026861,Baroque,Nicolaas Verkolje
+rijks,2,50,20025915,Baroque,anonymous
+rijks,2,50,20027854,Baroque,
+rijks,2,50,200108429,Baroque,Frans Francken (II)
+rijks,2,50,20026533,Baroque,David Bailly
+rijks,2,50,20029065,Baroque,anonymous
+rijks,2,50,20026542,Baroque,Ludolf Bakhuysen
+rijks,2,50,200108489,Baroque,Gerard Seghers
+rijks,2,50,20026743,Baroque,Jan de Bray
+rijks,2,50,20028916,Baroque,anonymous
+rijks,2,50,20025987,Baroque,Arnoud van Halen
+rijks,2,50,200108621,Baroque,Pauwels van Hillegaert
+rijks,2,50,20028973,Baroque,anonymous
+rijks,2,50,20029317,Baroque,Nicolaes Lachtropius
+rijks,2,50,20028869,Baroque,Christian Richter (I)
+rijks,2,50,200107993,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,2,50,20028505,Mannerism (Late Renaissance),
+rijks,2,50,200108638,Mannerism (Late Renaissance),Gillis Mostaert (I)
+rijks,2,50,20026626,Mannerism (Late Renaissance),Christiaen Jansz. van Bieselingen
+rijks,2,50,20026438,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,2,50,20026702,Mannerism (Late Renaissance),Paris Bordone
+rijks,2,50,20028696,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,2,50,20026289,Mannerism (Late Renaissance),
+rijks,2,50,20027765,Mannerism (Late Renaissance),Jacob Willemsz. Delff (I)
+rijks,2,50,20026040,Mannerism (Late Renaissance),
+rijks,2,50,20027920,Mannerism (Late Renaissance),
+rijks,2,50,20015935,Mannerism (Late Renaissance),
+rijks,2,50,20028021,Mannerism (Late Renaissance),
+rijks,2,50,200108842,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,2,50,20027712,Mannerism (Late Renaissance),
+rijks,2,50,200749724,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,2,50,200109357,Mannerism (Late Renaissance),
+rijks,2,50,20027062,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,2,50,20027045,Mannerism (Late Renaissance),
+rijks,2,50,20027000,Mannerism (Late Renaissance),Francesco Traballesi
+rijks,2,50,200776260,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,2,50,200108189,Mannerism (Late Renaissance),
+rijks,2,50,200843790,Mannerism (Late Renaissance),Jan van Hemessen
+rijks,2,50,200109306,Mannerism (Late Renaissance),Hendrick Goltzius
+rijks,2,50,20027921,Mannerism (Late Renaissance),Gortzius Geldorp
+rijks,2,50,20026065,Mannerism (Late Renaissance),
+rijks,2,50,20027905,Mannerism (Late Renaissance),Garofalo
+rijks,2,50,200109359,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,2,50,20028544,Mannerism (Late Renaissance),
+rijks,2,50,200109421,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,2,50,200109361,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,2,50,20027918,Mannerism (Late Renaissance),Gortzius Geldorp
+rijks,2,50,20026039,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,2,50,20027722,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,2,50,200109671,Mannerism (Late Renaissance),
+rijks,2,50,20027457,Mannerism (Late Renaissance),Jacob Willemsz. Delff (I)
+rijks,2,50,20064842,Mannerism (Late Renaissance),Jan van Hemessen
+rijks,2,50,200109419,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,2,50,200108013,Mannerism (Late Renaissance),
+rijks,2,50,20026578,Mannerism (Late Renaissance),
+rijks,2,50,20027914,Mannerism (Late Renaissance),Gortzius Geldorp
+rijks,2,50,200107879,Mannerism (Late Renaissance),Aert Pietersz.; Pieter Pietersz. (I)
+rijks,2,50,200109358,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,2,50,20027721,Mannerism (Late Renaissance),
+rijks,2,50,20028697,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,2,50,20026651,Mannerism (Late Renaissance),
+rijks,2,50,20028543,Mannerism (Late Renaissance),
+rijks,2,50,200109363,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,2,50,200109307,Mannerism (Late Renaissance),Hendrick Goltzius
+rijks,2,50,200109196,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,2,50,200109277,Northern Renaissance,Cornelis Engebrechtsz
+rijks,2,50,200107986,Northern Renaissance,Jan van Scorel
+rijks,2,50,200109463,Northern Renaissance,
+rijks,2,50,200108437,Northern Renaissance,
+rijks,2,50,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,2,50,20028056,Northern Renaissance,
+rijks,2,50,20028297,Northern Renaissance,Master of the Amsterdam Death of the Virgin
+rijks,2,50,200111840,Northern Renaissance,
+rijks,2,50,20054666,Northern Renaissance,Pieter Aertsen
+rijks,2,50,200108636,Northern Renaissance,
+rijks,2,50,20027675,Northern Renaissance,
+rijks,2,50,20026317,Northern Renaissance,
+rijks,2,50,20026315,Northern Renaissance,
+rijks,2,50,200108236,Northern Renaissance,Herri met de Bles
+rijks,2,50,20015876,Northern Renaissance,Jan van Scorel
+rijks,2,50,200109728,Northern Renaissance,Gerard David
+rijks,2,50,200107767,Northern Renaissance,Anthonis Mor
+rijks,2,50,200109197,Northern Renaissance,Jacob Cornelisz van Oostsanen
+rijks,2,50,20028301,Northern Renaissance,
+rijks,2,50,200107985,Northern Renaissance,Jan van Scorel
+rijks,2,50,200109428,Northern Renaissance,Aertgen Claesz van Leyden
+rijks,2,50,200109172,Northern Renaissance,Joachim Bueckelaer
+rijks,2,50,200110492,Northern Renaissance,
+rijks,2,50,20027676,Northern Renaissance,
+rijks,2,50,200111788,Northern Renaissance,
+rijks,2,50,200108936,Northern Renaissance,
+rijks,2,50,200109200,Northern Renaissance,Jacob Cornelisz van Oostsanen
+rijks,2,50,20028506,Northern Renaissance,Meester van de Vrouwelijke Halffiguren
+rijks,2,50,20089791,Northern Renaissance,Jan van Coninxloo (II)
+rijks,2,50,200109276,Northern Renaissance,Cornelis Engebrechtsz
+rijks,2,50,200109185,Northern Renaissance,
+rijks,2,50,200109471,Northern Renaissance,Master of the Spes Nostra
+rijks,2,50,200109199,Northern Renaissance,
+rijks,2,50,20027003,Northern Renaissance,Cornelis de Zeeuw
+rijks,2,50,200109036,Northern Renaissance,Bartholomäus Bruyn (I)
+rijks,2,50,200108373,Northern Renaissance,Jan Cornelisz Vermeyen
+rijks,2,50,20027605,Northern Renaissance,
+rijks,2,50,20026473,Northern Renaissance,Pieter Aertsen
+rijks,2,50,20026904,Northern Renaissance,Maerten de Vos
+rijks,2,50,200107984,Northern Renaissance,Jan van Scorel
+rijks,2,50,20028296,Northern Renaissance,Meester met de Papegaai
+rijks,2,50,200109296,Northern Renaissance,Geertgen tot Sint Jans
+rijks,2,50,200498849,Northern Renaissance,Jan Cornelisz Vermeyen
+rijks,2,50,200109410,Northern Renaissance,Dirck Jacobsz
+rijks,2,50,200108374,Northern Renaissance,Jan Cornelisz Vermeyen
+rijks,2,50,200110517,Northern Renaissance,
+rijks,2,50,200107983,Northern Renaissance,Jan van Scorel
+rijks,2,50,200109469,Northern Renaissance,Master of the St Elizabeth Panels
+rijks,2,50,200111847,Northern Renaissance,
+rijks,2,50,200108470,Northern Renaissance,
+rijks,2,50,20026759,Realism,
+rijks,2,50,20026707,Realism,Johannes Bosboom
+rijks,2,50,20027564,Realism,Jacob Maris
+rijks,2,50,20026925,Realism,Antonie Waldorp
+rijks,2,50,20028528,Realism,
+rijks,2,50,200107948,Realism,
+rijks,2,50,20026757,Realism,
+rijks,2,50,20026629,Realism,
+rijks,2,50,20028268,Realism,Jacob Maris
+rijks,2,50,20026710,Realism,Johannes Bosboom
+rijks,2,50,20026282,Realism,Andreas Schelfhout
+rijks,2,50,20028451,Realism,Camille Corot
+rijks,2,50,20026776,Realism,
+rijks,2,50,20026781,Realism,George Hendrik Breitner
+rijks,2,50,200111819,Realism,Barend Cornelis Koekkoek
+rijks,2,50,20028272,Realism,Matthijs Maris
+rijks,2,50,20026763,Realism,George Hendrik Breitner
+rijks,2,50,20028259,Realism,Jacob Maris
+rijks,2,50,20026055,Realism,
+rijks,2,50,20028262,Realism,Jacob Maris
+rijks,2,50,20026777,Realism,
+rijks,2,50,20027565,Realism,Jacob Maris
+rijks,2,50,20026258,Realism,Hendrikus van de Sande Bakhuyzen
+rijks,2,50,200108228,Realism,Gerard Bilders
+rijks,2,50,200108309,Realism,
+rijks,2,50,200108318,Realism,George Hendrik Breitner
+rijks,2,50,20027562,Realism,Jacob Maris
+rijks,2,50,20027439,Realism,Jules Dupré
+rijks,2,50,20028766,Realism,
+rijks,2,50,20028458,Realism,Henri Fantin-Latour
+rijks,2,50,20027277,Realism,Philip Sadée
+rijks,2,50,20026758,Realism,
+rijks,2,50,20028275,Realism,Matthijs Maris
+rijks,2,50,20026634,Realism,Johannes Warnardus Bilders
+rijks,2,50,20028484,Realism,
+rijks,2,50,20026754,Realism,
+rijks,2,50,20027566,Realism,Hendrik Willem Mesdag
+rijks,2,50,20026659,Realism,
+rijks,2,50,20071594,Realism,François Bonvin
+rijks,2,50,20026630,Realism,
+rijks,2,50,20028285,Realism,
+rijks,2,50,20028496,Realism,
+rijks,2,50,20026773,Realism,George Hendrik Breitner
+rijks,2,50,200109406,Realism,Jozef Israëls
+rijks,2,50,20026709,Realism,Johannes Bosboom
+rijks,2,50,20026770,Realism,
+rijks,2,50,20026664,Realism,
+rijks,2,50,20027579,Realism,Matthijs Maris
+rijks,2,50,20026787,Realism,George Hendrik Breitner
+rijks,2,50,20028267,Realism,Jacob Maris
+rijks,2,50,20015931,Rococo,Vigilius Erichsen
+rijks,2,50,200110572,Rococo,Dionys van Nijmegen
+rijks,2,50,20028702,Rococo,
+rijks,2,50,20027695,Rococo,
+rijks,2,50,200107865,Rococo,Jan Maurits Quinkhard
+rijks,2,50,20026453,Rococo,anonymous
+rijks,2,50,200109797,Rococo,Anton Raphael Mengs
+rijks,2,50,200108393,Rococo,Isaac Walraven
+rijks,2,50,20060662,Rococo,John Greenwood
+rijks,2,50,200108482,Rococo,Tibout Regters
+rijks,2,50,20027301,Rococo,anonymous
+rijks,2,50,20015845,Rococo,Isaac de Moucheron
+rijks,2,50,20028909,Rococo,anonymous
+rijks,2,50,20028775,Rococo,Cornelis Troost
+rijks,2,50,20027011,Rococo,Francesco Zugno
+rijks,2,50,200107869,Rococo,Nicolaas Reyers
+rijks,2,50,20028991,Rococo,anonymous
+rijks,2,50,20027489,Rococo,Cornelis Troost
+rijks,2,50,20026082,Rococo,Cornelis Pronk
+rijks,2,50,200108739,Rococo,Jean Fournier
+rijks,2,50,20028884,Rococo,anonymous
+rijks,2,50,20026341,Rococo,Guillaume de Spinny
+rijks,2,50,20028840,Rococo,Pieter le Sage
+rijks,2,50,20025712,Rococo,Joseph Marinkel
+rijks,2,50,20028800,Rococo,Cornelis Troost
+rijks,2,50,20027394,Rococo,Willem Joseph Laquy
+rijks,2,50,20025715,Rococo,Joseph Marinkel
+rijks,2,50,2006422,Rococo,Philip van Dijk
+rijks,2,50,20028872,Rococo,Maria Machteld van Sypesteyn
+rijks,2,50,20027077,Rococo,Julius Henricus Quinkhard
+rijks,2,50,20028694,Rococo,Conrad Kuster
+rijks,2,50,20028955,Rococo,anonymous
+rijks,2,50,20028354,Rococo,Frans van der Mijn
+rijks,2,50,200108082,Rococo,anonymous
+rijks,2,50,20028765,Rococo,
+rijks,2,50,200107857,Rococo,Jan Maurits Quinkhard
+rijks,2,50,20027549,Rococo,Henriëtte Wolters-van Pee
+rijks,2,50,20015950,Rococo,Frans van der Mijn
+rijks,2,50,20028984,Rococo,
+rijks,2,50,20015968,Rococo,
+rijks,2,50,20025787,Rococo,
+rijks,2,50,20028982,Rococo,anonymous
+rijks,2,50,20028846,Rococo,Robert Mussard
+rijks,2,50,20027537,Rococo,
+rijks,2,50,200108160,Rococo,
+rijks,2,50,20028885,Rococo,anonymous
+rijks,2,50,20063205,Rococo,Cornelis van Cuylenburgh (II)
+rijks,2,50,200108088,Rococo,Jean Baptiste Vanmour
+rijks,2,50,20025808,Rococo,
+rijks,2,50,2003361,Rococo,anoniem
+rijks,2,50,20028485,Romanticism,
+rijks,2,50,20027380,Romanticism,Jan Willem Pieneman
+rijks,2,50,20026031,Romanticism,Jan Willem Pieneman
+rijks,2,50,20026027,Romanticism,Jan Willem Pieneman
+rijks,2,50,20029314,Romanticism,Jan Adam Kruseman
+rijks,2,50,20029334,Romanticism,
+rijks,2,50,20015905,Romanticism,Jan Willem Pieneman
+rijks,2,50,20091113,Romanticism,Raden Sarief Bastaman Saleh
+rijks,2,50,200108823,Romanticism,Jan Adam Kruseman
+rijks,2,50,20029035,Romanticism,Cornelis Springer
+rijks,2,50,20026029,Romanticism,Jan Willem Pieneman
+rijks,2,50,20028796,Romanticism,Jan Willem Pieneman
+rijks,2,50,200107874,Romanticism,Jan Willem Pieneman
+rijks,2,50,20027300,Romanticism,Petrus van Schendel
+rijks,2,50,20026030,Romanticism,Jan Willem Pieneman
+rijks,2,50,200412737,Romanticism,Jan Adam Kruseman
+rijks,2,50,20029312,Romanticism,Jan Adam Kruseman
+rijks,2,50,20088821,Romanticism,
+rijks,2,50,200108751,Romanticism,
+rijks,2,50,20026025,Romanticism,Jan Willem Pieneman
+rijks,2,50,20029333,Romanticism,
+rijks,2,50,20027376,Romanticism,Jan Willem Pieneman
+rijks,2,50,20027253,Romanticism,Charles Leickert
+rijks,2,50,20027275,Romanticism,Gustave Wappers
+rijks,2,50,20027387,Romanticism,Jan Adam Kruseman
+rijks,2,50,200110500,Romanticism,Jan Willem Pieneman
+rijks,2,50,20028712,Romanticism,
+rijks,2,50,20026028,Romanticism,Jan Willem Pieneman
+rijks,2,50,20027427,Romanticism,Adolph Tidemand
+rijks,2,50,20088825,Romanticism,Everhardus Koster
+rijks,2,50,200108876,Romanticism,Eugène Delacroix
+rijks,2,50,20027955,Romanticism,
+rijks,2,50,20027383,Romanticism,Jan Willem Pieneman
+rijks,2,50,200108752,Romanticism,Jan Willem Pieneman
+rijks,2,50,20029032,Romanticism,Cornelis Springer; Kasparus Karsen
+rijks,2,50,20078354,Romanticism,
+rijks,2,50,20015916,Romanticism,Alexandre-Gabriel Decamps
+rijks,2,50,200110734,Romanticism,Jan Adam Kruseman
+rijks,3,5,20026361,Baroque,
+rijks,3,5,20027830,Baroque,
+rijks,3,5,200109482,Baroque,Adam Frans van der Meulen
+rijks,3,5,20027143,Baroque,anonymous
+rijks,3,5,20028239,Baroque,
+rijks,3,5,20026578,Mannerism (Late Renaissance),
+rijks,3,5,200109421,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,3,5,200776260,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,3,5,200109443,Mannerism (Late Renaissance),Karel van Mander (I)
+rijks,3,5,200109361,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,5,200109040,Northern Renaissance,Jan Provoost
+rijks,3,5,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,5,20028297,Northern Renaissance,Master of the Amsterdam Death of the Virgin
+rijks,3,5,200109462,Northern Renaissance,
+rijks,3,5,200109277,Northern Renaissance,Cornelis Engebrechtsz
+rijks,3,5,200108873,Realism,Gustave Courbet
+rijks,3,5,20028284,Realism,Anton Mauve
+rijks,3,5,20027381,Realism,Anton Mauve
+rijks,3,5,200111820,Realism,Barend Cornelis Koekkoek
+rijks,3,5,200107977,Realism,
+rijks,3,5,200107960,Rococo,anonymous
+rijks,3,5,20027080,Rococo,Coenraet Roepel
+rijks,3,5,20027416,Rococo,Jan Abel Wassenbergh
+rijks,3,5,20026158,Rococo,
+rijks,3,5,200109786,Rococo,
+rijks,3,5,20028796,Romanticism,Jan Willem Pieneman
+rijks,3,5,20029032,Romanticism,Cornelis Springer; Kasparus Karsen
+rijks,3,5,20027376,Romanticism,Jan Willem Pieneman
+rijks,3,5,20027955,Romanticism,
+rijks,3,5,20029333,Romanticism,
+rijks,3,10,20026361,Baroque,
+rijks,3,10,20027830,Baroque,
+rijks,3,10,200109482,Baroque,Adam Frans van der Meulen
+rijks,3,10,20027143,Baroque,anonymous
+rijks,3,10,20028239,Baroque,
+rijks,3,10,20065885,Baroque,Abraham van Beijeren
+rijks,3,10,200108603,Baroque,Melchior d'Hondecoeter
+rijks,3,10,20028236,Baroque,Alessandro Magnasco
+rijks,3,10,200108048,Baroque,
+rijks,3,10,200108502,Baroque,Otto van Veen
+rijks,3,10,20026578,Mannerism (Late Renaissance),
+rijks,3,10,200109421,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,3,10,200776260,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,3,10,200109443,Mannerism (Late Renaissance),Karel van Mander (I)
+rijks,3,10,200109361,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,10,200108013,Mannerism (Late Renaissance),
+rijks,3,10,200109359,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,10,20027720,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,3,10,20026438,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,3,10,20028180,Mannerism (Late Renaissance),
+rijks,3,10,200109040,Northern Renaissance,Jan Provoost
+rijks,3,10,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,10,20028297,Northern Renaissance,Master of the Amsterdam Death of the Virgin
+rijks,3,10,200109462,Northern Renaissance,
+rijks,3,10,200109277,Northern Renaissance,Cornelis Engebrechtsz
+rijks,3,10,200107772,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,10,200109204,Northern Renaissance,Colijn de Coter
+rijks,3,10,20028506,Northern Renaissance,Meester van de Vrouwelijke Halffiguren
+rijks,3,10,200107983,Northern Renaissance,Jan van Scorel
+rijks,3,10,20015053,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,10,200108873,Realism,Gustave Courbet
+rijks,3,10,20028284,Realism,Anton Mauve
+rijks,3,10,20027381,Realism,Anton Mauve
+rijks,3,10,200111820,Realism,Barend Cornelis Koekkoek
+rijks,3,10,200107977,Realism,
+rijks,3,10,200108316,Realism,George Hendrik Breitner
+rijks,3,10,20027278,Realism,Jozef Israëls
+rijks,3,10,20026056,Realism,Geo Poggenbeek
+rijks,3,10,20025833,Realism,Albert Neuhuys (1844-1914)
+rijks,3,10,20026772,Realism,
+rijks,3,10,200107960,Rococo,anonymous
+rijks,3,10,20027080,Rococo,Coenraet Roepel
+rijks,3,10,20027416,Rococo,Jan Abel Wassenbergh
+rijks,3,10,20026158,Rococo,
+rijks,3,10,200109786,Rococo,
+rijks,3,10,200108393,Rococo,Isaac Walraven
+rijks,3,10,20027951,Rococo,anonymous
+rijks,3,10,20028355,Rococo,anonymous
+rijks,3,10,20027831,Rococo,Louis-Michel Dumesnil
+rijks,3,10,200108086,Rococo,Jean Baptiste Vanmour
+rijks,3,10,20028796,Romanticism,Jan Willem Pieneman
+rijks,3,10,20029032,Romanticism,Cornelis Springer; Kasparus Karsen
+rijks,3,10,20027376,Romanticism,Jan Willem Pieneman
+rijks,3,10,20027955,Romanticism,
+rijks,3,10,20029333,Romanticism,
+rijks,3,10,200108751,Romanticism,
+rijks,3,10,20027383,Romanticism,Jan Willem Pieneman
+rijks,3,10,200107874,Romanticism,Jan Willem Pieneman
+rijks,3,10,20028712,Romanticism,
+rijks,3,10,20029334,Romanticism,
+rijks,3,25,20026361,Baroque,
+rijks,3,25,20027830,Baroque,
+rijks,3,25,200109482,Baroque,Adam Frans van der Meulen
+rijks,3,25,20027143,Baroque,anonymous
+rijks,3,25,20028239,Baroque,
+rijks,3,25,20065885,Baroque,Abraham van Beijeren
+rijks,3,25,200108603,Baroque,Melchior d'Hondecoeter
+rijks,3,25,20028236,Baroque,Alessandro Magnasco
+rijks,3,25,200108048,Baroque,
+rijks,3,25,200108502,Baroque,Otto van Veen
+rijks,3,25,20025890,Baroque,anonymous
+rijks,3,25,20026091,Baroque,anonymous
+rijks,3,25,20027187,Baroque,Vincent Malò (I)
+rijks,3,25,20027996,Baroque,
+rijks,3,25,20026654,Baroque,
+rijks,3,25,20028934,Baroque,anonymous
+rijks,3,25,20027063,Baroque,Hendrick de Meijer
+rijks,3,25,20027873,Baroque,William Gowe Ferguson
+rijks,3,25,20026965,Baroque,Jan Wijnants
+rijks,3,25,2006375,Baroque,Joachim von Sandrart (I)
+rijks,3,25,20027138,Baroque,
+rijks,3,25,200108413,Baroque,anonymous
+rijks,3,25,20029332,Baroque,Anthonius Leemans
+rijks,3,25,200507521,Baroque,Jacob van Campen
+rijks,3,25,20026074,Baroque,Paulus Potter
+rijks,3,25,20026578,Mannerism (Late Renaissance),
+rijks,3,25,200109421,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,3,25,200776260,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,3,25,200109443,Mannerism (Late Renaissance),Karel van Mander (I)
+rijks,3,25,200109361,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,25,200108013,Mannerism (Late Renaissance),
+rijks,3,25,200109359,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,25,20027720,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,3,25,20026438,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,3,25,20028180,Mannerism (Late Renaissance),
+rijks,3,25,20015935,Mannerism (Late Renaissance),
+rijks,3,25,20027766,Mannerism (Late Renaissance),Jacob Willemsz. Delff (I)
+rijks,3,25,20026437,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,3,25,20026066,Mannerism (Late Renaissance),
+rijks,3,25,200109196,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,3,25,20027712,Mannerism (Late Renaissance),
+rijks,3,25,20026702,Mannerism (Late Renaissance),Paris Bordone
+rijks,3,25,200109358,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,25,20026316,Mannerism (Late Renaissance),
+rijks,3,25,200109419,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,3,25,20026417,Mannerism (Late Renaissance),Garofalo
+rijks,3,25,200109195,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,3,25,20028505,Mannerism (Late Renaissance),
+rijks,3,25,200107993,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,3,25,200109306,Mannerism (Late Renaissance),Hendrick Goltzius
+rijks,3,25,200109040,Northern Renaissance,Jan Provoost
+rijks,3,25,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,25,20028297,Northern Renaissance,Master of the Amsterdam Death of the Virgin
+rijks,3,25,200109462,Northern Renaissance,
+rijks,3,25,200109277,Northern Renaissance,Cornelis Engebrechtsz
+rijks,3,25,200107772,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,25,200109204,Northern Renaissance,Colijn de Coter
+rijks,3,25,20028506,Northern Renaissance,Meester van de Vrouwelijke Halffiguren
+rijks,3,25,200107983,Northern Renaissance,Jan van Scorel
+rijks,3,25,20015053,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,25,200107768,Northern Renaissance,Anthonis Mor
+rijks,3,25,20027605,Northern Renaissance,
+rijks,3,25,200109198,Northern Renaissance,
+rijks,3,25,20015844,Northern Renaissance,Jan Jansz Mostaert; anonymous
+rijks,3,25,20028056,Northern Renaissance,
+rijks,3,25,20026555,Northern Renaissance,Dirck Barendsz.
+rijks,3,25,200109428,Northern Renaissance,Aertgen Claesz van Leyden
+rijks,3,25,200108523,Northern Renaissance,
+rijks,3,25,20026473,Northern Renaissance,Pieter Aertsen
+rijks,3,25,200110517,Northern Renaissance,
+rijks,3,25,20028307,Northern Renaissance,Master of the Saint John Panels
+rijks,3,25,200111788,Northern Renaissance,
+rijks,3,25,200109427,Northern Renaissance,
+rijks,3,25,200110525,Northern Renaissance,
+rijks,3,25,20027676,Northern Renaissance,
+rijks,3,25,200108873,Realism,Gustave Courbet
+rijks,3,25,20028284,Realism,Anton Mauve
+rijks,3,25,20027381,Realism,Anton Mauve
+rijks,3,25,200111820,Realism,Barend Cornelis Koekkoek
+rijks,3,25,200107977,Realism,
+rijks,3,25,200108316,Realism,George Hendrik Breitner
+rijks,3,25,20027278,Realism,Jozef Israëls
+rijks,3,25,20026056,Realism,Geo Poggenbeek
+rijks,3,25,20025833,Realism,Albert Neuhuys (1844-1914)
+rijks,3,25,20026772,Realism,
+rijks,3,25,20028143,Realism,Jozef Israëls
+rijks,3,25,20026755,Realism,
+rijks,3,25,20027564,Realism,Jacob Maris
+rijks,3,25,20026633,Realism,Johannes Warnardus Bilders
+rijks,3,25,20028131,Realism,
+rijks,3,25,20027579,Realism,Matthijs Maris
+rijks,3,25,20028141,Realism,
+rijks,3,25,20027437,Realism,Narcisse Virgile Diaz de la Peña
+rijks,3,25,200108308,Realism,
+rijks,3,25,20027565,Realism,Jacob Maris
+rijks,3,25,200107948,Realism,
+rijks,3,25,20028249,Realism,Jacob Maris
+rijks,3,25,200109444,Realism,Jacob Maris
+rijks,3,25,200108310,Realism,George Hendrik Breitner
+rijks,3,25,20026784,Realism,
+rijks,3,25,200107960,Rococo,anonymous
+rijks,3,25,20027080,Rococo,Coenraet Roepel
+rijks,3,25,20027416,Rococo,Jan Abel Wassenbergh
+rijks,3,25,20026158,Rococo,
+rijks,3,25,200109786,Rococo,
+rijks,3,25,200108393,Rococo,Isaac Walraven
+rijks,3,25,20027951,Rococo,anonymous
+rijks,3,25,20028355,Rococo,anonymous
+rijks,3,25,20027831,Rococo,Louis-Michel Dumesnil
+rijks,3,25,200108086,Rococo,Jean Baptiste Vanmour
+rijks,3,25,20028889,Rococo,anonymous
+rijks,3,25,20055829,Rococo,Daniël Bruyninx
+rijks,3,25,20015900,Rococo,Tibout Regters
+rijks,3,25,20015887,Rococo,Benjamin Samuel Bolomey
+rijks,3,25,20027081,Rococo,Coenraet Roepel
+rijks,3,25,20027610,Rococo,anonymous
+rijks,3,25,20028955,Rococo,anonymous
+rijks,3,25,20027394,Rococo,Willem Joseph Laquy
+rijks,3,25,20028986,Rococo,
+rijks,3,25,20027768,Rococo,Balthasar Denner
+rijks,3,25,200110570,Rococo,Jan Maurits Quinkhard
+rijks,3,25,20026606,Rococo,
+rijks,3,25,20028724,Rococo,
+rijks,3,25,20027807,Rococo,Willem Joseph Laquy
+rijks,3,25,200108089,Rococo,
+rijks,3,25,20028796,Romanticism,Jan Willem Pieneman
+rijks,3,25,20029032,Romanticism,Cornelis Springer; Kasparus Karsen
+rijks,3,25,20027376,Romanticism,Jan Willem Pieneman
+rijks,3,25,20027955,Romanticism,
+rijks,3,25,20029333,Romanticism,
+rijks,3,25,200108751,Romanticism,
+rijks,3,25,20027383,Romanticism,Jan Willem Pieneman
+rijks,3,25,200107874,Romanticism,Jan Willem Pieneman
+rijks,3,25,20028712,Romanticism,
+rijks,3,25,20029334,Romanticism,
+rijks,3,25,200110734,Romanticism,Jan Adam Kruseman
+rijks,3,25,20026027,Romanticism,Jan Willem Pieneman
+rijks,3,25,200412737,Romanticism,Jan Adam Kruseman
+rijks,3,25,20026028,Romanticism,Jan Willem Pieneman
+rijks,3,25,200108876,Romanticism,Eugène Delacroix
+rijks,3,25,20029314,Romanticism,Jan Adam Kruseman
+rijks,3,25,20027253,Romanticism,Charles Leickert
+rijks,3,25,20027427,Romanticism,Adolph Tidemand
+rijks,3,25,20028485,Romanticism,
+rijks,3,25,20026031,Romanticism,Jan Willem Pieneman
+rijks,3,25,20078354,Romanticism,
+rijks,3,25,20027275,Romanticism,Gustave Wappers
+rijks,3,25,20029312,Romanticism,Jan Adam Kruseman
+rijks,3,25,20027300,Romanticism,Petrus van Schendel
+rijks,3,25,20015905,Romanticism,Jan Willem Pieneman
+rijks,3,50,20026361,Baroque,
+rijks,3,50,20027830,Baroque,
+rijks,3,50,200109482,Baroque,Adam Frans van der Meulen
+rijks,3,50,20027143,Baroque,anonymous
+rijks,3,50,20028239,Baroque,
+rijks,3,50,20065885,Baroque,Abraham van Beijeren
+rijks,3,50,200108603,Baroque,Melchior d'Hondecoeter
+rijks,3,50,20028236,Baroque,Alessandro Magnasco
+rijks,3,50,200108048,Baroque,
+rijks,3,50,200108502,Baroque,Otto van Veen
+rijks,3,50,20025890,Baroque,anonymous
+rijks,3,50,20026091,Baroque,anonymous
+rijks,3,50,20027187,Baroque,Vincent Malò (I)
+rijks,3,50,20027996,Baroque,
+rijks,3,50,20026654,Baroque,
+rijks,3,50,20028934,Baroque,anonymous
+rijks,3,50,20027063,Baroque,Hendrick de Meijer
+rijks,3,50,20027873,Baroque,William Gowe Ferguson
+rijks,3,50,20026965,Baroque,Jan Wijnants
+rijks,3,50,2006375,Baroque,Joachim von Sandrart (I)
+rijks,3,50,20027138,Baroque,
+rijks,3,50,200108413,Baroque,anonymous
+rijks,3,50,20029332,Baroque,Anthonius Leemans
+rijks,3,50,200507521,Baroque,Jacob van Campen
+rijks,3,50,20026074,Baroque,Paulus Potter
+rijks,3,50,20027100,Baroque,
+rijks,3,50,20026506,Baroque,
+rijks,3,50,20027724,Baroque,
+rijks,3,50,20027668,Baroque,Jan Brueghel (I)
+rijks,3,50,20026799,Baroque,Elias van den Broeck
+rijks,3,50,200420913,Baroque,Claude Lorrain
+rijks,3,50,200109267,Baroque,Karel du Jardin
+rijks,3,50,200507526,Baroque,Jacob van Campen
+rijks,3,50,20027802,Baroque,Gerrit Dou
+rijks,3,50,200111827,Baroque,Gerard van Kuijl
+rijks,3,50,20027926,Baroque,Jacques de Gheyn (II)
+rijks,3,50,200108433,Baroque,Willem de Heusch
+rijks,3,50,20027137,Baroque,anonymous
+rijks,3,50,200108278,Baroque,
+rijks,3,50,20028823,Baroque,
+rijks,3,50,20025991,Baroque,Arnoud van Halen
+rijks,3,50,20026848,Baroque,Adriaen Pietersz van de Venne
+rijks,3,50,20026584,Baroque,
+rijks,3,50,20026637,Baroque,
+rijks,3,50,20026365,Baroque,Matthias Stom
+rijks,3,50,20026668,Baroque,Ferdinand Bol
+rijks,3,50,200108450,Baroque,
+rijks,3,50,20027072,Baroque,anonymous
+rijks,3,50,200108137,Baroque,
+rijks,3,50,20028587,Baroque,anonymous
+rijks,3,50,20026578,Mannerism (Late Renaissance),
+rijks,3,50,200109421,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,3,50,200776260,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,3,50,200109443,Mannerism (Late Renaissance),Karel van Mander (I)
+rijks,3,50,200109361,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,50,200108013,Mannerism (Late Renaissance),
+rijks,3,50,200109359,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,50,20027720,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,3,50,20026438,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,3,50,20028180,Mannerism (Late Renaissance),
+rijks,3,50,20015935,Mannerism (Late Renaissance),
+rijks,3,50,20027766,Mannerism (Late Renaissance),Jacob Willemsz. Delff (I)
+rijks,3,50,20026437,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,3,50,20026066,Mannerism (Late Renaissance),
+rijks,3,50,200109196,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,3,50,20027712,Mannerism (Late Renaissance),
+rijks,3,50,20026702,Mannerism (Late Renaissance),Paris Bordone
+rijks,3,50,200109358,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,50,20026316,Mannerism (Late Renaissance),
+rijks,3,50,200109419,Mannerism (Late Renaissance),Cornelis Ketel
+rijks,3,50,20026417,Mannerism (Late Renaissance),Garofalo
+rijks,3,50,200109195,Mannerism (Late Renaissance),Cornelis Cornelisz. van Haarlem
+rijks,3,50,20028505,Mannerism (Late Renaissance),
+rijks,3,50,200107993,Mannerism (Late Renaissance),Bartholomeus Spranger
+rijks,3,50,200109306,Mannerism (Late Renaissance),Hendrick Goltzius
+rijks,3,50,20026039,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,3,50,200843790,Mannerism (Late Renaissance),Jan van Hemessen
+rijks,3,50,200108638,Mannerism (Late Renaissance),Gillis Mostaert (I)
+rijks,3,50,20026650,Mannerism (Late Renaissance),Anthonie Blocklandt
+rijks,3,50,200109362,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,50,20027918,Mannerism (Late Renaissance),Gortzius Geldorp
+rijks,3,50,200108841,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,3,50,20028544,Mannerism (Late Renaissance),
+rijks,3,50,20026416,Mannerism (Late Renaissance),Garofalo
+rijks,3,50,20015937,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,50,20026626,Mannerism (Late Renaissance),Christiaen Jansz. van Bieselingen
+rijks,3,50,200749724,Mannerism (Late Renaissance),Maarten van Heemskerck
+rijks,3,50,200109307,Mannerism (Late Renaissance),Hendrick Goltzius
+rijks,3,50,20026289,Mannerism (Late Renaissance),
+rijks,3,50,20028543,Mannerism (Late Renaissance),
+rijks,3,50,20064842,Mannerism (Late Renaissance),Jan van Hemessen
+rijks,3,50,20026065,Mannerism (Late Renaissance),
+rijks,3,50,20027045,Mannerism (Late Renaissance),
+rijks,3,50,200109194,Mannerism (Late Renaissance),
+rijks,3,50,200108842,Mannerism (Late Renaissance),Joachim Wtewael
+rijks,3,50,20027457,Mannerism (Late Renaissance),Jacob Willemsz. Delff (I)
+rijks,3,50,20028021,Mannerism (Late Renaissance),
+rijks,3,50,20027914,Mannerism (Late Renaissance),Gortzius Geldorp
+rijks,3,50,20028696,Mannerism (Late Renaissance),Pieter Pietersz. (I)
+rijks,3,50,20027721,Mannerism (Late Renaissance),
+rijks,3,50,200109040,Northern Renaissance,Jan Provoost
+rijks,3,50,20027487,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,50,20028297,Northern Renaissance,Master of the Amsterdam Death of the Virgin
+rijks,3,50,200109462,Northern Renaissance,
+rijks,3,50,200109277,Northern Renaissance,Cornelis Engebrechtsz
+rijks,3,50,200107772,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,50,200109204,Northern Renaissance,Colijn de Coter
+rijks,3,50,20028506,Northern Renaissance,Meester van de Vrouwelijke Halffiguren
+rijks,3,50,200107983,Northern Renaissance,Jan van Scorel
+rijks,3,50,20015053,Northern Renaissance,Jan Jansz Mostaert
+rijks,3,50,200107768,Northern Renaissance,Anthonis Mor
+rijks,3,50,20027605,Northern Renaissance,
+rijks,3,50,200109198,Northern Renaissance,
+rijks,3,50,20015844,Northern Renaissance,Jan Jansz Mostaert; anonymous
+rijks,3,50,20028056,Northern Renaissance,
+rijks,3,50,20026555,Northern Renaissance,Dirck Barendsz.
+rijks,3,50,200109428,Northern Renaissance,Aertgen Claesz van Leyden
+rijks,3,50,200108523,Northern Renaissance,
+rijks,3,50,20026473,Northern Renaissance,Pieter Aertsen
+rijks,3,50,200110517,Northern Renaissance,
+rijks,3,50,20028307,Northern Renaissance,Master of the Saint John Panels
+rijks,3,50,200111788,Northern Renaissance,
+rijks,3,50,200109427,Northern Renaissance,
+rijks,3,50,200110525,Northern Renaissance,
+rijks,3,50,20027676,Northern Renaissance,
+rijks,3,50,200108122,Northern Renaissance,Pieter Aertsen
+rijks,3,50,200110492,Northern Renaissance,
+rijks,3,50,200109472,Northern Renaissance,Barthélémy d'Eyck
+rijks,3,50,20026188,Northern Renaissance,Marinus van Reymerswale
+rijks,3,50,200111839,Northern Renaissance,
+rijks,3,50,200109727,Northern Renaissance,Gerard David
+rijks,3,50,20028283,Northern Renaissance,Cornelis Massijs
+rijks,3,50,200109296,Northern Renaissance,Geertgen tot Sint Jans
+rijks,3,50,200109469,Northern Renaissance,Master of the St Elizabeth Panels
+rijks,3,50,200109203,Northern Renaissance,Jacob Cornelisz van Oostsanen
+rijks,3,50,200108236,Northern Renaissance,Herri met de Bles
+rijks,3,50,200109200,Northern Renaissance,Jacob Cornelisz van Oostsanen
+rijks,3,50,200111847,Northern Renaissance,
+rijks,3,50,20089793,Northern Renaissance,Jan van Coninxloo (II)
+rijks,3,50,20089791,Northern Renaissance,Jan van Coninxloo (II)
+rijks,3,50,200109036,Northern Renaissance,Bartholomäus Bruyn (I)
+rijks,3,50,200107986,Northern Renaissance,Jan van Scorel
+rijks,3,50,20026315,Northern Renaissance,
+rijks,3,50,200108411,Northern Renaissance,Jan van Coninxloo (II)
+rijks,3,50,20025850,Northern Renaissance,Pieter Willem Sebes
+rijks,3,50,200109278,Northern Renaissance,Cornelis Engebrechtsz
+rijks,3,50,200107984,Northern Renaissance,Jan van Scorel
+rijks,3,50,200109805,Northern Renaissance,
+rijks,3,50,200109458,Northern Renaissance,Master of the Virgo inter Virgines
+rijks,3,50,200108437,Northern Renaissance,
+rijks,3,50,200108873,Realism,Gustave Courbet
+rijks,3,50,20028284,Realism,Anton Mauve
+rijks,3,50,20027381,Realism,Anton Mauve
+rijks,3,50,200111820,Realism,Barend Cornelis Koekkoek
+rijks,3,50,200107977,Realism,
+rijks,3,50,200108316,Realism,George Hendrik Breitner
+rijks,3,50,20027278,Realism,Jozef Israëls
+rijks,3,50,20026056,Realism,Geo Poggenbeek
+rijks,3,50,20025833,Realism,Albert Neuhuys (1844-1914)
+rijks,3,50,20026772,Realism,
+rijks,3,50,20028143,Realism,Jozef Israëls
+rijks,3,50,20026755,Realism,
+rijks,3,50,20027564,Realism,Jacob Maris
+rijks,3,50,20026633,Realism,Johannes Warnardus Bilders
+rijks,3,50,20028131,Realism,
+rijks,3,50,20027579,Realism,Matthijs Maris
+rijks,3,50,20028141,Realism,
+rijks,3,50,20027437,Realism,Narcisse Virgile Diaz de la Peña
+rijks,3,50,200108308,Realism,
+rijks,3,50,20027565,Realism,Jacob Maris
+rijks,3,50,200107948,Realism,
+rijks,3,50,20028249,Realism,Jacob Maris
+rijks,3,50,200109444,Realism,Jacob Maris
+rijks,3,50,200108310,Realism,George Hendrik Breitner
+rijks,3,50,20026784,Realism,
+rijks,3,50,200108875,Realism,Charles-François Daubigny
+rijks,3,50,20028269,Realism,Jacob Maris
+rijks,3,50,20028136,Realism,Jozef Israëls
+rijks,3,50,20020092,Realism,George Hendrik Breitner
+rijks,3,50,20027562,Realism,Jacob Maris
+rijks,3,50,200109404,Realism,Jozef Israëls
+rijks,3,50,20028252,Realism,
+rijks,3,50,20028285,Realism,
+rijks,3,50,20027438,Realism,Narcisse Virgile Diaz de la Peña
+rijks,3,50,200109447,Realism,Matthijs Maris
+rijks,3,50,20028263,Realism,Jacob Maris
+rijks,3,50,20027560,Realism,Jacob Maris
+rijks,3,50,20027615,Realism,Jacob Maris
+rijks,3,50,20026283,Realism,Andreas Schelfhout
+rijks,3,50,200109446,Realism,Matthijs Maris
+rijks,3,50,20028140,Realism,Jozef Israëls
+rijks,3,50,20065879,Realism,Andreas Schelfhout
+rijks,3,50,20028469,Realism,Jozef Israëls
+rijks,3,50,20028266,Realism,Jacob Maris
+rijks,3,50,20026711,Realism,
+rijks,3,50,20027613,Realism,Narcisse Virgile Diaz de la Peña
+rijks,3,50,20029299,Realism,Barend Cornelis Koekkoek
+rijks,3,50,20026760,Realism,
+rijks,3,50,20026707,Realism,Johannes Bosboom
+rijks,3,50,200109456,Realism,Anton Mauve
+rijks,3,50,200107960,Rococo,anonymous
+rijks,3,50,20027080,Rococo,Coenraet Roepel
+rijks,3,50,20027416,Rococo,Jan Abel Wassenbergh
+rijks,3,50,20026158,Rococo,
+rijks,3,50,200109786,Rococo,
+rijks,3,50,200108393,Rococo,Isaac Walraven
+rijks,3,50,20027951,Rococo,anonymous
+rijks,3,50,20028355,Rococo,anonymous
+rijks,3,50,20027831,Rococo,Louis-Michel Dumesnil
+rijks,3,50,200108086,Rococo,Jean Baptiste Vanmour
+rijks,3,50,20028889,Rococo,anonymous
+rijks,3,50,20055829,Rococo,Daniël Bruyninx
+rijks,3,50,20015900,Rococo,Tibout Regters
+rijks,3,50,20015887,Rococo,Benjamin Samuel Bolomey
+rijks,3,50,20027081,Rococo,Coenraet Roepel
+rijks,3,50,20027610,Rococo,anonymous
+rijks,3,50,20028955,Rococo,anonymous
+rijks,3,50,20027394,Rococo,Willem Joseph Laquy
+rijks,3,50,20028986,Rococo,
+rijks,3,50,20027768,Rococo,Balthasar Denner
+rijks,3,50,200110570,Rococo,Jan Maurits Quinkhard
+rijks,3,50,20026606,Rococo,
+rijks,3,50,20028724,Rococo,
+rijks,3,50,20027807,Rococo,Willem Joseph Laquy
+rijks,3,50,200108089,Rococo,
+rijks,3,50,20027973,Rococo,Francesco Guardi
+rijks,3,50,200110481,Rococo,
+rijks,3,50,20028890,Rococo,anonymous
+rijks,3,50,200108041,Rococo,Jean Baptiste Vanmour
+rijks,3,50,200108031,Rococo,Jean Baptiste Vanmour
+rijks,3,50,20028644,Rococo,
+rijks,3,50,20027361,Rococo,Mattheus Verheyden
+rijks,3,50,20026620,Rococo,Nicolas Bertin
+rijks,3,50,200109815,Rococo,Giovanni Battista Tiepolo
+rijks,3,50,200109986,Rococo,anonymous
+rijks,3,50,200110477,Rococo,Louis Tocqué
+rijks,3,50,20015968,Rococo,
+rijks,3,50,200107863,Rococo,Jan Maurits Quinkhard
+rijks,3,50,200653393,Rococo,
+rijks,3,50,20027515,Rococo,
+rijks,3,50,20026006,Rococo,Jan Maurits Quinkhard
+rijks,3,50,200107916,Rococo,Jan Maurits Quinkhard
+rijks,3,50,20028514,Rococo,Jacob de Wit
+rijks,3,50,20026011,Rococo,Jan Maurits Quinkhard
+rijks,3,50,200108051,Rococo,Jean Baptiste Vanmour
+rijks,3,50,20027395,Rococo,Jacob Jan Nachenius
+rijks,3,50,2003361,Rococo,anoniem
+rijks,3,50,20015961,Rococo,
+rijks,3,50,20027282,Rococo,Friedrich Reclam
+rijks,3,50,20028481,Rococo,Jacobus Buys
+rijks,3,50,20028796,Romanticism,Jan Willem Pieneman
+rijks,3,50,20029032,Romanticism,Cornelis Springer; Kasparus Karsen
+rijks,3,50,20027376,Romanticism,Jan Willem Pieneman
+rijks,3,50,20027955,Romanticism,
+rijks,3,50,20029333,Romanticism,
+rijks,3,50,200108751,Romanticism,
+rijks,3,50,20027383,Romanticism,Jan Willem Pieneman
+rijks,3,50,200107874,Romanticism,Jan Willem Pieneman
+rijks,3,50,20028712,Romanticism,
+rijks,3,50,20029334,Romanticism,
+rijks,3,50,200110734,Romanticism,Jan Adam Kruseman
+rijks,3,50,20026027,Romanticism,Jan Willem Pieneman
+rijks,3,50,200412737,Romanticism,Jan Adam Kruseman
+rijks,3,50,20026028,Romanticism,Jan Willem Pieneman
+rijks,3,50,200108876,Romanticism,Eugène Delacroix
+rijks,3,50,20029314,Romanticism,Jan Adam Kruseman
+rijks,3,50,20027253,Romanticism,Charles Leickert
+rijks,3,50,20027427,Romanticism,Adolph Tidemand
+rijks,3,50,20028485,Romanticism,
+rijks,3,50,20026031,Romanticism,Jan Willem Pieneman
+rijks,3,50,20078354,Romanticism,
+rijks,3,50,20027275,Romanticism,Gustave Wappers
+rijks,3,50,20029312,Romanticism,Jan Adam Kruseman
+rijks,3,50,20027300,Romanticism,Petrus van Schendel
+rijks,3,50,20015905,Romanticism,Jan Willem Pieneman
+rijks,3,50,20091113,Romanticism,Raden Sarief Bastaman Saleh
+rijks,3,50,200110500,Romanticism,Jan Willem Pieneman
+rijks,3,50,20026030,Romanticism,Jan Willem Pieneman
+rijks,3,50,200108823,Romanticism,Jan Adam Kruseman
+rijks,3,50,200108752,Romanticism,Jan Willem Pieneman
+rijks,3,50,20026025,Romanticism,Jan Willem Pieneman
+rijks,3,50,20015916,Romanticism,Alexandre-Gabriel Decamps
+rijks,3,50,20027387,Romanticism,Jan Adam Kruseman
+rijks,3,50,20088825,Romanticism,Everhardus Koster
+rijks,3,50,20026029,Romanticism,Jan Willem Pieneman
+rijks,3,50,20027380,Romanticism,Jan Willem Pieneman
+rijks,3,50,20029035,Romanticism,Cornelis Springer
+rijks,3,50,20088821,Romanticism,

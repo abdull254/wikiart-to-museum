@@ -227,6 +227,11 @@ reports/      progress reports
 | `src/final_analysis.py` | Final statistics from the committed predictions, no GPU: table of record, painter-level CIs, equivalence and paired tests, label source, class-balanced rescoring, confusions, merged styles, confident errors, Rijksmuseum Mannerism, figures |
 | `results/final/` | Output of `src/final_analysis.py` (CSVs, `final_report.txt`, confusion-matrix and label-source figures) and the confident-error tally (`error_tally.csv`) |
 | `paper/` | Final paper: LaTeX source, bibliography, figures and PDF |
+| `slides/` | Presentation decks (Presentation 2, Oct 27, Oct 28, Nov 18 progress, final) and `video_script.md` for the recorded final presentation |
+| `results/grayaug/`, `results/colorjitter/` | Per-seed run folders (config, training history, metrics, predictions; grayscale run also normal/grayscale test predictions and ablations) plus summary, per-seed and per-style CSVs and reports. Model checkpoints are not included |
+| `results/rq2/` | RQ2 report, curve, `rq2_summary.csv` (all k, seeds and directions) and `fewshot_picks.csv` (which museum paintings were used as shots) |
+| `results/final_extras/` | CORAL report and `coral_results.csv` |
+| `notebooks/label_check.ipynb` | Optional label re-check tool for uncertain museum labels (not used for the reported results) |
 | `docs/rq1_results.md` | Full RQ1, ablation and probe results |
 | `docs/related_work_2024_2026.md` | Related work, 2024 to 2026 |
 | `docs/labeling_rules.md` | Numbered rules for museum style labels |

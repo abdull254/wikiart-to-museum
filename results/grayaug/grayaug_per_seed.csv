@@ -1,0 +1,61 @@
+set,metric,seed,baseline,grayaug,only_baseline_right,only_grayaug_right,p
+wikiart_test,balanced_accuracy,1,61.8238,62.0356,,,
+wikiart_test,balanced_accuracy,2,61.7979,61.4709,,,
+wikiart_test,balanced_accuracy,3,59.6081,61.1535,,,
+wikiart_test,macro_f1,1,59.6743,60.8879,,,
+wikiart_test,macro_f1,2,61.0004,59.2897,,,
+wikiart_test,macro_f1,3,58.4392,58.0141,,,
+wikiart_test,top1,1,61.4208,61.9134,,,
+wikiart_test,top1,2,61.7319,60.4874,,,
+wikiart_test,top1,3,60.4356,59.943,,,
+wikiart_test,mcnemar,1,,,364.0,383.0,0.5102
+wikiart_test,mcnemar,2,,,376.0,328.0,0.0764
+wikiart_test,mcnemar,3,,,409.0,390.0,0.5243
+met (unseen),balanced_accuracy,1,56.0001,59.9707,,,
+met (unseen),balanced_accuracy,2,59.6275,59.9319,,,
+met (unseen),balanced_accuracy,3,56.992,56.8215,,,
+met (unseen),macro_f1,1,54.2199,56.2831,,,
+met (unseen),macro_f1,2,58.0121,57.7406,,,
+met (unseen),macro_f1,3,54.7414,53.9507,,,
+met (unseen),top1,1,64.1587,64.5691,,,
+met (unseen),top1,2,66.4843,67.3051,,,
+met (unseen),top1,3,64.0219,62.7907,,,
+met (unseen),mcnemar,1,,,59.0,62.0,0.8558
+met (unseen),mcnemar,2,,,56.0,62.0,0.6455
+met (unseen),mcnemar,3,,,70.0,61.0,0.4847
+rijks (unseen),balanced_accuracy,1,58.0349,60.1213,,,
+rijks (unseen),balanced_accuracy,2,57.9908,61.7086,,,
+rijks (unseen),balanced_accuracy,3,58.6216,58.533,,,
+rijks (unseen),macro_f1,1,45.9911,45.9254,,,
+rijks (unseen),macro_f1,2,47.4094,47.6785,,,
+rijks (unseen),macro_f1,3,44.4519,46.1521,,,
+rijks (unseen),top1,1,63.3267,61.0888,,,
+rijks (unseen),top1,2,64.1951,64.9967,,,
+rijks (unseen),top1,3,56.9138,62.2244,,,
+rijks (unseen),mcnemar,1,,,318.0,251.0,0.0056
+rijks (unseen),mcnemar,2,,,270.0,294.0,0.3328
+rijks (unseen),mcnemar,3,,,223.0,382.0,0.0
+met (all),balanced_accuracy,1,60.3936,62.2254,,,
+met (all),balanced_accuracy,2,62.073,62.8665,,,
+met (all),balanced_accuracy,3,60.5575,60.8763,,,
+met (all),macro_f1,1,58.5178,59.1816,,,
+met (all),macro_f1,2,61.0144,60.8337,,,
+met (all),macro_f1,3,58.1553,57.5928,,,
+met (all),top1,1,65.8485,65.5283,,,
+met (all),top1,2,67.0224,67.8762,,,
+met (all),top1,3,64.1409,64.1409,,,
+met (all),mcnemar,1,,,77.0,74.0,0.8708
+met (all),mcnemar,2,,,66.0,74.0,0.5543
+met (all),mcnemar,3,,,85.0,85.0,1.0
+rijks (all),balanced_accuracy,1,57.8523,59.7233,,,
+rijks (all),balanced_accuracy,2,57.9045,61.3197,,,
+rijks (all),balanced_accuracy,3,58.3021,57.8064,,,
+rijks (all),macro_f1,1,46.3047,46.2982,,,
+rijks (all),macro_f1,2,47.7885,47.9521,,,
+rijks (all),macro_f1,3,44.7437,46.1827,,,
+rijks (all),top1,1,63.7451,61.6429,,,
+rijks (all),top1,2,64.6184,65.2329,,,
+rijks (all),top1,3,57.4062,62.4838,,,
+rijks (all),mcnemar,1,,,322.0,257.0,0.0078
+rijks (all),mcnemar,2,,,282.0,301.0,0.456
+rijks (all),mcnemar,3,,,232.0,389.0,0.0

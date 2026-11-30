@@ -1,0 +1,31 @@
+set,style,n,baseline,grayaug,diff
+wikiart_test,Baroque,583,59.5,53.6,-5.9
+wikiart_test,Mannerism (Late Renaissance),210,55.6,65.4,9.8
+wikiart_test,Northern Renaissance,221,76.6,76.2,-0.5
+wikiart_test,Realism,1298,75.7,77.1,1.5
+wikiart_test,Rococo,388,52.2,51.7,-0.5
+wikiart_test,Romanticism,1157,46.9,45.3,-1.6
+met (unseen),Baroque,298,65.9,65.4,-0.4
+met (unseen),Mannerism (Late Renaissance),48,61.1,64.6,3.5
+met (unseen),Northern Renaissance,164,88.6,86.6,-2.0
+met (unseen),Realism,71,46.9,50.7,3.8
+met (unseen),Rococo,119,50.4,49.6,-0.8
+met (unseen),Romanticism,31,32.3,36.6,4.3
+rijks (unseen),Baroque,2059,61.6,63.9,2.3
+rijks (unseen),Mannerism (Late Renaissance),66,40.9,46.5,5.6
+rijks (unseen),Northern Renaissance,102,72.5,70.3,-2.3
+rijks (unseen),Realism,266,77.8,80.5,2.6
+rijks (unseen),Rococo,466,53.6,49.1,-4.4
+rijks (unseen),Romanticism,35,42.9,50.5,7.6
+met (all),Baroque,376,67.6,67.5,-0.1
+met (all),Mannerism (Late Renaissance),59,65.0,68.4,3.4
+met (all),Northern Renaissance,180,88.7,86.9,-1.9
+met (all),Realism,104,53.5,55.4,1.9
+met (all),Rococo,165,52.9,52.9,0.0
+met (all),Romanticism,53,38.4,40.9,2.5
+rijks (all),Baroque,2124,62.2,64.5,2.2
+rijks (all),Mannerism (Late Renaissance),72,39.8,44.9,5.1
+rijks (all),Northern Renaissance,107,72.6,69.8,-2.8
+rijks (all),Realism,281,77.7,80.1,2.4
+rijks (all),Rococo,470,53.7,49.4,-4.3
+rijks (all),Romanticism,38,42.1,49.1,7.0

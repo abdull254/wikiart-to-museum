@@ -81,8 +81,7 @@ Unseen artists, top-1 balanced accuracy (%), painter-level 95% CI:
 - **Merged styles** (post hoc, next to the six-style results): [merged_styles.csv](results/final/merged_styles.csv); final ensemble 3 eras 92.1 / 87.0 / 90.9.
 - **Ensembles from saved predictions** (equal weights, nothing tuned; `python src/ensembles.py`, [results/ensembles/](results/ensembles/)): averaging the 3 ResNet-50 seeds gives 63.5 / 59.8 / 59.9 (WikiArt / Met / Rijks unseen; single seeds 61.1 / 57.5 / 58.2). ResNet-50 + CLIP + DINOv2 gives 71.6 / 69.2 / 68.5, i.e. +0.7 / +1.0 / +2.1 over the CLIP probe alone, none significant (painter-level paired bootstrap).
 - **Wikidata-only labels:** only 52 unseen-painter Met paintings (23 painters, 5 styles) and no Rijksmuseum paintings have a style taken directly from Wikidata, so this subset gives very wide intervals (CLIP probe 67.3 [44.5, 84.7]); see `results/ensembles/ensembles.csv`.
-- **CORAL:** [notebooks/coral.ipynb](notebooks/coral.ipynb) (with outputs; Part A of `notebooks/final_extras.ipynb` on its own, CPU); report in `results/final_extras/`.
-- **Grayscale-augmentation training:** [notebooks/grayaug.ipynb](notebooks/grayaug.ipynb) (with outputs); report in `results/grayaug/`.
+- **Training-time fixes and CORAL:** colour jitter, grayscale augmentation and CORAL do not close the gap; see the sections below.
 
 ### Stronger models (one run, Nov 18)
 
@@ -187,7 +186,8 @@ notebooks/    Colab notebooks
 docs/         results write-up, related work, code review, to-do list
 results/      result files behind every table, labels
 data/         split, labels, object IDs, overlap and near-duplicate lists, logs (no images)
-slides/       latest presentation deck
+paper/        final paper (LaTeX, figures, PDF)
+slides/       presentation decks and the video script
 reports/      progress reports
 ```
 
@@ -201,7 +201,6 @@ reports/      progress reports
 | `src/squash_museums.py` | 256 px squash and center-crop versions of museum images |
 | `src/pack_for_colab.py` | Pack `train.py`, `data/final/` and the images into `colab_data.zip` |
 | `src/precheck_handcheck.py` | Sort the hand check by agreement with WikiArt |
-| `src/check_gpu.py` | Quick PyTorch test on the Mac GPU (MPS) |
 | `src/label_museums.py` | Museum style labels from Wikidata and the date rule (with the date-fit fix) |
 | `src/prepare_dataset.py` | Builds the final splits, dedup, overlap removal, hand-check report |
 | `src/evaluate.py` | Test-time ablations: crop, colornorm, colorwhiten, down128/64, jpegmatch, jpeg50, gray; checkpoint sanity check |
@@ -214,37 +213,32 @@ reports/      progress reports
 | `notebooks/hand_check_colab.ipynb` | Hand check in Colab |
 | `notebooks/met_style_counts.ipynb` | Met style counts in Colab |
 | `notebooks/foundation_probes.ipynb` | CLIP and DINOv2 probes, CLIP zero-shot |
-| `notebooks/boost_accuracy.ipynb` | Accuracy boost: SigLIP, feature ensemble, CLIP fine-tune + WiSE-FT, TTA |
 | `notebooks/improve_accuracy.ipynb` | One-hour T4 run of the accuracy levers (SigLIP, feature ensemble, CLIP fine-tune, ensemble) with 6-style, 4-group and 3-era scores and painter-level bootstrap |
 | `docs/improving_accuracy.md` | Which levers can raise accuracy, the evidence, and the Nov 18 results (unseen-artist museums: ResNet 57-58 to 70-73 balanced accuracy with SigLIP / ensembles; files in `results/improve/`) |
-| `notebooks/more_levers.ipynb` | Remaining items of the improvement list (T4, about 1.5 h): 7-view test-time averaging for the CLIP and SigLIP probes, ResNet-50 with balanced sampling (`src/train.py --balanced-sampler`, 3 seeds), ensembles with SigLIP, Wikidata-only scores; results go to `wikiart_runs/more_levers/` |
 | `src/ensembles.py` | Seed ensemble and ResNet-50 + CLIP + DINOv2 ensemble from the committed predictions (no GPU), with Wikidata-only scores; output in `results/ensembles/` |
 | `notebooks/colorjitter.ipynb` | Colour-jitter test (with outputs): retrains the ResNet-50 baseline (3 seeds) with `ColorJitter(brightness=0.2, saturation=0.2)` on WikiArt training images only and compares it with the baseline (paired t-test, painter-level bootstrap, McNemar); report in `results/colorjitter/` |
 | `notebooks/coral.ipynb` | CORAL on frozen CLIP / DINOv2 / SigLIP features (with outputs; CPU, minutes); report in `results/final_extras/` |
 | `notebooks/grayaug.ipynb` | Grayscale-augmentation test (with outputs): retrains the ResNet-50 baseline (3 seeds) with `--grayscale-aug 0.2`, scores normal and grayscale test images, and compares accuracy and colour reliance with the baseline; report in `results/grayaug/` |
 | `notebooks/rq2_fewshot.ipynb` | RQ2 few-shot curve, both directions |
-| `notebooks/final_extras.ipynb` | CORAL on frozen CLIP / DINOv2 / SigLIP features (CPU, minutes) and grayscale-augmentation training, 3 seeds (T4, about 1 h) |
 | `src/final_analysis.py` | Final statistics from the committed predictions, no GPU: table of record, painter-level CIs, equivalence and paired tests, label source, class-balanced rescoring, confusions, merged styles, confident errors, Rijksmuseum Mannerism, figures |
 | `results/final/` | Output of `src/final_analysis.py` (CSVs, `final_report.txt`, confusion-matrix and label-source figures) and the confident-error tally (`error_tally.csv`) |
 | `paper/` | Final paper: LaTeX source, bibliography, figures and PDF |
-| `slides/` | Presentation decks (Presentation 2, Oct 27, Oct 28, Nov 18 progress, final) and `video_script.md` for the recorded final presentation |
-| `results/grayaug/`, `results/colorjitter/` | Per-seed run folders (config, training history, metrics, predictions; grayscale run also normal/grayscale test predictions and ablations) plus summary, per-seed and per-style CSVs and reports. Model checkpoints are not included |
-| `results/rq2/` | RQ2 report, curve, `rq2_summary.csv` (all k, seeds and directions) and `fewshot_picks.csv` (which museum paintings were used as shots) |
+| `slides/` | Presentation decks (Presentation 2, Oct 28, Nov 18 progress, final) and `video_script.md` for the recorded final presentation |
+| `results/grayaug/`, `results/colorjitter/` | Per-seed run folders (config, training history, metrics, predictions; the grayscale run also has grayscale-test predictions `preds_*_gray.csv` and ablations) plus summary, per-seed and per-style CSVs and reports. Model checkpoints are not included |
+| `results/rq2/` | RQ2 report, curve, test-set sizes and floors, `rq2_summary.csv` (all k, seeds and directions) and `fewshot_picks.csv` (which museum paintings were used as shots) |
 | `results/final_extras/` | CORAL report and `coral_results.csv` |
-| `notebooks/label_check.ipynb` | Optional label re-check tool for uncertain museum labels (not used for the reported results) |
 | `docs/rq1_results.md` | Full RQ1, ablation and probe results |
 | `docs/related_work_2024_2026.md` | Related work, 2024 to 2026 |
 | `docs/labeling_rules.md` | Numbered rules for museum style labels |
 | `docs/data_notes.md` | Sources, versions, style mapping, cleaning steps and thresholds |
 | `docs/settings.md` | Split, seeds, model, probe and RQ2 settings |
-| `docs/code_review.md`, `docs/todo.md` | Code review and the to-do list |
+| `docs/code_review.md` | Code review of the pipeline (Oct 26) |
 | `src/train.py` | ResNet-50 training and evaluation; writes config, history, metrics and predictions per run |
 | `src/stats.py` | Bootstrap intervals, museum-gap test, seen-artist boost, paired comparison |
 | `results/style_date_conflicts.csv` | Labels that conflicted with the painting's date |
 | `results/stats_summary.csv`, `stats_per_class.csv`, `stats_report.txt` | 3-seed ResNet-50 statistics (RQ1 table) |
 | `results/runs/resnet50_seed{1,2,3}/` | Config, training history, metrics, ablations and per-painting predictions |
 | `results/probes/` | CLIP and DINOv2 probe metrics, report and predictions |
-| `results/rq2/` | RQ2 few-shot report (all models, directions, k), test-set sizes and floors, curve |
 | `results/labels/` | Museum test labels with rules, hand-check record |
 | `data/final/wikiart_split.csv` | Artist-disjoint WikiArt split (train / val / test), SHA-256 starts `d5bb835c8cd9526a`, as in every run config |
 | `data/final/museum_table.csv` | All 6,909 museum paintings with label, rule and the reason each excluded one was dropped |
@@ -262,7 +256,7 @@ reports/      progress reports
 
 ### Which numbers are current
 
-Use the numbers in [docs/rq1_results.md](docs/rq1_results.md) (Oct 27-28). Presentation 2 showed unseen-artist Met 56.3 and Rijks 57.7. Those came from the old labels, before the date-fit fix and the B&W filter (Oct 26). After retraining all three seeds on the fixed labels, the numbers are Met 57.5 and Rijks 58.2.
+The final paper and [results/final/table_of_record.csv](results/final/table_of_record.csv) are authoritative. Presentation 2 showed unseen-artist Met 56.3 and Rijks 57.7; those came from the old labels, before the date-fit fix and the B&W filter (Oct 26). After retraining all three seeds on the fixed labels, the numbers are Met 57.5 and Rijks 58.2.
 
 ## Instructor checklist (repository contents)
 
@@ -274,7 +268,7 @@ Use the numbers in [docs/rq1_results.md](docs/rq1_results.md) (Oct 27-28). Prese
 | Met and Rijksmuseum object IDs with export dates | Done | `data/met/ids.txt`, `data/rijks/ids.txt`; all harvested on 2026-10-20 (logs in `data/*/harvest_log.json`, dates in [docs/data_notes.md](docs/data_notes.md)) |
 | Removed WikiArt-museum overlaps; near-duplicate list | Done | [data/final/museum_wikiart_overlap.csv](data/final/museum_wikiart_overlap.csv) (721), [data/final/wikiart_near_duplicates.csv](data/final/wikiart_near_duplicates.csv) (425); method in [docs/data_notes.md](docs/data_notes.md) section 5 |
 | Artist-disjoint split, seeds, model and probe settings | Done | [data/final/wikiart_split.csv](data/final/wikiart_split.csv) (hash `d5bb835c8cd9526a`, matches `results/runs/*/config.json`), [docs/settings.md](docs/settings.md) |
-| Result files behind every table, incl. `rq1_results.md` | Done for RQ1, ablations, probes and RQ2 | `results/stats_*`, `results/runs/resnet50_seed{1,2,3}/` (metrics, ablations, predictions), `results/probes/`, `results/rq2/` |
+| Result files behind every table, incl. `rq1_results.md` | Done | `results/final/` (table of record and all painter-level analyses), `results/stats_*`, `results/runs/resnet50_seed{1,2,3}/`, `results/probes/`, `results/improve/`, `results/ensembles/`, `results/colorjitter/`, `results/grayaug/`, `results/final_extras/` (CORAL), `results/rq2/` |
 | README with library versions and steps to reproduce | Done | Below. Training versions from the run configs; full Colab `pip freeze` in [requirements_colab.txt](requirements_colab.txt) |
 
 ## Reproducing the main tables
@@ -314,7 +308,7 @@ Use the numbers in [docs/rq1_results.md](docs/rq1_results.md) (Oct 27-28). Prese
 5. **Foundation-model table (Colab).** Run `notebooks/foundation_probes.ipynb`.
 6. **RQ2 curve (Colab).** Run `notebooks/rq2_fewshot.ipynb` after step 5 (it reuses the probe features). Output matches `results/rq2/rq2_report.txt`.
 7. **Final statistics (any computer, no GPU).** `pip install numpy pandas scipy matplotlib`, then `python src/final_analysis.py` from the repository root. Output matches `results/final/`.
-8. **CORAL and grayscale training (Colab).** Run `notebooks/final_extras.ipynb` (needs the feature files from step 5 and `colab_data.zip`).
+8. **Training-time fixes and CORAL (Colab).** `notebooks/colorjitter.ipynb` and `notebooks/grayaug.ipynb` (T4, about 1 h each) retrain the 3 seeds; `notebooks/coral.ipynb` (CPU, about 15 min) needs the feature files from step 5 and the SigLIP features from `notebooks/improve_accuracy.ipynb`.
 9. **Paper.** In `paper/`: `pdflatex main && bibtex main && pdflatex main && pdflatex main`.
 
 ## Ethics and licensing
@@ -338,6 +332,7 @@ This repository keeps everything needed to check and rebuild the work: all code 
 ## What is not in this repo
 
 - Images, datasets, caches and model checkpoints (`.pt`, `.zip`).
+- Feature files (`features_*.npz`) and the raw per-run RQ2 outputs (`.npz`); the RQ2 numbers are in `results/rq2/rq2_summary.csv`.
 - `data/final/wikiart_table.csv` (16 MB, full WikiArt table) and `data/final/hashes.json` (perceptual hashes); both are rebuilt by `src/prepare_dataset.py`.
 
 ## Status

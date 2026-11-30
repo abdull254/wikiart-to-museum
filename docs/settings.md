@@ -37,9 +37,9 @@ Everything below is fixed before museum data is scored. Museum sets are never us
 | CLIP zero-shot | Average of 3 prompts per style: "a painting in the style of {}.", "a {} painting.", "an artwork from the {} period." |
 | Runs | One each (deterministic) |
 
-## Accuracy boost (`notebooks/boost_accuracy.ipynb`)
+## Stronger models (`notebooks/improve_accuracy.ipynb`)
 
-SigLIP (`google/siglip-so400m-patch14-384`) probe, feature ensemble, partial CLIP fine-tune (8 blocks, 6 epochs, batch 32) with WiSE-FT weight averaging, test-time augmentation. Not yet run.
+SigLIP (`google/siglip-so400m-patch14-224`) probe, CLIP + DINOv2 + SigLIP feature ensemble, partial CLIP fine-tune (last 8 of 24 blocks, 4 epochs, batch 32) with WiSE-FT weight averaging, and a final ensemble chosen on WikiArt val. One run on Nov 18, 2026 (T4). Results: `results/improve/`.
 
 ## RQ2 few-shot (`notebooks/rq2_fewshot.ipynb`)
 
@@ -62,12 +62,12 @@ SigLIP (`google/siglip-so400m-patch14-384`) probe, feature ensemble, partial CLI
 - Class-balanced rescoring: museum paintings re-weighted to WikiArt test's style proportions.
 - ECE: 15 equal-width confidence bins.
 
-## CORAL (`notebooks/final_extras.ipynb`)
+## CORAL (`notebooks/coral.ipynb`)
 
 - Frozen CLIP, DINOv2 and SigLIP features, L2-normalized and standardized on WikiArt train.
 - WikiArt train features whitened with their covariance (+ identity) and re-colored with the target museum's covariance (+ identity), re-centered on the museum mean; target = all that museum's test images, no labels.
 - Logistic regression with the same C as without adaptation (chosen on WikiArt val).
 
-## Grayscale-augmentation training (`notebooks/final_extras.ipynb`)
+## Grayscale-augmentation training (`notebooks/grayaug.ipynb`)
 
 - `src/train.py --grayscale-aug 0.2`, otherwise identical to the baseline; seeds 1-3; scored with `src/evaluate.py --variants base gray`.

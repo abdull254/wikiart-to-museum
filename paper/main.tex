@@ -11,8 +11,7 @@
 \usepackage{cite}
 
 % ---------------------------------------------------------------------------
-% Results that come from notebooks/final_extras.ipynb (CORAL).
-% Replace "--" with the numbers in wikiart_runs/final_extras/coral_report.txt.
+% CORAL numbers: notebooks/coral.ipynb, results/final_extras/coral_report.txt.
 % Grayscale-augmentation numbers: notebooks/grayaug.ipynb, results/grayaug/grayaug_report.txt.
 \newcommand{\pend}{--}
 % ---------------------------------------------------------------------------
@@ -243,24 +242,24 @@ DINOv2 & Met & 62.3 & 64.0 & 61.5 & 60.4 & 57.1 & 59.0 \\
 
 \textbf{Digitization ablations} (ResNet-50, 3 seeds, test-time changes). Matching each museum's color statistics to WikiArt's changes unseen-artist accuracy by $-$0.1 (Met) and +0.3 (Rijksmuseum); re-saving at WikiArt's JPEG quality changes it by 0.0 and +0.1. A center crop helps the Met by +2.5 $\pm$ 2.5 (noisy) and does nothing at the Rijksmuseum. Degradations hurt WikiArt about as much as the museums or more: grayscale $-$8.9 on WikiArt vs $-$6.2 and $-$3.9; JPEG quality 50 $-$7.4 vs $-$3.7 and $-$2.3; 128\,px $-$5.6 vs $-$6.4 and $-$4.6. So museum scans are not more fragile, there is little gap for a fix to close, and the model relies on color. Because WikiArt is only available at 256\,px and museum images were resized to match, \emph{this design cannot test whether higher resolution would help}.
 
-\textbf{Training-time color changes.} Color jitter during training (brightness and saturation $\pm$20\%, 3 seeds) gives +2.7 at the Met [0.0, 5.0] and +1.2 at the Rijksmuseum [$-$0.6, 3.7], but top-1 accuracy falls by 2--3 points and none of the seed-level t-tests is significant ($p \ge 0.15$). It trades styles rather than improving recognition: Mannerism recall rises 14--18 points while Baroque falls 5--10. Grayscale augmentation (each training image turned gray with $p = 0.2$, 3 seeds) changes balanced accuracy by +0.5 on WikiArt [$-$1.5, 2.1], +1.4 at the Met [$-$1.3, 3.2] and +1.9 at the Rijksmuseum [$-$0.1, 4.6], with top-1 accuracy unchanged ($-$0.4 to +1.3) and no significant seed-level t-test ($p \ge 0.23$). It does make the model less dependent on color: color reliance (normal minus grayscale test images) falls from 8.9 to 1.2 points on WikiArt (paired t-test over seeds $p = 0.03$) and from 6.2 to 2.7 at the Met ($p = 0.26$), but not at the Rijksmuseum (4.7 against 3.9). So the network can learn to do without color at no cost, but this barely moves museum accuracy, which again suggests that color is not what separates museum scans from WikiArt.
+\textbf{Training-time color changes.} Color jitter during training (brightness and saturation $\pm$20\%, 3 seeds) gives +2.7 at the Met [0.0, 5.0] and +1.2 at the Rijksmuseum [$-$0.6, 3.7], but top-1 accuracy falls by 2--3 points and none of the seed-level t-tests is significant ($p \ge 0.15$). It trades styles rather than improving recognition: Mannerism recall rises 14--18 points while Baroque falls 5--10. Grayscale augmentation (each training image turned gray with $p = 0.2$, 3 seeds) changes balanced accuracy by +0.5 on WikiArt [$-$1.5, 2.1], +1.4 at the Met [$-$1.3, 3.2] and +1.9 at the Rijksmuseum [$-$0.1, 4.6], with top-1 accuracy unchanged ($-$0.4 to +1.3) and no significant seed-level t-test ($p \ge 0.23$). It does make the model less dependent on color: color reliance (normal minus grayscale test images) falls from 8.9 to 1.2 points on WikiArt (paired t-test over seeds $p = 0.03$) and from 6.2 to 2.7 at the Met ($p = 0.26$), but not at the Rijksmuseum (4.7 against 3.9). So the network can do without color at no cost, but museum accuracy barely moves: color is not what separates museum scans from WikiArt.
 
-\textbf{CORAL.} Aligning feature covariances (Table~\ref{tab:coral}) changes unseen-artist balanced accuracy by \pend\ to \pend\ points. Compared with the individual fixes above, \pend.
+\textbf{CORAL.} Aligning feature covariances (Table~\ref{tab:coral}) changes unseen-artist balanced accuracy by $-$19.9 to $-$6.3 points: a significant loss for every model at both museums ($p \le 0.001$). Predictions move toward Realism and Romanticism and Baroque recall falls by 33--60 points: the museums' style mix differs from WikiArt's (the Rijksmuseum is 69\% Baroque), so matching their feature statistics also pulls the classifier toward that mix, a known failure of feature alignment under label shift~\cite{lipton2018}. Unlike the fixes above, which move accuracy by at most 3 points, CORAL clearly hurts: there is little image shift to correct.
 
 \begin{table}[t]
 \centering
-\caption{CORAL on frozen features (unseen artists, balanced accuracy, painter-level paired bootstrap).}
+\caption{CORAL on frozen features (unseen artists, balanced accuracy, painter-level paired bootstrap). SigLIP probe refit as for CLIP/DINOv2.}
 \label{tab:coral}
 \begin{tabular}{llrrc}
 \toprule
 Model & Museum & No adapt. & CORAL & Gain [95\% CI] \\
 \midrule
-CLIP & Met & \pend & \pend & \pend \\
- & Rijks & \pend & \pend & \pend \\
-DINOv2 & Met & \pend & \pend & \pend \\
- & Rijks & \pend & \pend & \pend \\
-SigLIP & Met & \pend & \pend & \pend \\
- & Rijks & \pend & \pend & \pend \\
+CLIP & Met & 68.2 & 49.5 & $-$18.7 [$-$28.3, $-$12.4] \\
+ & Rijks & 66.4 & 57.6 & $-$8.8 [$-$12.7, $-$6.2] \\
+DINOv2 & Met & 61.1 & 41.2 & $-$19.9 [$-$24.8, $-$15.6] \\
+ & Rijks & 57.3 & 48.8 & $-$8.5 [$-$12.0, $-$4.3] \\
+SigLIP & Met & 72.0 & 63.3 & $-$8.7 [$-$16.4, $-$3.6] \\
+ & Rijks & 71.2 & 64.9 & $-$6.3 [$-$9.9, $-$3.3] \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -303,7 +302,7 @@ Fig.~\ref{fig:rq2} and Table~\ref{tab:rq2} answer RQ2: a few labeled paintings f
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.9\textwidth]{figures/confusion_matrices.png}
+\includegraphics[width=0.78\textwidth]{figures/confusion_matrices.png}
 \caption{Row-normalized confusion matrices (\% of each true style). Top: ResNet-50 (3 seeds). Bottom: CLIP probe. Museums: unseen artists.}
 \label{fig:confusion}
 \end{figure*}

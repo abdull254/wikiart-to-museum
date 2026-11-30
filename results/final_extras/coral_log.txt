@@ -1,0 +1,9 @@
+clip: C = 0.1 (WikiArt val bal acc 65.4)
+  met   unseen n=731: no adaptation 68.2  CORAL 49.5  gain -18.7 [-28.3, -12.4] p = 0.000
+  rijks unseen n=2994: no adaptation 66.4  CORAL 57.6  gain -8.8 [-12.7, -6.2] p = 0.000
+dinov2: C = 0.003 (WikiArt val bal acc 55.5)
+  met   unseen n=731: no adaptation 61.1  CORAL 41.2  gain -19.9 [-24.8, -15.6] p = 0.000
+  rijks unseen n=2994: no adaptation 57.3  CORAL 48.8  gain -8.5 [-12.0, -4.3] p = 0.001
+siglip: C = 0.003 (WikiArt val bal acc 67.6)
+  met   unseen n=731: no adaptation 72.0  CORAL 63.3  gain -8.7 [-16.4, -3.6] p = 0.000
+  rijks unseen n=2994: no adaptation 71.2  CORAL 64.9  gain -6.3 [-9.9, -3.3] p = 0.000

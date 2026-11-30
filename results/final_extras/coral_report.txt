@@ -1,0 +1,18 @@
+CORAL on frozen features (Sun et al. 2016). Museum = unseen-artist paintings. Balanced accuracy in %.
+gain = CORAL minus no adaptation; painter-level paired bootstrap 95% CI (2,000).
+
+ model museum    n   C  bal_no_adapt  bal_coral   gain  ci_low  ci_high   p  f1_no_adapt  f1_coral  top1_no_adapt  top1_coral
+  clip    met  731 0.1         68.18      49.46 -18.72  -28.26   -12.37 0.0        64.78     41.74          71.55       42.68
+  clip  rijks 2994 0.1         66.44      57.63  -8.81  -12.67    -6.20 0.0        55.48     34.64          73.68       34.10
+dinov2    met  731 0.0         61.07      41.17 -19.90  -24.85   -15.56 0.0        57.13     33.42          64.02       34.34
+dinov2  rijks 2994 0.0         57.33      48.81  -8.52  -11.97    -4.28 0.0        45.58     32.50          62.36       31.63
+siglip    met  731 0.0         71.97      63.31  -8.66  -16.37    -3.58 0.0        72.64     56.27          81.53       57.59
+siglip  rijks 2994 0.0         71.20      64.94  -6.27   -9.93    -3.27 0.0        64.57     41.77          82.77       40.28
+
+Recall per style (no adaptation -> CORAL):
+  clip    met   Baroque 73->40  Mannerism 75->46  Northern 85->41  Realism 72->80  Rococo 52->22  Romantici 52->68
+  clip    rijks Baroque 78->25  Mannerism 35->35  Northern 73->75  Realism 88->91  Rococo 51->28  Romantici 74->91
+  dinov2  met   Baroque 63->29  Mannerism 50->23  Northern 86->36  Realism 68->77  Rococo 42->18  Romantici 58->65
+  dinov2  rijks Baroque 65->24  Mannerism 35->27  Northern 74->70  Realism 80->89  Rococo 45->23  Romantici 46->60
+  siglip  met   Baroque 92->51  Mannerism 71->60  Northern 96->70  Realism 63->77  Rococo 58->37  Romantici 52->84
+  siglip  rijks Baroque 92->32  Mannerism 24->55  Northern 83->82  Realism 83->88  Rococo 50->36  Romantici 94->97

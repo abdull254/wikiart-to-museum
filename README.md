@@ -38,7 +38,7 @@ The images are not in this repository (see [Ethics and licensing](#ethics-and-li
 | Rijksmuseum Data Services (Search API + IIIF) | https://data.rijksmuseum.nl/ | Paintings collection (`SK-` object numbers) | [data/rijks/ids.txt](data/rijks/ids.txt), [data/rijks/harvest_log.json](data/rijks/harvest_log.json) |
 | Wikidata (movement labels, P135) | https://www.wikidata.org/ | Artwork and painter movements for the museum labels | [data/labels/museum_labels.csv](data/labels/museum_labels.csv) (label, rule and source for all 6,909 museum paintings) |
 
-Both museums were harvested on 2026-10-20. Final museum test sets: [data/final/museum_test.csv](data/final/museum_test.csv) (Met 937, Rijksmuseum 3,092). Removed overlaps: [data/final/museum_wikiart_overlap.csv](data/final/museum_wikiart_overlap.csv); WikiArt near-duplicates: [data/final/wikiart_near_duplicates.csv](data/final/wikiart_near_duplicates.csv).
+Final museum test sets: [data/final/museum_test.csv](data/final/museum_test.csv) (Met 937, Rijksmuseum 3,092). Removed overlaps: [data/final/museum_wikiart_overlap.csv](data/final/museum_wikiart_overlap.csv); WikiArt near-duplicates: [data/final/wikiart_near_duplicates.csv](data/final/wikiart_near_duplicates.csv).
 
 ## Data
 
@@ -48,18 +48,18 @@ Both museums were harvested on 2026-10-20. Final museum test sets: [data/final/m
 | The Met | Met Collection API, European Paintings and Robert Lehman Collection, public domain | Test |
 | Rijksmuseum | Rijksmuseum Search API, paintings (`SK-` numbers), IIIF images | Test |
 
-- **Paintings only.** Non-paintings, black-and-white images (including 103 B&W museum images removed on Oct 26) and near-duplicates (perceptual hash) are removed.
+- **Paintings only.** Non-paintings, black-and-white images (including 103 B&W museum images) and near-duplicates (perceptual hash) are removed.
 - **Artist-disjoint split.** WikiArt train / val / test = 18,501 / 3,786 / 3,857, with no artist in more than one split.
-- **No overlap.** Museum paintings that also appear in WikiArt were removed (443 Met, 278 Rijks in the final Oct 26 run; list in `data/final/museum_wikiart_overlap.csv`).
+- **No overlap.** Museum paintings that also appear in WikiArt were removed (443 Met, 278 Rijks in the final run; list in `data/final/museum_wikiart_overlap.csv`).
 - **Six shared styles:** Northern Renaissance, Mannerism, Baroque, Rococo, Romanticism, Realism.
-- **Museum labels** come from Wikidata movements (P135), the painter's movement and a date rule. Since Oct 26 a movement that does not fit the painting's date is dropped. A blind human hand check found 92 of 92 decided labels correct (8 unsure).
+- **Museum labels** come from Wikidata movements (P135), the painter's movement and a date rule. A movement that does not fit the painting's date is dropped. A blind human hand check found 92 of 92 decided labels correct (8 unsure).
 - **Test sets:** Met 937 paintings, Rijksmuseum 3,092.
 
 ## Results
 
-**Table of record (final, Nov 19):** [results/final/table_of_record.csv](results/final/table_of_record.csv), recomputed by `python src/final_analysis.py` from the committed prediction files. It uses a **painter-level bootstrap** (painters, not paintings, are resampled), so its intervals are wider than the older painting-level intervals in the sections below; the point estimates are the same. All final analyses are in [results/final/final_report.txt](results/final/final_report.txt).
+**Table of record (final):** [results/final/table_of_record.csv](results/final/table_of_record.csv), recomputed by `python src/final_analysis.py` from the committed prediction files. It uses a **painter-level bootstrap** (painters, not paintings, are resampled), so its intervals are wider than the older painting-level intervals in the sections below; the point estimates are the same. All final analyses are in [results/final/final_report.txt](results/final/final_report.txt).
 
-### Final analyses (painter-level statistics, Nov 19)
+### Final analyses (painter-level statistics)
 
 Unseen artists, top-1 balanced accuracy (%), painter-level 95% CI:
 
@@ -83,7 +83,7 @@ Unseen artists, top-1 balanced accuracy (%), painter-level 95% CI:
 - **Wikidata-only labels:** only 52 unseen-painter Met paintings (23 painters, 5 styles) and no Rijksmuseum paintings have a style taken directly from Wikidata, so this subset gives very wide intervals (CLIP probe 67.3 [44.5, 84.7]); see `results/ensembles/ensembles.csv`.
 - **Training-time fixes and CORAL:** colour jitter, grayscale augmentation and CORAL do not close the gap; see the sections below.
 
-### Stronger models (one run, Nov 18)
+### Stronger models (one run)
 
 Unseen artists, balanced accuracy (%), chosen on WikiArt val only ([results/improve/](results/improve/)):
 
@@ -97,7 +97,7 @@ The older sections below keep the numbers as first reported, with painting-level
 
 All numbers are **balanced accuracy (%)**. Chance is 16.7%. Museum columns use **unseen artists** (painters not in WikiArt training), the fair test for RQ1.
 
-### RQ1: ResNet-50 baseline (3 seeds, fixed labels, Oct 27; painting-level CIs)
+### RQ1: ResNet-50 baseline (3 seeds, fixed labels; painting-level CIs)
 
 | Test set | Balanced acc. [95% CI] | Macro-F1 |
 |---|---:|---:|
@@ -113,7 +113,7 @@ All numbers are **balanced accuracy (%)**. Chance is 16.7%. Museum columns use *
 
 No digitization fix closes the gap. Matching color (`colornorm`) or JPEG quality (`jpegmatch`) changes results by less than 0.3 points. Center crop helps the Met by +2.5 (noisy). Grayscale costs 4 to 9 points everywhere, so color carries style information. Museum images are no more fragile than WikiArt. Full table: [docs/rq1_results.md](docs/rq1_results.md).
 
-### Colour-jitter training (3 seeds, Nov 18)
+### Colour-jitter training (3 seeds)
 
 ResNet-50 retrained with `ColorJitter(brightness=0.2, saturation=0.2)` on WikiArt training images only; everything else as the baseline. Mean of 3 seeds, difference vs baseline with a painter-level paired bootstrap 95% CI.
 
@@ -126,7 +126,7 @@ ResNet-50 retrained with `ColorJitter(brightness=0.2, saturation=0.2)` on WikiAr
 - A small, borderline balanced-accuracy gain at the Met only; none of the paired t-tests over seeds is significant (p >= 0.15), and top-1 accuracy and Rijks macro-F1 (-1.3) go down.
 - The gain is a trade between styles, not better recognition overall: Mannerism recall rises by 14 to 18 points while Baroque (-5 to -10) and Northern Renaissance (-6 to -9) fall. Full report: [results/colorjitter/colorjitter_report.txt](results/colorjitter/colorjitter_report.txt).
 
-### Grayscale-augmentation training (3 seeds, Nov 29)
+### Grayscale-augmentation training (3 seeds)
 
 ResNet-50 retrained with `RandomGrayscale(p=0.2)` on WikiArt training images only (`src/train.py --grayscale-aug 0.2`); everything else as the baseline. Mean of 3 seeds, difference vs baseline with a painter-level paired bootstrap 95% CI. Colour reliance = balanced accuracy on normal minus grayscale test images.
 
@@ -139,7 +139,7 @@ ResNet-50 retrained with `RandomGrayscale(p=0.2)` on WikiArt training images onl
 - The model learns to work without colour (on WikiArt grayscale images now cost 1.2 points instead of 8.9) at no cost in accuracy, but museum accuracy moves by only 1 to 2 points and no test is significant (seed-level t-tests p >= 0.23). Colour is not what separates museum scans from WikiArt.
 - Full report: [results/grayaug/grayaug_report.txt](results/grayaug/grayaug_report.txt); notebook with outputs: [notebooks/grayaug.ipynb](notebooks/grayaug.ipynb).
 
-### CORAL domain adaptation (frozen features, Nov 29)
+### CORAL domain adaptation (frozen features)
 
 WikiArt training features whitened and re-coloured with each museum's (unlabelled) feature covariance (Sun et al., 2016), then the same linear probe refit. Unseen artists, balanced accuracy, painter-level paired bootstrap 95% CI.
 
@@ -155,7 +155,7 @@ WikiArt training features whitened and re-coloured with each museum's (unlabelle
 - CORAL makes every model significantly worse (p <= 0.001). Predictions shift toward Realism and Romanticism and Baroque recall falls by 33 to 60 points: the museums' style mix differs from WikiArt's, so aligning to their feature statistics also aligns to their label mix. There is little image shift to correct.
 - Full report: [results/final_extras/coral_report.txt](results/final_extras/coral_report.txt); notebook with outputs: [notebooks/coral.ipynb](notebooks/coral.ipynb).
 
-### Foundation models (frozen features + linear probe, Oct 28)
+### Foundation models (frozen features + linear probe)
 
 | Model | WikiArt | Met unseen | Rijks unseen |
 |---|---:|---:|---:|
@@ -168,7 +168,7 @@ CLIP is best by about 10 points, but it may have seen these famous paintings dur
 
 ### RQ2: few-shot
 
-Run on Nov 17, 2026 ([notebooks/rq2_fewshot.ipynb](notebooks/rq2_fewshot.ipynb), with outputs). Fixed test sets: painters absent from WikiArt train and from the source museum (Met → Rijks n = 2,279; Rijks → Met n = 424). Balanced accuracy (%), mean of 3 seeds (probes at k = 0: one deterministic run); gain = k = 50 minus k = 0, paired bootstrap.
+Run in [notebooks/rq2_fewshot.ipynb](notebooks/rq2_fewshot.ipynb) (with outputs). Fixed test sets: painters absent from WikiArt train and from the source museum (Met → Rijks n = 2,279; Rijks → Met n = 424). Balanced accuracy (%), mean of 3 seeds (probes at k = 0: one deterministic run); gain = k = 50 minus k = 0, paired bootstrap.
 
 | Model | Met → Rijks, k = 0 | k = 50 | gain [95% CI] | Rijks → Met, k = 0 | k = 50 | gain [95% CI] |
 |---|---:|---:|---:|---:|---:|---:|
@@ -214,7 +214,7 @@ reports/      progress reports
 | `notebooks/met_style_counts.ipynb` | Met style counts in Colab |
 | `notebooks/foundation_probes.ipynb` | CLIP and DINOv2 probes, CLIP zero-shot |
 | `notebooks/improve_accuracy.ipynb` | One-hour T4 run of the accuracy levers (SigLIP, feature ensemble, CLIP fine-tune, ensemble) with 6-style, 4-group and 3-era scores and painter-level bootstrap |
-| `docs/improving_accuracy.md` | Which levers can raise accuracy, the evidence, and the Nov 18 results (unseen-artist museums: ResNet 57-58 to 70-73 balanced accuracy with SigLIP / ensembles; files in `results/improve/`) |
+| `docs/improving_accuracy.md` | Which levers can raise accuracy, the evidence, and the results (unseen-artist museums: ResNet 57-58 to 70-73 balanced accuracy with SigLIP / ensembles; files in `results/improve/`) |
 | `src/ensembles.py` | Seed ensemble and ResNet-50 + CLIP + DINOv2 ensemble from the committed predictions (no GPU), with Wikidata-only scores; output in `results/ensembles/` |
 | `notebooks/colorjitter.ipynb` | Colour-jitter test (with outputs): retrains the ResNet-50 baseline (3 seeds) with `ColorJitter(brightness=0.2, saturation=0.2)` on WikiArt training images only and compares it with the baseline (paired t-test, painter-level bootstrap, McNemar); report in `results/colorjitter/` |
 | `notebooks/coral.ipynb` | CORAL on frozen CLIP / DINOv2 / SigLIP features (with outputs; CPU, minutes); report in `results/final_extras/` |
@@ -223,7 +223,7 @@ reports/      progress reports
 | `src/final_analysis.py` | Final statistics from the committed predictions, no GPU: table of record, painter-level CIs, equivalence and paired tests, label source, class-balanced rescoring, confusions, merged styles, confident errors, Rijksmuseum Mannerism, figures |
 | `results/final/` | Output of `src/final_analysis.py` (CSVs, `final_report.txt`, confusion-matrix and label-source figures) and the confident-error tally (`error_tally.csv`) |
 | `paper/` | Final paper: LaTeX source, bibliography, figures and PDF |
-| `slides/` | Presentation decks (Presentation 2, Oct 28, Nov 18 progress, final) and `video_script.md` for the recorded final presentation |
+| `slides/` | Presentation decks (Presentation 2, progress, final) and `video_script.md` for the recorded final presentation |
 | `results/grayaug/`, `results/colorjitter/` | Per-seed run folders (config, training history, metrics, predictions; the grayscale run also has grayscale-test predictions `preds_*_gray.csv` and ablations) plus summary, per-seed and per-style CSVs and reports. Model checkpoints are not included |
 | `results/rq2/` | RQ2 report, curve, test-set sizes and floors, `rq2_summary.csv` (all k, seeds and directions) and `fewshot_picks.csv` (which museum paintings were used as shots) |
 | `results/final_extras/` | CORAL report and `coral_results.csv` |
@@ -232,7 +232,7 @@ reports/      progress reports
 | `docs/labeling_rules.md` | Numbered rules for museum style labels |
 | `docs/data_notes.md` | Sources, versions, style mapping, cleaning steps and thresholds |
 | `docs/settings.md` | Split, seeds, model, probe and RQ2 settings |
-| `docs/code_review.md` | Code review of the pipeline (Oct 26) |
+| `docs/code_review.md` | Code review of the pipeline |
 | `src/train.py` | ResNet-50 training and evaluation; writes config, history, metrics and predictions per run |
 | `src/stats.py` | Bootstrap intervals, museum-gap test, seen-artist boost, paired comparison |
 | `results/style_date_conflicts.csv` | Labels that conflicted with the painting's date |
@@ -256,7 +256,7 @@ reports/      progress reports
 
 ### Which numbers are current
 
-The final paper and [results/final/table_of_record.csv](results/final/table_of_record.csv) are authoritative. Presentation 2 showed unseen-artist Met 56.3 and Rijks 57.7; those came from the old labels, before the date-fit fix and the B&W filter (Oct 26). After retraining all three seeds on the fixed labels, the numbers are Met 57.5 and Rijks 58.2.
+The final paper and [results/final/table_of_record.csv](results/final/table_of_record.csv) are authoritative. Presentation 2 showed unseen-artist Met 56.3 and Rijks 57.7; those came from the old labels, before the date-fit fix and the B&W filter. After retraining all three seeds on the fixed labels, the numbers are Met 57.5 and Rijks 58.2.
 
 ## Instructor checklist (repository contents)
 
@@ -265,7 +265,7 @@ The final paper and [results/final/table_of_record.csv](results/final/table_of_r
 | All code and notebooks, including RQ2 | Done | `src/` (harvest, labeling, dataset, training, evaluation, statistics), `notebooks/` (RQ2 in `notebooks/rq2_fewshot.ipynb`). See the pipeline below |
 | `labeling_rules.md` | Done | [docs/labeling_rules.md](docs/labeling_rules.md); rule counts in [results/labels/README.md](results/labels/README.md) |
 | Label and rule for every museum painting | Done | [data/labels/museum_labels.csv](data/labels/museum_labels.csv) (all 6,909), test sets in [results/labels/museum_test_labels.csv](results/labels/museum_test_labels.csv) (Met 937, Rijks 3,092) |
-| Met and Rijksmuseum object IDs with export dates | Done | `data/met/ids.txt`, `data/rijks/ids.txt`; all harvested on 2026-10-20 (logs in `data/*/harvest_log.json`, dates in [docs/data_notes.md](docs/data_notes.md)) |
+| Met and Rijksmuseum object IDs with export dates | Done | `data/met/ids.txt`, `data/rijks/ids.txt` (logs in `data/*/harvest_log.json`, details in [docs/data_notes.md](docs/data_notes.md)) |
 | Removed WikiArt-museum overlaps; near-duplicate list | Done | [data/final/museum_wikiart_overlap.csv](data/final/museum_wikiart_overlap.csv) (721), [data/final/wikiart_near_duplicates.csv](data/final/wikiart_near_duplicates.csv) (425); method in [docs/data_notes.md](docs/data_notes.md) section 5 |
 | Artist-disjoint split, seeds, model and probe settings | Done | [data/final/wikiart_split.csv](data/final/wikiart_split.csv) (hash `d5bb835c8cd9526a`, matches `results/runs/*/config.json`), [docs/settings.md](docs/settings.md) |
 | Result files behind every table, incl. `rq1_results.md` | Done | `results/final/` (table of record and all painter-level analyses), `results/stats_*`, `results/runs/resnet50_seed{1,2,3}/`, `results/probes/`, `results/improve/`, `results/ensembles/`, `results/colorjitter/`, `results/grayaug/`, `results/final_extras/` (CORAL), `results/rq2/` |
@@ -275,7 +275,7 @@ The final paper and [results/final/table_of_record.csv](results/final/table_of_r
 
 **Versions used for the training runs** (authoritative, recorded in every `results/runs/*/config.json`): Python 3.13.16, PyTorch 2.11.0+cu130 (Colab, CUDA GPU).
 
-**Current Colab environment** ([requirements_colab.txt](requirements_colab.txt), full `pip freeze` taken Nov 16 on a CPU runtime). This is a newer runtime than the training runs (it has torch 2.14.1+cpu), so use it for the other library versions, not for PyTorch. Key libraries in it:
+**Current Colab environment** ([requirements_colab.txt](requirements_colab.txt), full `pip freeze` taken on a CPU runtime). This is a newer runtime than the training runs (it has torch 2.14.1+cpu), so use it for the other library versions, not for PyTorch. Key libraries in it:
 
 | Library | Version |
 |---|---|
@@ -320,7 +320,7 @@ The final paper and [results/final/table_of_record.csv](results/final/table_of_r
 
 ## Why Google Drive is still used
 
-The project started on Google Drive because the training runs in Google Colab, and Colab reads its data from Drive. The code and results moved to GitHub on Nov 16, at the instructor's request. Drive still holds the files that cannot or should not go on GitHub:
+The project started on Google Drive because the training runs in Google Colab, and Colab reads its data from Drive. The code and results moved to GitHub at the instructor's request. Drive still holds the files that cannot or should not go on GitHub:
 
 - **Images.** `colab_data.zip` (about 784 MB) holds the WikiArt and museum images at 256 px. WikiArt images are for non-commercial research only and may not be shared publicly, so they are kept out of this public repo (see `.gitignore`).
 - **Trained models.** Each ResNet-50 checkpoint (`best.pt`, about 94 MB per seed) is too large for a normal Git repository.
@@ -341,7 +341,7 @@ Done: RQ1 (3 seeds, painter-level statistics, equivalence and paired tests, labe
 
 ## Limitations
 
-- Museum images are professional digitizations, not gallery photos. No in-gallery set is used (decided Nov 16), so results do not cover visitor photos; that is a threat to external validity and future work (see [docs/data_notes.md](docs/data_notes.md) section 3).
+- Museum images are professional digitizations, not gallery photos. No in-gallery set is used, so results do not cover visitor photos; that is a threat to external validity and future work (see [docs/data_notes.md](docs/data_notes.md) section 3).
 - Labels come from Wikidata and date rules.
 - Romanticism and Mannerism have few museum examples.
 - Only two Western museums.

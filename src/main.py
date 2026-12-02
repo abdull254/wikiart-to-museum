@@ -1,5 +1,5 @@
 """
-Harvest Rijksmuseum paintings (metadata + images) for the WikiArt museum-photo project.
+Harvest Rijksmuseum paintings (metadata + images) for the WikiArt museum-digitization project.
 
 Steps
   ids     - page through the Search API (type=painting, imageAvailable=true) -> data/rijks/ids.txt

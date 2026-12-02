@@ -17,7 +17,7 @@ Tip: Zoom or the Mac's QuickTime (File → New Screen Recording) also work if Po
 
 ### Slide 1: Title (0:30)
 
-My project asks whether an art-style classifier trained on WikiArt still works on museum images. I tested it on the Metropolitan Museum of Art and the Rijksmuseum. The idea and its two-question framing come from my classmates Mashfika Jahan and Yisihaq Yemiu, used with their agreement. On the right is the same Manet painting in both datasets, which is why I removed every painting that appears in both.
+My project asks whether an art-style classifier trained on WikiArt still works on museum digitizations. I tested it on the Metropolitan Museum of Art and the Rijksmuseum. The idea and its two-question framing come from my classmates Mashfika Jahan and Yisihaq Yemiu, used with their agreement. On the right is the same Manet painting in both datasets, which is why I removed every painting that appears in both.
 
 ### Slide 2: A small museum gap, and a big artist effect (1:00)
 

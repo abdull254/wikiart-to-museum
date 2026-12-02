@@ -35,7 +35,7 @@ Most published WikiArt results use the 27-style set (as in `huggan/wikiart`). Ou
 
 Only the styles that pass the minimum count in all three datasets are used (`data/final/final_styles.csv`). For a comparison with published numbers, the same models can be scored on the 27-style release, restricted to the styles above that exist there.
 
-## 3. Which "museum photo" domain this study tests
+## 3. Which museum image domain this study tests
 
 Both museum test sets are **professional digitizations**, not photographs taken in the gallery. The Met and the Rijksmuseum publish images made by their own photography studios: the painting is lit evenly, photographed straight on, color-calibrated, and usually cropped to the painted surface without the frame. Visitor-style conditions such as glare, visible frames, angled views, uneven lighting and phone-camera processing are therefore mostly absent. Any accuracy drop measured on these sets reflects differences between digitization pipelines (color handling, resolution, compression, cropping, collection mix), not the effect of photographing a painting in the room. Results are reported as transfer to museum digitizations, and claims about in-gallery photos are not made from these sets.
 

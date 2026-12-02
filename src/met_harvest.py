@@ -1,5 +1,5 @@
 """
-Harvest Met Museum paintings (metadata + images) for the WikiArt museum-photo project.
+Harvest Met Museum paintings (metadata + images) for the WikiArt museum-digitization project.
 Same layout as the Rijksmuseum harvest, so both museums can be compared directly.
 
 Steps

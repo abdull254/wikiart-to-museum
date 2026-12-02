@@ -10,7 +10,7 @@ Written Nov 17, 2026, after instructor feedback that the current accuracy is too
 | ResNet-50, seed 1 | 56.0 | 58.0 | 64.2 | 63.3 | 86.9 / 84.9 |
 | CLIP ViT-L/14 linear probe | 68.2 | 66.4 | 71.5 | 73.7 | 96.3 / 96.5 |
 
-The museum scores are close to the WikiArt test score (CLIP probe 70.9, ResNet 61-62). So the problem is mostly that **six-way style on new painters is hard for any model**, not that museum photos break the model. To raise museum accuracy we have to raise accuracy in general.
+The museum scores are close to the WikiArt test score (CLIP probe 70.9, ResNet 61-62). So the problem is mostly that **six-way style on new painters is hard for any model**, not that museum digitizations break the model. To raise museum accuracy we have to raise accuracy in general.
 
 ## Levers
 

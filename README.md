@@ -1,4 +1,4 @@
-# Can an Art-Style Classifier Trained on WikiArt Recognize Museum Images?
+# Can an Art Style Classifier Trained on WikiArt Recognize Museum Digitizations?
 
 **Author:** Abdullahi Jimale
 **Course:** CIS 631, Minnesota State University, Mankato, Fall 2026

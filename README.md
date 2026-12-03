@@ -8,13 +8,12 @@
 
 | Item | Where |
 |---|---|
-| 1. Final paper (PDF) | [paper/WikiArt_to_Museum_Final_Paper.pdf](paper/WikiArt_to_Museum_Final_Paper.pdf) |
-| 2. LaTeX source | [paper/main.tex](paper/main.tex), [paper/refs.bib](paper/refs.bib), figures in [paper/figures/](paper/figures/) (IEEE conference format; build with `pdflatex main && bibtex main && pdflatex main && pdflatex main`) |
-| 3. Final slides | [slides/WikiArt_to_Museum_Final.pptx](slides/WikiArt_to_Museum_Final.pptx) (speaker notes on every slide) |
-| 4. Video recording | Submitted on D2L |
-| 5. All code | [src/](src/) (scripts) and [notebooks/](notebooks/) (Colab notebooks, most with outputs) |
-| 6. README | This file |
-| 7. Datasets (links) | [Datasets](#datasets-links) below, plus the ID, label and split files in [data/](data/) |
+| 1. LaTeX paper source | [paper/main.tex](paper/main.tex), [paper/refs.bib](paper/refs.bib), figures in [paper/figures/](paper/figures/) (IEEE conference format; build with `pdflatex main && bibtex main && pdflatex main && pdflatex main`) |
+| 2. Final slides | [slides/WikiArt_to_Museum_Final.pptx](slides/WikiArt_to_Museum_Final.pptx) (speaker notes on every slide) |
+| 3. Video recording | Submitted on D2L |
+| 4. All code | [src/](src/) (scripts) and [notebooks/](notebooks/) (Colab notebooks, most with outputs) |
+| 5. README | This file |
+| 6. Datasets (links) | [Datasets](#datasets-links) below, plus the ID, label and split files in [data/](data/) |
 
 ## Overview
 
@@ -186,7 +185,7 @@ notebooks/    Colab notebooks
 docs/         results write-up, related work, code review, to-do list
 results/      result files behind every table, labels
 data/         split, labels, object IDs, overlap and near-duplicate lists, logs (no images)
-paper/        final paper (LaTeX, figures, PDF)
+paper/        LaTeX source, bibliography and figures
 slides/       presentation decks and the video script
 reports/      progress reports
 ```
@@ -222,7 +221,7 @@ reports/      progress reports
 | `notebooks/rq2_fewshot.ipynb` | RQ2 few-shot curve, both directions |
 | `src/final_analysis.py` | Final statistics from the committed predictions, no GPU: table of record, painter-level CIs, equivalence and paired tests, label source, class-balanced rescoring, confusions, merged styles, confident errors, Rijksmuseum Mannerism, figures |
 | `results/final/` | Output of `src/final_analysis.py` (CSVs, `final_report.txt`, confusion-matrix and label-source figures) and the confident-error tally (`error_tally.csv`) |
-| `paper/` | Final paper: LaTeX source, bibliography, figures and PDF |
+| `paper/` | LaTeX source, bibliography and figures |
 | `slides/` | Presentation decks (Presentation 2, progress, final) and `video_script.md` for the recorded final presentation |
 | `results/grayaug/`, `results/colorjitter/` | Per-seed run folders (config, training history, metrics, predictions; the grayscale run also has grayscale-test predictions `preds_*_gray.csv` and ablations) plus summary, per-seed and per-style CSVs and reports. Model checkpoints are not included |
 | `results/rq2/` | RQ2 report, curve, test-set sizes and floors, `rq2_summary.csv` (all k, seeds and directions) and `fewshot_picks.csv` (which museum paintings were used as shots) |
@@ -256,7 +255,7 @@ reports/      progress reports
 
 ### Which numbers are current
 
-The final paper and [results/final/table_of_record.csv](results/final/table_of_record.csv) are authoritative. Presentation 2 showed unseen-artist Met 56.3 and Rijks 57.7; those came from the old labels, before the date-fit fix and the B&W filter. After retraining all three seeds on the fixed labels, the numbers are Met 57.5 and Rijks 58.2.
+The paper source and [results/final/table_of_record.csv](results/final/table_of_record.csv) are authoritative. Presentation 2 showed unseen-artist Met 56.3 and Rijks 57.7; those came from the old labels, before the date-fit fix and the B&W filter. After retraining all three seeds on the fixed labels, the numbers are Met 57.5 and Rijks 58.2.
 
 ## Instructor checklist (repository contents)
 
@@ -337,7 +336,7 @@ This repository keeps everything needed to check and rebuild the work: all code 
 
 ## Status
 
-Done: RQ1 (3 seeds, painter-level statistics, equivalence and paired tests, label source, class-balanced rescoring, ECE), ablations on 3 seeds, colour-jitter and grayscale-augmentation training, CORAL, foundation-model probes, stronger models, RQ2 in both directions, failure analysis and the Rijksmuseum Mannerism check, final paper and slides.
+Done: RQ1 (3 seeds, painter-level statistics, equivalence and paired tests, label source, class-balanced rescoring, ECE), ablations on 3 seeds, colour-jitter and grayscale-augmentation training, CORAL, foundation-model probes, stronger models, RQ2 in both directions, failure analysis and the Rijksmuseum Mannerism check, paper source and slides.
 
 ## Limitations
 

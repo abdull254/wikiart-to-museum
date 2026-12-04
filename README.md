@@ -232,7 +232,11 @@ reports/      progress reports
 | `docs/data_notes.md` | Sources, versions, style mapping, cleaning steps and thresholds |
 | `docs/settings.md` | Split, seeds, model, probe and RQ2 settings |
 | `docs/code_review.md` | Code review of the pipeline |
-| `src/train.py` | ResNet-50 training and evaluation; writes config, history, metrics and predictions per run |
+| `src/train.py` | ResNet-50 (or `--arch artfusionnet`) training and evaluation; writes config, history, metrics and predictions per run |
+| `src/artfusionnet.py` | ArtFusionNet (Sci. Rep. 2025) re-implemented in PyTorch: dilated ResNet-50 + PPM, Transformer branch, adaptive fusion |
+| `notebooks/artfusionnet.ipynb` | Trains ArtFusionNet (3 seeds, T4, about 2.5 h) on the same split and scores the Met and Rijksmuseum once at the end |
+| `src/compare_artfusionnet.py` | ArtFusionNet vs ResNet-50 and the CLIP probe from saved predictions (no GPU): balanced accuracy, macro-F1, per-style recall, painter-level paired bootstrap; output in `results/artfusionnet/` |
+| `docs/artfusionnet.md` | Paper review, implementation choices, data compatibility, compute and limitations |
 | `src/stats.py` | Bootstrap intervals, museum-gap test, seen-artist boost, paired comparison |
 | `results/style_date_conflicts.csv` | Labels that conflicted with the painting's date |
 | `results/stats_summary.csv`, `stats_per_class.csv`, `stats_report.txt` | 3-seed ResNet-50 statistics (RQ1 table) |

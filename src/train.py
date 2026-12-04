@@ -13,6 +13,8 @@ Usage (inside your venv):
   python train.py --seed 1 --grayscale-aug 0.2 # later: grayscale-augmentation test
   python train.py --seed 1 --color-jitter      # colour-jitter test (training images only)
   python train.py --seed 1 --balanced-sampler  # balanced batches instead of a class-weighted loss
+  python train.py --seed 1 --arch artfusionnet --eval-museums   # ArtFusionNet, same data and recipe
+  python train.py --seed 1 --arch artfusionnet --paper-recipe   # ArtFusionNet with the paper's augmentation + cosine LR
 
 Each run writes to runs/<name>/:
   config.json     every setting, the device, library versions and the split file's hash
@@ -103,8 +105,13 @@ class Images(Dataset):
 
 
 def make_transforms(args):
-    train = [transforms.RandomResizedCrop(224, scale=(0.7, 1.0), ratio=(0.9, 1.1)),
-             transforms.RandomHorizontalFlip()]
+    if getattr(args, "paper_recipe", False):   # ArtFusionNet paper: rotation, H+V flips, crop 0.8-1.0, colour/contrast (training images only)
+        train = [transforms.RandomResizedCrop(224, scale=(0.8, 1.0), ratio=(0.9, 1.1)),
+                 transforms.RandomRotation(15), transforms.RandomHorizontalFlip(), transforms.RandomVerticalFlip(),
+                 transforms.ColorJitter(brightness=0.2, contrast=0.2)]
+    else:
+        train = [transforms.RandomResizedCrop(224, scale=(0.7, 1.0), ratio=(0.9, 1.1)),
+                 transforms.RandomHorizontalFlip()]
     if args.grayscale_aug > 0:
         train.append(transforms.RandomGrayscale(p=args.grayscale_aug))
     if args.color_jitter:   # WikiArt training images only; val, test and museum images are unchanged
@@ -124,7 +131,13 @@ def loader(ds, args, shuffle):
 # model
 # ---------------------------------------------------------------------------
 
-def build_model(n_classes, pretrained):
+def build_model(n_classes, pretrained, arch="resnet50", output_stride=16):
+    if arch == "artfusionnet":
+        import sys
+        if str(ROOT) not in sys.path:                             # artfusionnet.py sits next to this file
+            sys.path.insert(0, str(ROOT))
+        from artfusionnet import build_artfusionnet
+        return build_artfusionnet(n_classes, pretrained=pretrained, output_stride=output_stride)
     weights = models.ResNet50_Weights.IMAGENET1K_V2 if pretrained else None
     m = models.resnet50(weights=weights)
     m.fc = nn.Linear(m.fc.in_features, n_classes)
@@ -212,6 +225,12 @@ def main():
     ap.add_argument("--museum-image", default="image", choices=["image", "image_crop", "image_512"],
                     help="museum image version: squashed 256 (default), center crop, or 512 originals")
     ap.add_argument("--no-pretrained", action="store_true", help="random weights (for code tests only)")
+    ap.add_argument("--arch", default="resnet50", choices=["resnet50", "artfusionnet"],
+                    help="model: ResNet-50 baseline or ArtFusionNet (src/artfusionnet.py); data, split and scoring are the same")
+    ap.add_argument("--afn-output-stride", type=int, default=16, choices=[8, 16],
+                    help="ArtFusionNet only: 16 = dilate layer4 (default), 8 = dilate layers 3-4 (~2.5x slower)")
+    ap.add_argument("--paper-recipe", action="store_true",
+                    help="ArtFusionNet paper's training recipe: its augmentations and cosine LR (instead of one-cycle)")
     ap.add_argument("--name", default=None)
     ap.add_argument("--device", default="auto", choices=["auto", "mps", "cuda", "cpu"],
                     help="force a device (auto picks cuda, then mps, then cpu)")
@@ -220,7 +239,8 @@ def main():
     set_seed(args.seed)
     device = pick_device(args.device)
     classes = load_classes()
-    name = args.name or (f"{'quick_' if args.quick else ''}resnet50"
+    arch_tag = "resnet50" if args.arch == "resnet50" else f"artfusionnet{'_os8' if args.afn_output_stride == 8 else ''}"
+    name = args.name or (f"{'quick_' if args.quick else ''}{arch_tag}{'_paper' if args.paper_recipe else ''}"
                          f"{'_gray' + str(args.grayscale_aug) if args.grayscale_aug else ''}"
                          f"{'_cj' if args.color_jitter else ''}{'_bs' if args.balanced_sampler else ''}_seed{args.seed}")
     out = RUNS / name
@@ -255,7 +275,10 @@ def main():
     for c in classes:
         print(f"  {c:<30} {counts.get(c, 0):>6} train images")
 
-    model = build_model(len(classes), pretrained=not args.no_pretrained).to(device)
+    model = build_model(len(classes), pretrained=not args.no_pretrained, arch=args.arch,
+                        output_stride=args.afn_output_stride).to(device)
+    n_params = sum(p.numel() for p in model.parameters())
+    print(f"Model: {args.arch}  ({n_params / 1e6:.1f} M parameters)")
     if args.no_class_weights or args.balanced_sampler:   # the sampler already balances the styles
         weight = None
     else:   # rarer styles count more, so the model doesn't ignore Mannerism
@@ -264,12 +287,15 @@ def main():
     loss_fn = nn.CrossEntropyLoss(weight=weight, label_smoothing=args.label_smoothing)
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
     steps = args.epochs * len(dl_train)
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=steps, pct_start=0.1)
+    if args.paper_recipe:   # cosine annealing, as in the ArtFusionNet paper
+        sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=steps)
+    else:
+        sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=steps, pct_start=0.1)
     use_amp = device.type == "cuda"
     scaler = (torch.amp.GradScaler("cuda", enabled=use_amp) if hasattr(torch.amp, "GradScaler")
               else torch.cuda.amp.GradScaler(enabled=use_amp))
 
-    config = {**vars(args), "name": name, "device": str(device), "classes": classes,
+    config = {**vars(args), "name": name, "device": str(device), "classes": classes, "n_params": n_params,
               "train_size": len(train_df), "val_size": len(val_df), "test_size": len(test_df),
               "split_file_sha256": file_hash(SPLIT), "torch": torch.__version__,
               "python": platform.python_version(),

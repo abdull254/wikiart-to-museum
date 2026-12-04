@@ -156,7 +156,8 @@ def main():
     config = json.loads((run / "config.json").read_text())
     classes = config["classes"]
     device = pick_device(args.device)
-    model = build_model(len(classes), pretrained=False)
+    model = build_model(len(classes), pretrained=False, arch=config.get("arch", "resnet50"),
+                        output_stride=config.get("afn_output_stride", 16))
     model.load_state_dict(torch.load(run / "best.pt", map_location=device))
     model.to(device)
     _, tf_test = make_transforms(argparse.Namespace(grayscale_aug=0.0, color_jitter=False))

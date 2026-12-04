@@ -46,7 +46,7 @@ Museum labels are never used for training, tuning, early stopping or picking a r
 
 ## 4. How to run and compare
 
-1. Commit `src/artfusionnet.py`, the `src/train.py` / `src/evaluate.py` changes, `src/compare_artfusionnet.py` and `notebooks/artfusionnet.ipynb`.
+1. The code is on the `artfusionnet` branch; the notebook clones that branch (`BRANCH` in its first cell; set it to `main` after a merge).
 2. In Colab: open `notebooks/artfusionnet.ipynb`, T4 GPU, Run all. Runs go to `MyDrive/.../wikiart_runs/artfusionnet/`.
 3. The last cell runs `src/compare_artfusionnet.py` and writes `results/artfusionnet/artfusionnet_{summary,per_style_recall,paired}.csv` and `artfusionnet_report.txt`: balanced accuracy, macro-F1 and per-style recall for WikiArt test, the Met and the Rijksmuseum (all and unseen painters), mean +- SD over 3 seeds, painter-level bootstrap CIs, and ArtFusionNet minus ResNet-50 (and minus CLIP probe) with a painter-level paired bootstrap.
 4. Claim an improvement only where the paired 95% CI is above zero, on unseen painters.
